@@ -1,0 +1,19 @@
+{
+  "arch": "arm64",
+  "method": "ad-hoc signed arm64 release; logical file bytes and ditto ZIP",
+  "base": {
+    "appBytes": 19056083,
+    "zipBytes": 9061801,
+    "binaryBytes": 18125248
+  },
+  "child": {
+    "appBytes": 19995145,
+    "zipBytes": 9923319,
+    "binaryBytes": 18158720
+  },
+  "delta": {
+    "appBytes": 939062,
+    "zipBytes": 861518,
+    "binaryBytes": 33472
+  }
+}

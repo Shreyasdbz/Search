@@ -1,0 +1,107 @@
+{
+  "binarySHA256": "49e43e13546a2be4326fca2df1d5616800df331f51055f99a05cff5a1e217329",
+  "plain": [
+    {
+      "insertMs": 4.25,
+      "liveDOMMs": 163.85
+    },
+    {
+      "insertMs": 1.0,
+      "liveDOMMs": 158.42
+    },
+    {
+      "insertMs": 1.6,
+      "liveDOMMs": 161.32
+    },
+    {
+      "insertMs": 1.49,
+      "liveDOMMs": 162.21
+    },
+    {
+      "insertMs": 0.92,
+      "liveDOMMs": 152.26
+    }
+  ],
+  "openToTextMs": 137.31,
+  "openToDiagramsMs": 268.59,
+  "page": {
+    "text": "Release checklist\n\nMermaid diagram source\nCouldn\u2019t render Mermaid diagram\nflowchart TD\nend\n\nMermaid diagram source\nMermaid diagram source \u00b7 outside preview support\nflowchart LR\nA --> B\nclick A \"https://example.invalid\"\n\nAfter diagrams.",
+    "dark": false,
+    "width": 742.1875,
+    "table": 0,
+    "fullWidth": false,
+    "heading": "Release checklist"
+  },
+  "light": {
+    "pixels": [
+      2360,
+      1880
+    ],
+    "points": [
+      1180,
+      940
+    ],
+    "lights": [
+      [
+        19,
+        26
+      ],
+      [
+        42,
+        26
+      ],
+      [
+        65,
+        26
+      ]
+    ],
+    "saved": "light.png"
+  },
+  "dark": {
+    "saved": "dark.png",
+    "points": [
+      1180,
+      940
+    ],
+    "pixels": [
+      2360,
+      1880
+    ],
+    "lights": [
+      [
+        19,
+        26
+      ],
+      [
+        42,
+        26
+      ],
+      [
+        65,
+        26
+      ]
+    ]
+  },
+  "withDiagrams": [
+    {
+      "insertMs": 17.71,
+      "liveDOMMs": 208.55
+    },
+    {
+      "insertMs": 1.18,
+      "liveDOMMs": 183.92
+    },
+    {
+      "insertMs": 1.09,
+      "liveDOMMs": 183.36
+    },
+    {
+      "insertMs": 1.07,
+      "liveDOMMs": 158.16
+    },
+    {
+      "insertMs": 1.1,
+      "liveDOMMs": 179.76
+    }
+  ]
+}

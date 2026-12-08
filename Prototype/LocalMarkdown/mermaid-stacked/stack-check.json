@@ -1,0 +1,39 @@
+{
+  "binary": "bf8ec8fac2858324b848e7e78fa071be178f8946636149a360be48af65bfad76",
+  "unsupportedStayedLiteral": [
+    "architecture-beta\nservice db(database)[Store]",
+    "mindmap\nroot((Parent))\n Child",
+    "classDiagram\nclass Account",
+    "flowchart LR\nA[\"$$x^2$$\"] --> B",
+    "---\nconfig:\n---\nflowchart LR\nA --> B",
+    "%%{init: {}}%%\nflowchart LR\nA --> B",
+    "flowchart LR\nA --> B\nclick A \"https://example.invalid\"",
+    "flowchart LR\nA[<b>HTML</b>] --> B"
+  ],
+  "burstSamplesMs": [
+    4.82,
+    2.04,
+    1.79,
+    2.04,
+    2.1,
+    1.91,
+    1.84,
+    2.12,
+    1.99,
+    2.07,
+    1.92,
+    1.89,
+    1.82,
+    2.53,
+    1.85,
+    2.16,
+    1.99,
+    1.92,
+    2.22,
+    2.0
+  ],
+  "burstMedianMs": 1.995,
+  "burstMaxMs": 4.82,
+  "finalRendered": 8,
+  "focusAndSourcePreserved": true
+}
