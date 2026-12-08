@@ -1,0 +1,19 @@
+PASS external file delivery opens a Markdown tab
+PASS external delivery renders the actual contents
+PASS HTML remains a browser page
+PASS click in local HTML opens Markdown in that tab
+PASS linked file renders its heading
+PASS source-only diagram and unavailable image fallback
+Local raster: 12288 marker pixels
+PASS large document renders through its final paragraph
+138,035 bytes: open to matching DOM 237 ms
+PASS large document focuses native editor
+PASS preview catches up with the complete burst
+Median native input round trip: 39.37 ms; last insert to matching DOM: 431 ms
+PASS over-limit document shows an explanation
+PASS over-limit source is complete and editable
+PASS at 719 pt source focus survives; preview follows the 720 pt threshold
+PASS at 720 pt source focus survives; preview follows the 720 pt threshold
+PASS at 719 pt source focus survives; preview follows the 720 pt threshold
+PASS at 721 pt source focus survives; preview follows the 720 pt threshold
+PASS repeat external delivery reuses an existing tab

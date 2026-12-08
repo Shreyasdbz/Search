@@ -1,30 +1,33 @@
 # Local Markdown in Search
 
-The feature is off by default. In **Settings → General → Advanced → Downloads and local files**, turn on **Preview and edit Markdown files**, then open a local `.md` or `.markdown`. At 720 pt of document width Edit shows source and preview together; at smaller widths switch between them. Nothing is written until Save or Save As. On success Save As moves the tab to the new path. Turning the setting off takes effect on the next open or reload.
+The feature is off by default. In **Settings → General → Advanced → Downloads and local files**, turn on **Preview and edit Markdown files**, then open a local `.md` or `.markdown`. Preview has a **Full Width** checkbox. At 720 pt of document width, Edit has a draggable source/preview divider; at smaller widths switch between the two modes. Nothing is written until Save or Save As. **Save As…** is in the toolbar’s Save dropdown and the File menu (⇧⌘S). On success it moves the tab to the new path. Turning the setting off takes effect on the next open or reload.
 
 [Narrow reading column](screenshots/preview-light-1180.png) · [Full width](screenshots/preview-dark-1180.png) · [Wide Edit](screenshots/source-dark-1180.png) · [Narrow Edit](screenshots/source-light-700.png) · [All six screenshots](screenshots/)
 
 ## What worked in the packaged app
 
-At `9f8a2272`, all **46 hidden debug-app checks** passed, including selecting Edit, keyboard focus, native undo/redo, switching tabs with a draft, ⌘S and reopening exact bytes. The probe dispatched ⇧⌘S, ⌘W and ⌘R to the window’s shortcut handler and supplied Cancel to the resulting dialogs before presentation. Width was set through the picker’s binding. Save As success and retargeting were tested in Swift. Finder and the system file pickers were not driven through a visible desktop. [Checks and OCR](ui-checks.json)
+On `06c24836`, all **62 hidden packaged-app checks** passed. They press the Full Width checkbox in both states, measure both panes before and after moving the native divider, verify editor focus, route undo/redo through the keyboard hook and native responder, and write exact bytes with both toolbar Save and ⌘S. File → Save As… is present in clean Preview and Edit and absent in the ordinary text tab. Selecting it reached the system save panel. Cancel was supplied before presentation; successful Save As retargeting and the next Save were tested in Swift. The tests did not drive Finder, a desktop mouse drag, or a visible system picker. [Checks and OCR](ui-checks.json)
 
 ```sh
 SEARCH_DEV=1 ./build.sh debug
 python3 Tests/local_markdown.py
 python3 Tests/local_markdown.py --measure
 python3 Tests/open_html_file.py
-swift test -j 8 --filter 'Markdown|SettingsIndexTests|FullScreenTransitionTests|LocalTextTests|FileReadRootTests|FollowFileTests|OpenedBehindNoticeTests|TwinsTests|ReaderTwinTests'
+python3 -B Prototype/LocalMarkdown/document_flows.py
+swift test -j 8 --filter 'Markdown|CloseTabsBelowTests|SettingsIndexTests|FullScreenTransitionTests|LocalTextTests|FileReadRootTests|FollowFileTests|OpenedBehindNoticeTests|TwinsTests|ReaderTwinTests'
 ```
 
-The ordinary local-HTML probe passed **10/10** and `swift test --filter Markdown` passed **66/66**. The wider Swift selection passed **145/146**. The failure, `SettingsIndexTests.testHalfAsLong`, also fails on untouched `82952512`: 114 rows with Advanced open against a budget of 112. The Markdown switch lives inside an existing row. Tests ran on an Apple M5 Pro, macOS 27.2.1. The packaged Mach-O declares macOS 14.0 minimum; no macOS 14 runtime or Intel Mac was tested.
+`document_flows.py` exercises external file delivery and a trusted link click from local HTML, including a filename with a space and `#`. It looks for a known local image in the captured pixels; checks a missing image and a Mermaid fence in the same document; and opens both a 138 KB note and a 50,001-line file, verifying the complete source is still editable when the preview pauses.
 
-For a 4,311-byte document, the first open reached the matching preview DOM in **241 ms**; four subsequent opens took **118–130 ms**. Five native insertions had median **1.36 ms** round trip and **185 ms** insertion-to-updated-DOM, including a 140 ms debounce. These timings include the probe, not frame presentation. With **0 / 1 / 3 / 5** open Markdown tabs and only one visible, Search plus attributable WebContent used **44 / 205 / 207 / 208 MiB** of physical footprint, sampled after one second idle. GPU and networking are excluded. [Raw measurements and binary hash](measurements.json)
+The ordinary local-HTML probe passed **10/10**. Markdown tests passed **70/70**; the wider selection passed **169/170**. `SettingsIndexTests.testHalfAsLong` also fails on untouched `82952512`: 114 rows against a 112-row budget. Runs were on M5 Pro, macOS 27.2.1; the arm64 executable targets macOS 14.0. No macOS 14 or Intel runtime was tested.
+
+On a 4,311-byte fixture, first open to matching DOM took **307 ms**; four subsequent opens took **125–137 ms**. Median native insertion round trip was **1.47 ms**, and insertion to updated DOM was **185 ms**, including 140 ms debounce. At **0 / 1 / 3 / 5** tabs with one pane visible, Search plus attributable WebContent used **44 / 106 / 209 / 209 MiB**. These are hidden debug-app timings, not frame-presentation times. [Raw measurements](measurements.json) · [Large document, file delivery and image checks](document-flows.txt)
 
 ## Why AppKit for editing and WebKit for preview
 
 Both prototype paths use the same `NSTextView` source editor. Foundation supplies semantic Markdown runs; tables, local image attachments, task boxes and diagrams need layout code. Search’s existing Markdown-to-HTML path can use WebKit’s table and image layout. The app uses a separate nonpersistent preview with no website scripts, extension handlers or browser bridge. It retains the source editor across mode and tab switches but mounts the rich pane only while visible.
 
-**Release size without a renderer dependency:** 18,094,768 → 18,230,672 bytes (**+135,904 bytes**, +0.75%). These are arm64 `Search` executables built in separate directories with `swift build --product Search -c release -Xswiftc -Osize` and `strip -x`, excluding app packaging, signing, symbols and test executables. The fixtures and screenshots here do not ship.
+**Release size without a renderer dependency:** 18,094,768 → 18,231,088 bytes (**+136,320 bytes**, +0.75%). These are arm64 `Search` executables built in separate directories with `swift build --product Search -c release -Xswiftc -Osize` and `strip -x`, excluding app packaging, signing, symbols and test executables. The fixtures and screenshots here do not ship.
 
 | Same fixture | Foundation / WebKit first visible snapshot | Foundation / WebKit edit → snapshot, p95 |
 |---|---:|---:|
