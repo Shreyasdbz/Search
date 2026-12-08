@@ -1,0 +1,96 @@
+{
+  "method": "Hidden debug Search; four snapshots after 1 s idle. phys_footprint bytes via mem_at_rest.group, limited to the probe PID and its responsible/descendant WebContent processes. GPU, networking and unrelated applications excluded. Times are wall-clock Bench round trips through to matching live DOM text, sampled every 25 ms; no GPU-present timing.",
+  "binarySHA256": "df47245688f2ee9bc27d674d39be83bdab8cdb9fe5fdb6fd9e91a86be218485a",
+  "memory": [
+    {
+      "markdownTabs": 0,
+      "processes": [
+        {
+          "pid": 81675,
+          "bytes": 45745352,
+          "name": "Search"
+        }
+      ],
+      "total": 45745352
+    },
+    {
+      "markdownTabs": 1,
+      "processes": [
+        {
+          "pid": 81737,
+          "bytes": 47547208,
+          "name": "com.apple.WebKit.WebContent"
+        },
+        {
+          "pid": 81675,
+          "bytes": 167740688,
+          "name": "Search"
+        }
+      ],
+      "total": 215287896
+    },
+    {
+      "markdownTabs": 3,
+      "processes": [
+        {
+          "pid": 81788,
+          "bytes": 47448928,
+          "name": "com.apple.WebKit.WebContent"
+        },
+        {
+          "pid": 81675,
+          "bytes": 170116368,
+          "name": "Search"
+        }
+      ],
+      "total": 217565296
+    },
+    {
+      "markdownTabs": 5,
+      "processes": [
+        {
+          "pid": 81910,
+          "bytes": 47334192,
+          "name": "com.apple.WebKit.WebContent"
+        },
+        {
+          "pid": 81675,
+          "bytes": 170902800,
+          "name": "Search"
+        }
+      ],
+      "total": 218236992
+    }
+  ],
+  "openToDOMms": [
+    240.66,
+    121.84,
+    122.92,
+    129.57,
+    118.28
+  ],
+  "edit": [
+    {
+      "insertRoundTripMs": 8.62,
+      "insertToLiveDOMms": 204.54
+    },
+    {
+      "insertRoundTripMs": 1.36,
+      "insertToLiveDOMms": 177.92
+    },
+    {
+      "insertRoundTripMs": 1.18,
+      "insertToLiveDOMms": 183.97
+    },
+    {
+      "insertRoundTripMs": 1.44,
+      "insertToLiveDOMms": 185.01
+    },
+    {
+      "insertRoundTripMs": 1.2,
+      "insertToLiveDOMms": 188.12
+    }
+  ],
+  "fixtureBytes": 4311,
+  "automaticEditorFocus": true
+}

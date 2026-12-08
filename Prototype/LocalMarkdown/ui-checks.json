@@ -1,0 +1,874 @@
+{
+  "binarySHA256": "df47245688f2ee9bc27d674d39be83bdab8cdb9fe5fdb6fd9e91a86be218485a",
+  "checks": [
+    {
+      "name": "markdown.local = False",
+      "pass": true
+    },
+    {
+      "name": ".md routing with switch off",
+      "pass": true,
+      "state": {
+        "address": "file:///probe-home/markdown-fixtures/survey.md",
+        "appearance": "light",
+        "home": "<probe-home>",
+        "world": "markdown-ui-80236-538cb588",
+        "enabled": false,
+        "document": false
+      }
+    },
+    {
+      "name": "disabled .md shows raw markup",
+      "pass": true,
+      "page": {
+        "text": "# Estuary survey\n\nAt low tide, the **eastern channel** splits along the gravel shelf.\nThe morning crew logged three stations before the water turned.\n\n## Station readings\n\n| Station | Depth | Bottom |\n| --- | ---: | --- |\n| Alder | 2.4 m | Gravel |\n| Willow | 1.8 m | Sand |\n| Heron | 3.1 m | Silt |\n\n## Field notes\n\n- Repeat the transect at dusk.\n- Record water temperature and salinity.\n\n> A cafÃ© on the quay marks the end of the transect.\n\n```swift\nlet readings = [2.4, 1.8, 3.1]\n```\n",
+        "table": 0,
+        "dark": false,
+        "fullWidth": true,
+        "width": 0,
+        "heading": ""
+      }
+    },
+    {
+      "name": "markdown.local = True",
+      "pass": true
+    },
+    {
+      "name": ".md routing with switch on",
+      "pass": true,
+      "state": {
+        "dirty": false,
+        "focusedEditor": false,
+        "tabID": "12CC3958-0832-40CB-B88F-03D3C8BA7F2A",
+        "editing": false,
+        "world": "markdown-ui-80236-538cb588",
+        "address": "file:///probe-home/markdown-fixtures/survey.md",
+        "appearance": "light",
+        "text": "# Estuary survey\n\nAt low tide, the **eastern channel** splits along the gravel shelf.\nThe morning crew logged three stations before the water turned.\n\n## Station readings\n\n| Station | Depth | Bottom |\n| --- | ---: | --- |\n| Alder | 2.4 m | Gravel |\n| Willow | 1.8 m | Sand |\n| Heron | 3.1 m | Silt |\n\n## Field notes\n\n- Repeat the transect at dusk.\n- Record water temperature and salinity.\n\n> A café on the quay marks the end of the transect.\n\n```swift\nlet readings = [2.4, 1.8, 3.1]\n```\n",
+        "home": "<probe-home>",
+        "fullWidth": false,
+        "fieldShowing": false,
+        "enabled": true,
+        "url": "<probe-home>/markdown-fixtures/survey.md",
+        "responder": "AppKitWindow",
+        "document": true
+      }
+    },
+    {
+      "name": "opened exact file in clean preview",
+      "pass": true
+    },
+    {
+      "name": "1180 pt window, light appearance",
+      "pass": true,
+      "size": [
+        1180,
+        760
+      ]
+    },
+    {
+      "name": "light 1180: rendered Markdown",
+      "pass": true,
+      "page": {
+        "text": "Estuary survey\n\nAt low tide, the eastern channel splits along the gravel shelf. The morning crew logged three stations before the water turned.\n\nStation readings\nStation\tDepth\tBottom\nAlder\t2.4 m\tGravel\nWillow\t1.8 m\tSand\nHeron\t3.1 m\tSilt\nField notes\nRepeat the transect at dusk.\nRecord water temperature and salinity.\n\nA café on the quay marks the end of the transect.\n\nlet readings = [2.4, 1.8, 3.1]",
+        "fullWidth": false,
+        "dark": false,
+        "table": 4,
+        "heading": "Estuary survey",
+        "width": 742.1875
+      }
+    },
+    {
+      "name": "preview-light-1180: PNG written",
+      "pass": true,
+      "pixels": [
+        2360,
+        1520
+      ]
+    },
+    {
+      "name": "1180 pt window, dark appearance",
+      "pass": true,
+      "size": [
+        1180,
+        760
+      ]
+    },
+    {
+      "name": "dark 1180: rendered Markdown",
+      "pass": true,
+      "page": {
+        "heading": "Estuary survey",
+        "dark": true,
+        "table": 4,
+        "text": "Estuary survey\n\nAt low tide, the eastern channel splits along the gravel shelf. The morning crew logged three stations before the water turned.\n\nStation readings\nStation\tDepth\tBottom\nAlder\t2.4 m\tGravel\nWillow\t1.8 m\tSand\nHeron\t3.1 m\tSilt\nField notes\nRepeat the transect at dusk.\nRecord water temperature and salinity.\n\nA café on the quay marks the end of the transect.\n\nlet readings = [2.4, 1.8, 3.1]",
+        "width": 1085.625,
+        "fullWidth": true
+      }
+    },
+    {
+      "name": "full width expands the rendered column",
+      "pass": true,
+      "normal": 742.1875,
+      "full": 1085.625
+    },
+    {
+      "name": "preview-dark-1180: PNG written",
+      "pass": true,
+      "pixels": [
+        2360,
+        1520
+      ]
+    },
+    {
+      "name": "700 pt window, dark appearance",
+      "pass": true,
+      "size": [
+        700,
+        760
+      ]
+    },
+    {
+      "name": "dark 700: rendered Markdown",
+      "pass": true,
+      "page": {
+        "heading": "Estuary survey",
+        "fullWidth": false,
+        "dark": true,
+        "table": 4,
+        "text": "Estuary survey\n\nAt low tide, the eastern channel splits along the gravel shelf. The morning crew logged three stations before the water turned.\n\nStation readings\nStation\tDepth\tBottom\nAlder\t2.4 m\tGravel\nWillow\t1.8 m\tSand\nHeron\t3.1 m\tSilt\nField notes\nRepeat the transect at dusk.\nRecord water temperature and salinity.\n\nA café on the quay marks the end of the transect.\n\nlet readings = [2.4, 1.8, 3.1]",
+        "width": 644
+      }
+    },
+    {
+      "name": "preview-dark-700: PNG written",
+      "pass": true,
+      "pixels": [
+        1400,
+        1520
+      ]
+    },
+    {
+      "name": "700 pt window, light appearance",
+      "pass": true,
+      "size": [
+        700,
+        760
+      ]
+    },
+    {
+      "name": "light 700: rendered Markdown",
+      "pass": true,
+      "page": {
+        "width": 644,
+        "table": 4,
+        "heading": "Estuary survey",
+        "fullWidth": true,
+        "dark": false,
+        "text": "Estuary survey\n\nAt low tide, the eastern channel splits along the gravel shelf. The morning crew logged three stations before the water turned.\n\nStation readings\nStation\tDepth\tBottom\nAlder\t2.4 m\tGravel\nWillow\t1.8 m\tSand\nHeron\t3.1 m\tSilt\nField notes\nRepeat the transect at dusk.\nRecord water temperature and salinity.\n\nA café on the quay marks the end of the transect.\n\nlet readings = [2.4, 1.8, 3.1]"
+      }
+    },
+    {
+      "name": "preview-light-700: PNG written",
+      "pass": true,
+      "pixels": [
+        1400,
+        1520
+      ]
+    },
+    {
+      "name": "Edit mode control pressed",
+      "pass": true,
+      "control": "NSSegmentedControl"
+    },
+    {
+      "name": "Edit focuses the mounted source NSTextView",
+      "pass": true,
+      "responder": "MarkdownTextView",
+      "fieldShowing": false
+    },
+    {
+      "name": "native edit changes buffer only",
+      "pass": true
+    },
+    {
+      "name": "undo returns source to opened text",
+      "pass": true,
+      "actualModel": "# Estuary survey\n\nAt low tide, the **eastern channel** splits along the gravel shelf.\nThe morning crew logged three stations before the water turned.\n\n## Station readings\n\n| Station | Depth | Bottom |\n| --- | ---: | --- |\n| Alder | 2.4 m | Gravel |\n| Willow | 1.8 m | Sand |\n| Heron | 3.1 m | Silt |\n\n## Field notes\n\n- Repeat the transect at dusk.\n- Record water temperature and salinity.\n\n> A café on the quay marks the end of the transect.\n\n```swift\nlet readings = [2.4, 1.8, 3.1]\n```\n",
+      "actualEditor": "# Estuary survey\n\nAt low tide, the **eastern channel** splits along the gravel shelf.\nThe morning crew logged three stations before the water turned.\n\n## Station readings\n\n| Station | Depth | Bottom |\n| --- | ---: | --- |\n| Alder | 2.4 m | Gravel |\n| Willow | 1.8 m | Sand |\n| Heron | 3.1 m | Silt |\n\n## Field notes\n\n- Repeat the transect at dusk.\n- Record water temperature and salinity.\n\n> A café on the quay marks the end of the transect.\n\n```swift\nlet readings = [2.4, 1.8, 3.1]\n```\n",
+      "dirty": false
+    },
+    {
+      "name": "redo restores the edit",
+      "pass": true
+    },
+    {
+      "name": "source-light-700: PNG written",
+      "pass": true,
+      "pixels": [
+        1400,
+        1520
+      ]
+    },
+    {
+      "name": "1180 pt window, dark appearance",
+      "pass": true,
+      "size": [
+        1180,
+        760
+      ]
+    },
+    {
+      "name": "source-dark-1180: PNG written",
+      "pass": true,
+      "pixels": [
+        2360,
+        1520
+      ]
+    },
+    {
+      "name": ".txt stays raw with Markdown enabled",
+      "pass": true,
+      "page": {
+        "fullWidth": true,
+        "text": "# Estuary survey\n\nAt low tide, the **eastern channel** splits along the gravel shelf.\nThe morning crew logged three stations before the water turned.\n\n## Station readings\n\n| Station | Depth | Bottom |\n| --- | ---: | --- |\n| Alder | 2.4 m | Gravel |\n| Willow | 1.8 m | Sand |\n| Heron | 3.1 m | Silt |\n\n## Field notes\n\n- Repeat the transect at dusk.\n- Record water temperature and salinity.\n\n> A café on the quay marks the end of the transect.\n\n```swift\nlet readings = [2.4, 1.8, 3.1]\n```\n",
+        "width": 0,
+        "heading": "",
+        "dark": true,
+        "table": 0
+      }
+    },
+    {
+      "name": "tab switch preserves source and edit mode",
+      "pass": true
+    },
+    {
+      "name": "Preview mode control pressed",
+      "pass": true,
+      "control": "NSSegmentedControl"
+    },
+    {
+      "name": "Preview renders unsaved changes",
+      "pass": true
+    },
+    {
+      "name": "Edit mode control pressed",
+      "pass": true,
+      "control": "NSSegmentedControl"
+    },
+    {
+      "name": "back to Edit keeps unsaved source",
+      "pass": true
+    },
+    {
+      "name": "Edit in a wide window focuses the source editor",
+      "pass": true,
+      "responder": "MarkdownTextView",
+      "fieldShowing": false
+    },
+    {
+      "name": "⌘W on dirty tab: Cancel keeps the same draft and focus",
+      "pass": true,
+      "routing": {
+        "handled": true,
+        "dialogs": [
+          "Save changes to “survey.md”?"
+        ]
+      },
+      "sameTab": true,
+      "sameEditorText": true,
+      "focusBefore": true,
+      "focusAfter": true,
+      "dirty": true
+    },
+    {
+      "name": "⌘R on dirty tab: Cancel keeps the same draft and focus",
+      "pass": true,
+      "routing": {
+        "handled": true,
+        "dialogs": [
+          "Save changes to “survey.md”?"
+        ]
+      },
+      "sameTab": true,
+      "sameEditorText": true,
+      "focusBefore": true,
+      "focusAfter": true,
+      "dirty": true
+    },
+    {
+      "name": "⇧⌘S: Save As Cancel leaves document and files alone",
+      "pass": true,
+      "picker": {
+        "handled": true,
+        "dialogs": [
+          "Save Markdown As"
+        ]
+      }
+    },
+    {
+      "name": "⌘S writes exact UTF-8 bytes and clears dirty",
+      "pass": true,
+      "expectedSHA256": "81e27dade27ae84d78e06c20920b9772aaa533e0d4157a5f80133fa92cc72928",
+      "actualSHA256": "81e27dade27ae84d78e06c20920b9772aaa533e0d4157a5f80133fa92cc72928"
+    },
+    {
+      "name": "freshly reopened tab reads saved bytes",
+      "pass": true
+    },
+    {
+      "name": "the .txt fixture was never changed",
+      "pass": true
+    },
+    {
+      "name": "source-dark-1180: fixture body visible in pixels",
+      "pass": true,
+      "recognized": [
+        "New Tab",
+        "survey.md",
+        "Preview",
+        "Edit",
+        "Edited Save",
+        "# Estuary survey",
+        "At low tide,",
+        "The morning",
+        "**eastern channel** splits along the gravel shelf.",
+        "crew logged three stations before the water turned.",
+        "## Station readings",
+        "Station | Depth |",
+        "Bottom",
+        "Alder",
+        "2.4 m",
+        "Gravel",
+        "Willow | 1.8 m | Sand |",
+        "Heron | 3.1 m | Silt |",
+        "## Field notes",
+        "- Repeat the transect at dusk.",
+        "- Record water temperature and salinity.",
+        "> A cafe on the quay marks the end of the transect.",
+        "'' swift",
+        "let readings = [2.4, 1.8, 3.1]",
+        "Evening sample: 13 °C - clear water.",
+        "Estuary survey",
+        "At low tide, the eastern channel splits along the gravel shelf. The morning",
+        "crew logged three stations before the water turned.",
+        "Station readings",
+        "Station",
+        "Alder",
+        "Willow",
+        "Heron",
+        "Depth",
+        "2.4 m",
+        "1.8 m",
+        "Bottom",
+        "Gravel",
+        "Sand",
+        "3.1 m",
+        "Silt",
+        "Field notes",
+        "• Repeat the transect at dusk.",
+        "• Record water temperature and salinity.",
+        "A cafe on the quay marks the end of the transect.",
+        "let readings = I2.4, 1.8, 3.1l",
+        "Evening sample: 13 °C - clear water."
+      ]
+    },
+    {
+      "name": "source-light-700: fixture body visible in pixels",
+      "pass": true,
+      "recognized": [
+        "New Tab",
+        "s survey.md",
+        "<",
+        "> c",
+        "Preview",
+        "Edit",
+        "Edited",
+        "Save",
+        "# Estuary survey",
+        "At low tide, the **eastern channel** splits along the gravel shelf.",
+        "The morning crew logged three stations before the water turned.",
+        "## Station readings",
+        "Station | Depth Bottom",
+        "Alder | 2.4 m Gravel",
+        "Willow",
+        "1.8 m",
+        "Sand",
+        "Heron | 3.1 m |",
+        "Silt |",
+        "## Field notes",
+        "- Repeat the transect at dusk.",
+        "- Record water temperature and salinity.",
+        "> A café on the quay marks the end of the transect.",
+        "'''swift",
+        "let readings = [2.4, 1.8, 3.1]",
+        "Evening sample: 13 °C - clear water."
+      ]
+    },
+    {
+      "name": "preview-light-1180: fixture body visible in pixels",
+      "pass": true,
+      "recognized": [
+        "New Tab",
+        "survey.md",
+        "Preview",
+        "Edit",
+        "Narrow",
+        "Estuary survey",
+        "At low tide, the eastern channel splits along the gravel shelf. The morning crew logged three stations",
+        "before the water turned.",
+        "Station readings",
+        "Station",
+        "Alder",
+        "Willow",
+        "Heron",
+        "Depth",
+        "2.4 m",
+        "1.8 m",
+        "3.1 m",
+        "Bottom",
+        "Gravel",
+        "Sand",
+        "Silt",
+        "Field notes",
+        "• Repeat the transect at dusk.",
+        "• Record water temperature and salinity.",
+        "A café on the quay marks the end of the transect.",
+        "let readings = [2.4, 1.8, 3.1]"
+      ]
+    },
+    {
+      "name": "preview-dark-1180: fixture body visible in pixels",
+      "pass": true,
+      "recognized": [
+        "New Tab",
+        "survey.md",
+        "Preview",
+        "Edit",
+        "Full Width •",
+        "Estuary survey",
+        "At low tide, the eastern channel splits along the gravel shelf. The morning crew logged three stations before the water turned.",
+        "Station readings",
+        "Station",
+        "Alder",
+        "Willow",
+        "Heron",
+        "Depth",
+        "2.4 m",
+        "1.8 m",
+        "3.1 m",
+        "Bottom",
+        "Gravel",
+        "Sand",
+        "Silt",
+        "Field notes",
+        "• _ Repeat the transect at dusk.",
+        "• Record water temperature and salinity.",
+        "A café on the quay marks the end of the transect.",
+        "let readings = [2.4, 1.8, 3.1]"
+      ]
+    },
+    {
+      "name": "preview-dark-700: fixture body visible in pixels",
+      "pass": true,
+      "recognized": [
+        "New Tab",
+        "S",
+        "survey.md",
+        "Preview",
+        "Edit",
+        "Estuary survey",
+        "At low tide, the eastern channel splits along the gravel shelf. The morning crew logged",
+        "three stations before the water turned.",
+        "Station readings",
+        "Station",
+        "Alder",
+        "Willow",
+        "Heron",
+        "Depth",
+        "2.4 m",
+        "1.8 m",
+        "3.1 m",
+        "Bottom",
+        "Gravel",
+        "Sand",
+        "Silt",
+        "Field notes",
+        "• Repeat the transect at dusk.",
+        "• Record water temperature and salinity.",
+        "A café on the quay marks the end of the transect.",
+        "let readings = [2.4, 1.8, 3.11"
+      ]
+    },
+    {
+      "name": "preview-light-700: fixture body visible in pixels",
+      "pass": true,
+      "recognized": [
+        "New Tab",
+        "s survey.md",
+        "Preview",
+        "Edit",
+        "Estuary survey",
+        "At low tide, the eastern channel splits along the gravel shelf. The morning crew logged",
+        "three stations before the water turned.",
+        "Station readings",
+        "Station",
+        "Alder",
+        "Willow",
+        "Heron",
+        "Depth",
+        "2.4 m",
+        "1.8 m",
+        "3.1 m",
+        "Bottom",
+        "Gravel",
+        "Sand",
+        "Silt",
+        "Field notes",
+        "• Repeat the transect at dusk.",
+        "• Record water temperature and salinity.",
+        "A café on the quay marks the end of the transect.",
+        "let readings = [2.4, 1.8, 3.1]"
+      ]
+    }
+  ],
+  "screenshots": {
+    "preview-light-1180": {
+      "points": [
+        1180,
+        760
+      ],
+      "saved": "screenshots/preview-light-1180.png",
+      "lights": [
+        [
+          19,
+          26
+        ],
+        [
+          42,
+          26
+        ],
+        [
+          65,
+          26
+        ]
+      ],
+      "pixels": [
+        2360,
+        1520
+      ],
+      "ocr": [
+        "New Tab",
+        "survey.md",
+        "Preview",
+        "Edit",
+        "Narrow",
+        "Estuary survey",
+        "At low tide, the eastern channel splits along the gravel shelf. The morning crew logged three stations",
+        "before the water turned.",
+        "Station readings",
+        "Station",
+        "Alder",
+        "Willow",
+        "Heron",
+        "Depth",
+        "2.4 m",
+        "1.8 m",
+        "3.1 m",
+        "Bottom",
+        "Gravel",
+        "Sand",
+        "Silt",
+        "Field notes",
+        "• Repeat the transect at dusk.",
+        "• Record water temperature and salinity.",
+        "A café on the quay marks the end of the transect.",
+        "let readings = [2.4, 1.8, 3.1]"
+      ]
+    },
+    "preview-dark-1180": {
+      "pixels": [
+        2360,
+        1520
+      ],
+      "lights": [
+        [
+          19,
+          26
+        ],
+        [
+          42,
+          26
+        ],
+        [
+          65,
+          26
+        ]
+      ],
+      "saved": "screenshots/preview-dark-1180.png",
+      "points": [
+        1180,
+        760
+      ],
+      "ocr": [
+        "New Tab",
+        "survey.md",
+        "Preview",
+        "Edit",
+        "Full Width •",
+        "Estuary survey",
+        "At low tide, the eastern channel splits along the gravel shelf. The morning crew logged three stations before the water turned.",
+        "Station readings",
+        "Station",
+        "Alder",
+        "Willow",
+        "Heron",
+        "Depth",
+        "2.4 m",
+        "1.8 m",
+        "3.1 m",
+        "Bottom",
+        "Gravel",
+        "Sand",
+        "Silt",
+        "Field notes",
+        "• _ Repeat the transect at dusk.",
+        "• Record water temperature and salinity.",
+        "A café on the quay marks the end of the transect.",
+        "let readings = [2.4, 1.8, 3.1]"
+      ]
+    },
+    "preview-dark-700": {
+      "saved": "screenshots/preview-dark-700.png",
+      "pixels": [
+        1400,
+        1520
+      ],
+      "lights": [
+        [
+          19,
+          26
+        ],
+        [
+          42,
+          26
+        ],
+        [
+          65,
+          26
+        ]
+      ],
+      "points": [
+        700,
+        760
+      ],
+      "ocr": [
+        "New Tab",
+        "S",
+        "survey.md",
+        "Preview",
+        "Edit",
+        "Estuary survey",
+        "At low tide, the eastern channel splits along the gravel shelf. The morning crew logged",
+        "three stations before the water turned.",
+        "Station readings",
+        "Station",
+        "Alder",
+        "Willow",
+        "Heron",
+        "Depth",
+        "2.4 m",
+        "1.8 m",
+        "3.1 m",
+        "Bottom",
+        "Gravel",
+        "Sand",
+        "Silt",
+        "Field notes",
+        "• Repeat the transect at dusk.",
+        "• Record water temperature and salinity.",
+        "A café on the quay marks the end of the transect.",
+        "let readings = [2.4, 1.8, 3.11"
+      ]
+    },
+    "preview-light-700": {
+      "lights": [
+        [
+          19,
+          26
+        ],
+        [
+          42,
+          26
+        ],
+        [
+          65,
+          26
+        ]
+      ],
+      "saved": "screenshots/preview-light-700.png",
+      "points": [
+        700,
+        760
+      ],
+      "pixels": [
+        1400,
+        1520
+      ],
+      "ocr": [
+        "New Tab",
+        "s survey.md",
+        "Preview",
+        "Edit",
+        "Estuary survey",
+        "At low tide, the eastern channel splits along the gravel shelf. The morning crew logged",
+        "three stations before the water turned.",
+        "Station readings",
+        "Station",
+        "Alder",
+        "Willow",
+        "Heron",
+        "Depth",
+        "2.4 m",
+        "1.8 m",
+        "3.1 m",
+        "Bottom",
+        "Gravel",
+        "Sand",
+        "Silt",
+        "Field notes",
+        "• Repeat the transect at dusk.",
+        "• Record water temperature and salinity.",
+        "A café on the quay marks the end of the transect.",
+        "let readings = [2.4, 1.8, 3.1]"
+      ]
+    },
+    "source-light-700": {
+      "lights": [
+        [
+          19,
+          26
+        ],
+        [
+          42,
+          26
+        ],
+        [
+          65,
+          26
+        ]
+      ],
+      "points": [
+        700,
+        760
+      ],
+      "pixels": [
+        1400,
+        1520
+      ],
+      "saved": "screenshots/source-light-700.png",
+      "ocr": [
+        "New Tab",
+        "s survey.md",
+        "<",
+        "> c",
+        "Preview",
+        "Edit",
+        "Edited",
+        "Save",
+        "# Estuary survey",
+        "At low tide, the **eastern channel** splits along the gravel shelf.",
+        "The morning crew logged three stations before the water turned.",
+        "## Station readings",
+        "Station | Depth Bottom",
+        "Alder | 2.4 m Gravel",
+        "Willow",
+        "1.8 m",
+        "Sand",
+        "Heron | 3.1 m |",
+        "Silt |",
+        "## Field notes",
+        "- Repeat the transect at dusk.",
+        "- Record water temperature and salinity.",
+        "> A café on the quay marks the end of the transect.",
+        "'''swift",
+        "let readings = [2.4, 1.8, 3.1]",
+        "Evening sample: 13 °C - clear water."
+      ]
+    },
+    "source-dark-1180": {
+      "pixels": [
+        2360,
+        1520
+      ],
+      "lights": [
+        [
+          19,
+          26
+        ],
+        [
+          42,
+          26
+        ],
+        [
+          65,
+          26
+        ]
+      ],
+      "points": [
+        1180,
+        760
+      ],
+      "saved": "screenshots/source-dark-1180.png",
+      "ocr": [
+        "New Tab",
+        "survey.md",
+        "Preview",
+        "Edit",
+        "Edited Save",
+        "# Estuary survey",
+        "At low tide,",
+        "The morning",
+        "**eastern channel** splits along the gravel shelf.",
+        "crew logged three stations before the water turned.",
+        "## Station readings",
+        "Station | Depth |",
+        "Bottom",
+        "Alder",
+        "2.4 m",
+        "Gravel",
+        "Willow | 1.8 m | Sand |",
+        "Heron | 3.1 m | Silt |",
+        "## Field notes",
+        "- Repeat the transect at dusk.",
+        "- Record water temperature and salinity.",
+        "> A cafe on the quay marks the end of the transect.",
+        "'' swift",
+        "let readings = [2.4, 1.8, 3.1]",
+        "Evening sample: 13 °C - clear water.",
+        "Estuary survey",
+        "At low tide, the eastern channel splits along the gravel shelf. The morning",
+        "crew logged three stations before the water turned.",
+        "Station readings",
+        "Station",
+        "Alder",
+        "Willow",
+        "Heron",
+        "Depth",
+        "2.4 m",
+        "1.8 m",
+        "Bottom",
+        "Gravel",
+        "Sand",
+        "3.1 m",
+        "Silt",
+        "Field notes",
+        "• Repeat the transect at dusk.",
+        "• Record water temperature and salinity.",
+        "A cafe on the quay marks the end of the transect.",
+        "let readings = I2.4, 1.8, 3.1l",
+        "Evening sample: 13 °C - clear water."
+      ]
+    }
+  }
+}

@@ -1,0 +1,518 @@
+{
+  "macOS": "27.2.1",
+  "machine": "arm64",
+  "variants": {
+    "12.2.0 mermaid.min.js": {
+      "size": {
+        "files": 1,
+        "raw": 5494801,
+        "gzip9_per_file": 1566718
+      },
+      "licenseHeader": [
+        "The MIT License (MIT)",
+        "",
+        "Copyright (c) 2014 - 2022 Knut Sveidqvist"
+      ],
+      "run": {
+        "resources": [
+          "index.html",
+          "mermaid.min.js",
+          "check.js"
+        ],
+        "result": {
+          "architecture": {
+            "kind": "svg",
+            "viewBox": "-40 -22 160 179.5625"
+          },
+          "flow": {
+            "kind": "svg",
+            "viewBox": "4 4 471.03125 254.1875"
+          },
+          "invalid": {
+            "kind": "fallback",
+            "message": "Error: Parse error on line 3:\n...art TDA[unfinished\n---------------------^\nExpecting 'SQE', 'DOUBLECIRCLEEND', 'PE', '-)', 'STADIUMEND', 'SUBROUTINEEND', 'PIPE', 'CYLINDEREND', 'DIAMOND_STOP', 'TAGEND', 'TRAPEND', 'INVTRAPEND', 'UNICODE_TEXT', 'TEXT', 'TAGSTART', got '1'",
+            "sourceIntact": true
+          },
+          "mindmap": {
+            "kind": "svg",
+            "viewBox": "5 5 220.88876342773438 90.878662109375"
+          },
+          "pie": {
+            "kind": "svg",
+            "viewBox": "0 0 555.265625 450"
+          },
+          "sequence": {
+            "kind": "svg",
+            "viewBox": "-50 -10 450 317"
+          }
+        }
+      }
+    },
+    "12.2.0 mermaid.esm.min.mjs": {
+      "size": {
+        "files": 105,
+        "raw": 5394037,
+        "gzip9_per_file": 1578609
+      },
+      "licenseHeader": [
+        "The MIT License (MIT)",
+        "",
+        "Copyright (c) 2014 - 2022 Knut Sveidqvist"
+      ],
+      "run": {
+        "resources": [
+          "index.html",
+          "check.js",
+          "mermaid.esm.min.mjs",
+          "chunks/mermaid.esm.min/chunk-674HQBI4.mjs",
+          "chunks/mermaid.esm.min/chunk-GDOATIN3.mjs",
+          "chunks/mermaid.esm.min/chunk-IER4RZHT.mjs",
+          "chunks/mermaid.esm.min/chunk-MFYRHTYG.mjs",
+          "chunks/mermaid.esm.min/chunk-LGKD3V67.mjs",
+          "chunks/mermaid.esm.min/chunk-XUG7IRDC.mjs",
+          "chunks/mermaid.esm.min/chunk-4GHFHL4L.mjs",
+          "chunks/mermaid.esm.min/chunk-KJ5T2YZX.mjs",
+          "chunks/mermaid.esm.min/chunk-F6PIGZHG.mjs",
+          "chunks/mermaid.esm.min/chunk-MMC4O45A.mjs",
+          "chunks/mermaid.esm.min/chunk-XGFVAD2T.mjs",
+          "chunks/mermaid.esm.min/chunk-YX6CVSZ3.mjs",
+          "chunks/mermaid.esm.min/chunk-MIE3LDYP.mjs",
+          "chunks/mermaid.esm.min/chunk-GHI2JMQX.mjs",
+          "chunks/mermaid.esm.min/chunk-ZZ52EIBP.mjs",
+          "chunks/mermaid.esm.min/chunk-FWWDAFD2.mjs",
+          "chunks/mermaid.esm.min/chunk-L2B47AAZ.mjs",
+          "chunks/mermaid.esm.min/chunk-QVIEFLGF.mjs",
+          "chunks/mermaid.esm.min/flowDiagram-KMDKLPNL.mjs",
+          "chunks/mermaid.esm.min/chunk-7P5HNUOW.mjs",
+          "chunks/mermaid.esm.min/chunk-BOZ75642.mjs",
+          "chunks/mermaid.esm.min/chunk-SDIBIOXT.mjs",
+          "chunks/mermaid.esm.min/chunk-DXAG4NAJ.mjs",
+          "chunks/mermaid.esm.min/chunk-3KU6CYTB.mjs",
+          "chunks/mermaid.esm.min/elk-7HBNN7NY.mjs",
+          "chunks/mermaid.esm.min/chunk-TRWJJ4LR.mjs",
+          "chunks/mermaid.esm.min/chunk-KTS5TP6K.mjs",
+          "chunks/mermaid.esm.min/chunk-D36F7FYG.mjs",
+          "chunks/mermaid.esm.min/sequenceDiagram-OV7DSCPC.mjs",
+          "chunks/mermaid.esm.min/chunk-FNR2RGIF.mjs",
+          "chunks/mermaid.esm.min/pieDiagram-7BIPEFMD.mjs",
+          "chunks/mermaid.esm.min/chunk-V3KJR4XU.mjs",
+          "chunks/mermaid.esm.min/chunk-H2SWLY5Y.mjs",
+          "chunks/mermaid.esm.min/chunk-DFAUXGQ3.mjs",
+          "chunks/mermaid.esm.min/chunk-XOUW2DEQ.mjs",
+          "chunks/mermaid.esm.min/chunk-JOOTFCOX.mjs",
+          "chunks/mermaid.esm.min/chunk-GDTRMLOK.mjs",
+          "chunks/mermaid.esm.min/chunk-AJJEVQBW.mjs",
+          "chunks/mermaid.esm.min/chunk-C5JO3OR4.mjs",
+          "chunks/mermaid.esm.min/chunk-5EYK72AM.mjs",
+          "chunks/mermaid.esm.min/chunk-CJ6WPRXO.mjs",
+          "chunks/mermaid.esm.min/chunk-ADJWZCCI.mjs",
+          "chunks/mermaid.esm.min/chunk-EW3V7WDR.mjs",
+          "chunks/mermaid.esm.min/chunk-LFUUSPDU.mjs",
+          "chunks/mermaid.esm.min/chunk-A2CVJI47.mjs",
+          "chunks/mermaid.esm.min/chunk-5OZTHVBM.mjs",
+          "chunks/mermaid.esm.min/chunk-XS6APLAC.mjs",
+          "chunks/mermaid.esm.min/chunk-USJJLVIZ.mjs",
+          "chunks/mermaid.esm.min/chunk-WLHZKB66.mjs",
+          "chunks/mermaid.esm.min/pie-XZMESJXO-Q2BLAFAQ.mjs",
+          "chunks/mermaid.esm.min/mindmap-definition-O75EZIMS.mjs",
+          "chunks/mermaid.esm.min/cose-bilkent-MSIMRU2B.mjs",
+          "chunks/mermaid.esm.min/chunk-PKJCTQEK.mjs",
+          "chunks/mermaid.esm.min/architectureDiagram-FWCGMENZ.mjs",
+          "chunks/mermaid.esm.min/architecture-WOLXFQ4H-GHTOFUQ5.mjs"
+        ],
+        "result": {
+          "architecture": {
+            "kind": "svg",
+            "viewBox": "-40 -22 160 179.5625"
+          },
+          "flow": {
+            "kind": "svg",
+            "viewBox": "4 4 471.03125 254.1875"
+          },
+          "invalid": {
+            "kind": "fallback",
+            "message": "Error: Parse error on line 3:\n...art TDA[unfinished\n---------------------^\nExpecting 'SQE', 'DOUBLECIRCLEEND', 'PE', '-)', 'STADIUMEND', 'SUBROUTINEEND', 'PIPE', 'CYLINDEREND', 'DIAMOND_STOP', 'TAGEND', 'TRAPEND', 'INVTRAPEND', 'UNICODE_TEXT', 'TEXT', 'TAGSTART', got '1'",
+            "sourceIntact": true
+          },
+          "mindmap": {
+            "kind": "svg",
+            "viewBox": "5 5 220.88876342773438 90.878662109375"
+          },
+          "pie": {
+            "kind": "svg",
+            "viewBox": "0 0 555.265625 450"
+          },
+          "sequence": {
+            "kind": "svg",
+            "viewBox": "-50 -10 450 317"
+          }
+        }
+      },
+      "flow_sequence_subset": {
+        "size": {
+          "files": 31,
+          "raw": 2587153,
+          "gzip9_per_file": 769354
+        },
+        "replay": {
+          "resources": [
+            "index.html",
+            "check.js",
+            "mermaid.esm.min.mjs",
+            "chunks/mermaid.esm.min/chunk-674HQBI4.mjs",
+            "chunks/mermaid.esm.min/chunk-GDOATIN3.mjs",
+            "chunks/mermaid.esm.min/chunk-IER4RZHT.mjs",
+            "chunks/mermaid.esm.min/chunk-MFYRHTYG.mjs",
+            "chunks/mermaid.esm.min/chunk-LGKD3V67.mjs",
+            "chunks/mermaid.esm.min/chunk-XUG7IRDC.mjs",
+            "chunks/mermaid.esm.min/chunk-4GHFHL4L.mjs",
+            "chunks/mermaid.esm.min/chunk-KJ5T2YZX.mjs",
+            "chunks/mermaid.esm.min/chunk-F6PIGZHG.mjs",
+            "chunks/mermaid.esm.min/chunk-MMC4O45A.mjs",
+            "chunks/mermaid.esm.min/chunk-XGFVAD2T.mjs",
+            "chunks/mermaid.esm.min/chunk-YX6CVSZ3.mjs",
+            "chunks/mermaid.esm.min/chunk-MIE3LDYP.mjs",
+            "chunks/mermaid.esm.min/chunk-GHI2JMQX.mjs",
+            "chunks/mermaid.esm.min/chunk-ZZ52EIBP.mjs",
+            "chunks/mermaid.esm.min/chunk-FWWDAFD2.mjs",
+            "chunks/mermaid.esm.min/chunk-L2B47AAZ.mjs",
+            "chunks/mermaid.esm.min/chunk-QVIEFLGF.mjs",
+            "chunks/mermaid.esm.min/flowDiagram-KMDKLPNL.mjs",
+            "chunks/mermaid.esm.min/chunk-7P5HNUOW.mjs",
+            "chunks/mermaid.esm.min/chunk-BOZ75642.mjs",
+            "chunks/mermaid.esm.min/chunk-SDIBIOXT.mjs",
+            "chunks/mermaid.esm.min/chunk-DXAG4NAJ.mjs",
+            "chunks/mermaid.esm.min/chunk-3KU6CYTB.mjs",
+            "chunks/mermaid.esm.min/elk-7HBNN7NY.mjs",
+            "chunks/mermaid.esm.min/chunk-TRWJJ4LR.mjs",
+            "chunks/mermaid.esm.min/chunk-KTS5TP6K.mjs",
+            "chunks/mermaid.esm.min/chunk-D36F7FYG.mjs",
+            "chunks/mermaid.esm.min/sequenceDiagram-OV7DSCPC.mjs",
+            "chunks/mermaid.esm.min/chunk-FNR2RGIF.mjs"
+          ],
+          "result": {
+            "flow": {
+              "kind": "svg",
+              "viewBox": "4 4 471.03125 254.1875"
+            },
+            "invalid": {
+              "kind": "fallback",
+              "message": "Error: Parse error on line 3:\n...art TDA[unfinished\n---------------------^\nExpecting 'SQE', 'DOUBLECIRCLEEND', 'PE', '-)', 'STADIUMEND', 'SUBROUTINEEND', 'PIPE', 'CYLINDEREND', 'DIAMOND_STOP', 'TAGEND', 'TRAPEND', 'INVTRAPEND', 'UNICODE_TEXT', 'TEXT', 'TAGSTART', got '1'",
+              "sourceIntact": true
+            },
+            "sequence": {
+              "kind": "svg",
+              "viewBox": "-50 -10 450 317"
+            }
+          }
+        }
+      }
+    },
+    "12.2.0 mermaid.tiny.js": {
+      "size": {
+        "files": 1,
+        "raw": 2811424,
+        "gzip9_per_file": 743777
+      },
+      "licenseHeader": [
+        "The MIT License (MIT)",
+        "",
+        "Copyright (c) 2014 - 2022 Knut Sveidqvist"
+      ],
+      "run": {
+        "resources": [
+          "index.html",
+          "mermaid.tiny.js",
+          "check.js"
+        ],
+        "result": {
+          "architecture": {
+            "kind": "fallback",
+            "message": "UnknownDiagramError: No diagram type detected matching given configuration for text: architecture-beta\nservice db(database)[Store]",
+            "sourceIntact": true
+          },
+          "flow": {
+            "kind": "svg",
+            "viewBox": "0 0 254.59375 399.78125"
+          },
+          "invalid": {
+            "kind": "fallback",
+            "message": "Error: Parse error on line 3:\n...art TDA[unfinished\n---------------------^\nExpecting 'SQE', 'DOUBLECIRCLEEND', 'PE', '-)', 'STADIUMEND', 'SUBROUTINEEND', 'PIPE', 'CYLINDEREND', 'DIAMOND_STOP', 'TAGEND', 'TRAPEND', 'INVTRAPEND', 'UNICODE_TEXT', 'TEXT', 'TAGSTART', got '1'",
+            "sourceIntact": true
+          },
+          "mindmap": {
+            "kind": "fallback",
+            "message": "UnknownDiagramError: No diagram type detected matching given configuration for text: mindmap\n  root((Parent))\n    Child",
+            "sourceIntact": true
+          },
+          "pie": {
+            "kind": "svg",
+            "viewBox": "0 0 555.265625 450"
+          },
+          "sequence": {
+            "kind": "svg",
+            "viewBox": "-50 -10 450 317"
+          }
+        }
+      }
+    },
+    "12.4.1 mermaid.min.js": {
+      "size": {
+        "files": 1,
+        "raw": 5757583,
+        "gzip9_per_file": 1657417
+      },
+      "licenseHeader": [
+        "The MIT License (MIT)",
+        "",
+        "Copyright (c) 2014 - 2022 Knut Sveidqvist"
+      ],
+      "run": {
+        "resources": [
+          "index.html",
+          "mermaid.min.js",
+          "check.js"
+        ],
+        "result": {
+          "architecture": {
+            "kind": "svg",
+            "viewBox": "-40 -22 160 179.5625"
+          },
+          "flow": {
+            "kind": "svg",
+            "viewBox": "4 4 471.03125 254.1875"
+          },
+          "invalid": {
+            "kind": "fallback",
+            "message": "Error: Parse error on line 3:\n...art TDA[unfinished\n---------------------^\nExpecting 'SQE', 'DOUBLECIRCLEEND', 'PE', '-)', 'STADIUMEND', 'SUBROUTINEEND', 'PIPE', 'CYLINDEREND', 'DIAMOND_STOP', 'TAGEND', 'TRAPEND', 'INVTRAPEND', 'UNICODE_TEXT', 'TEXT', 'TAGSTART', got '1'",
+            "sourceIntact": true
+          },
+          "mindmap": {
+            "kind": "svg",
+            "viewBox": "5 5 220.88876342773438 90.878662109375"
+          },
+          "pie": {
+            "kind": "svg",
+            "viewBox": "0 0 555.265625 450"
+          },
+          "sequence": {
+            "kind": "svg",
+            "viewBox": "-50 -10 450 317"
+          }
+        }
+      }
+    },
+    "12.4.1 mermaid.esm.min.mjs": {
+      "size": {
+        "files": 110,
+        "raw": 5649117,
+        "gzip9_per_file": 1668731
+      },
+      "licenseHeader": [
+        "The MIT License (MIT)",
+        "",
+        "Copyright (c) 2014 - 2022 Knut Sveidqvist"
+      ],
+      "run": {
+        "resources": [
+          "index.html",
+          "check.js",
+          "mermaid.esm.min.mjs",
+          "chunks/mermaid.esm.min/chunk-E7JTVMZO.mjs",
+          "chunks/mermaid.esm.min/chunk-IJTDMCXQ.mjs",
+          "chunks/mermaid.esm.min/chunk-N6HA57SN.mjs",
+          "chunks/mermaid.esm.min/chunk-5LJW3EUZ.mjs",
+          "chunks/mermaid.esm.min/chunk-I3TGAWCN.mjs",
+          "chunks/mermaid.esm.min/chunk-MTL3NAOM.mjs",
+          "chunks/mermaid.esm.min/chunk-PJ2FCULI.mjs",
+          "chunks/mermaid.esm.min/chunk-CBDDXUFN.mjs",
+          "chunks/mermaid.esm.min/chunk-JENJ2NYI.mjs",
+          "chunks/mermaid.esm.min/chunk-J3HIBH47.mjs",
+          "chunks/mermaid.esm.min/chunk-PNVTB6QF.mjs",
+          "chunks/mermaid.esm.min/chunk-QMVAV2W2.mjs",
+          "chunks/mermaid.esm.min/chunk-JMS3MFCX.mjs",
+          "chunks/mermaid.esm.min/chunk-3A3SYRXV.mjs",
+          "chunks/mermaid.esm.min/chunk-VHEAKMU3.mjs",
+          "chunks/mermaid.esm.min/chunk-OI4SXON4.mjs",
+          "chunks/mermaid.esm.min/chunk-NXZFCOWJ.mjs",
+          "chunks/mermaid.esm.min/chunk-V3YWWTDH.mjs",
+          "chunks/mermaid.esm.min/flowDiagram-M3YSHZ5E.mjs",
+          "chunks/mermaid.esm.min/chunk-MQIIWTNC.mjs",
+          "chunks/mermaid.esm.min/chunk-FM3EP27M.mjs",
+          "chunks/mermaid.esm.min/chunk-A3LLD7C6.mjs",
+          "chunks/mermaid.esm.min/chunk-6DPSTMCU.mjs",
+          "chunks/mermaid.esm.min/chunk-CG7VIXT6.mjs",
+          "chunks/mermaid.esm.min/chunk-DLH2IEIQ.mjs",
+          "chunks/mermaid.esm.min/chunk-3UAVOGSN.mjs",
+          "chunks/mermaid.esm.min/elk-QQWTBHY4.mjs",
+          "chunks/mermaid.esm.min/chunk-ELN4OFEY.mjs",
+          "chunks/mermaid.esm.min/chunk-CQYJW6SN.mjs",
+          "chunks/mermaid.esm.min/chunk-H3Y7VZGV.mjs",
+          "chunks/mermaid.esm.min/sequenceDiagram-DCJAD4SQ.mjs",
+          "chunks/mermaid.esm.min/chunk-ZJBQKVUR.mjs",
+          "chunks/mermaid.esm.min/pieDiagram-PMG6VW6Z.mjs",
+          "chunks/mermaid.esm.min/chunk-N3CUNPOK.mjs",
+          "chunks/mermaid.esm.min/chunk-FAPANIXW.mjs",
+          "chunks/mermaid.esm.min/chunk-ETFDQZFQ.mjs",
+          "chunks/mermaid.esm.min/chunk-EKDPPX6U.mjs",
+          "chunks/mermaid.esm.min/chunk-QQEUQRS4.mjs",
+          "chunks/mermaid.esm.min/chunk-OO6OXEJO.mjs",
+          "chunks/mermaid.esm.min/chunk-SQB72GJH.mjs",
+          "chunks/mermaid.esm.min/chunk-FB4HB4A2.mjs",
+          "chunks/mermaid.esm.min/chunk-FCGY7WDG.mjs",
+          "chunks/mermaid.esm.min/chunk-PHMQW7SG.mjs",
+          "chunks/mermaid.esm.min/chunk-OWKPCAA4.mjs",
+          "chunks/mermaid.esm.min/chunk-XU3RQ3PZ.mjs",
+          "chunks/mermaid.esm.min/chunk-6GTQGJNM.mjs",
+          "chunks/mermaid.esm.min/chunk-4J7XMMR5.mjs",
+          "chunks/mermaid.esm.min/chunk-S2SV4DS7.mjs",
+          "chunks/mermaid.esm.min/chunk-QQ4VTD2Z.mjs",
+          "chunks/mermaid.esm.min/chunk-G35KUZXD.mjs",
+          "chunks/mermaid.esm.min/chunk-MWUZ53VY.mjs",
+          "chunks/mermaid.esm.min/pie-BMGGJ4DP-PPLMLEAI.mjs",
+          "chunks/mermaid.esm.min/mindmap-definition-2D7YT2ZJ.mjs",
+          "chunks/mermaid.esm.min/cose-bilkent-U4P6ZWTA.mjs",
+          "chunks/mermaid.esm.min/chunk-CPAW7BRR.mjs",
+          "chunks/mermaid.esm.min/architectureDiagram-IL7IU62B.mjs",
+          "chunks/mermaid.esm.min/architecture-LC7QOZUM-5NGVVLDI.mjs"
+        ],
+        "result": {
+          "architecture": {
+            "kind": "svg",
+            "viewBox": "-40 -22 160 179.5625"
+          },
+          "flow": {
+            "kind": "svg",
+            "viewBox": "4 4 471.03125 254.1875"
+          },
+          "invalid": {
+            "kind": "fallback",
+            "message": "Error: Parse error on line 3:\n...art TDA[unfinished\n---------------------^\nExpecting 'SQE', 'DOUBLECIRCLEEND', 'PE', '-)', 'STADIUMEND', 'SUBROUTINEEND', 'PIPE', 'CYLINDEREND', 'DIAMOND_STOP', 'TAGEND', 'TRAPEND', 'INVTRAPEND', 'UNICODE_TEXT', 'TEXT', 'TAGSTART', got '1'",
+            "sourceIntact": true
+          },
+          "mindmap": {
+            "kind": "svg",
+            "viewBox": "5 5 220.88876342773438 90.878662109375"
+          },
+          "pie": {
+            "kind": "svg",
+            "viewBox": "0 0 555.265625 450"
+          },
+          "sequence": {
+            "kind": "svg",
+            "viewBox": "-50 -10 450 317"
+          }
+        }
+      },
+      "flow_sequence_subset": {
+        "size": {
+          "files": 33,
+          "raw": 2625782,
+          "gzip9_per_file": 782904
+        },
+        "replay": {
+          "resources": [
+            "index.html",
+            "check.js",
+            "mermaid.esm.min.mjs",
+            "chunks/mermaid.esm.min/chunk-E7JTVMZO.mjs",
+            "chunks/mermaid.esm.min/chunk-IJTDMCXQ.mjs",
+            "chunks/mermaid.esm.min/chunk-N6HA57SN.mjs",
+            "chunks/mermaid.esm.min/chunk-5LJW3EUZ.mjs",
+            "chunks/mermaid.esm.min/chunk-I3TGAWCN.mjs",
+            "chunks/mermaid.esm.min/chunk-MTL3NAOM.mjs",
+            "chunks/mermaid.esm.min/chunk-PJ2FCULI.mjs",
+            "chunks/mermaid.esm.min/chunk-CBDDXUFN.mjs",
+            "chunks/mermaid.esm.min/chunk-JENJ2NYI.mjs",
+            "chunks/mermaid.esm.min/chunk-J3HIBH47.mjs",
+            "chunks/mermaid.esm.min/chunk-PNVTB6QF.mjs",
+            "chunks/mermaid.esm.min/chunk-QMVAV2W2.mjs",
+            "chunks/mermaid.esm.min/chunk-JMS3MFCX.mjs",
+            "chunks/mermaid.esm.min/chunk-3A3SYRXV.mjs",
+            "chunks/mermaid.esm.min/chunk-VHEAKMU3.mjs",
+            "chunks/mermaid.esm.min/chunk-OI4SXON4.mjs",
+            "chunks/mermaid.esm.min/chunk-NXZFCOWJ.mjs",
+            "chunks/mermaid.esm.min/chunk-V3YWWTDH.mjs",
+            "chunks/mermaid.esm.min/flowDiagram-M3YSHZ5E.mjs",
+            "chunks/mermaid.esm.min/chunk-MQIIWTNC.mjs",
+            "chunks/mermaid.esm.min/chunk-FM3EP27M.mjs",
+            "chunks/mermaid.esm.min/chunk-A3LLD7C6.mjs",
+            "chunks/mermaid.esm.min/chunk-6DPSTMCU.mjs",
+            "chunks/mermaid.esm.min/chunk-CG7VIXT6.mjs",
+            "chunks/mermaid.esm.min/chunk-DLH2IEIQ.mjs",
+            "chunks/mermaid.esm.min/chunk-3UAVOGSN.mjs",
+            "chunks/mermaid.esm.min/elk-QQWTBHY4.mjs",
+            "chunks/mermaid.esm.min/chunk-ELN4OFEY.mjs",
+            "chunks/mermaid.esm.min/chunk-CQYJW6SN.mjs",
+            "chunks/mermaid.esm.min/chunk-H3Y7VZGV.mjs",
+            "chunks/mermaid.esm.min/sequenceDiagram-DCJAD4SQ.mjs",
+            "chunks/mermaid.esm.min/chunk-ZJBQKVUR.mjs"
+          ],
+          "result": {
+            "flow": {
+              "kind": "svg",
+              "viewBox": "4 4 471.03125 254.1875"
+            },
+            "invalid": {
+              "kind": "fallback",
+              "message": "Error: Parse error on line 3:\n...art TDA[unfinished\n---------------------^\nExpecting 'SQE', 'DOUBLECIRCLEEND', 'PE', '-)', 'STADIUMEND', 'SUBROUTINEEND', 'PIPE', 'CYLINDEREND', 'DIAMOND_STOP', 'TAGEND', 'TRAPEND', 'INVTRAPEND', 'UNICODE_TEXT', 'TEXT', 'TAGSTART', got '1'",
+              "sourceIntact": true
+            },
+            "sequence": {
+              "kind": "svg",
+              "viewBox": "-50 -10 450 317"
+            }
+          }
+        }
+      }
+    },
+    "12.4.1 mermaid.tiny.js": {
+      "size": {
+        "files": 1,
+        "raw": 3067636,
+        "gzip9_per_file": 834072
+      },
+      "licenseHeader": [
+        "The MIT License (MIT)",
+        "",
+        "Copyright (c) 2014 - 2022 Knut Sveidqvist"
+      ],
+      "run": {
+        "resources": [
+          "index.html",
+          "mermaid.tiny.js",
+          "check.js"
+        ],
+        "result": {
+          "architecture": {
+            "kind": "fallback",
+            "message": "UnknownDiagramError: No diagram type detected matching given configuration for text: architecture-beta\nservice db(database)[Store]",
+            "sourceIntact": true
+          },
+          "flow": {
+            "kind": "svg",
+            "viewBox": "0 0 254.59375 399.78125"
+          },
+          "invalid": {
+            "kind": "fallback",
+            "message": "Error: Parse error on line 3:\n...art TDA[unfinished\n---------------------^\nExpecting 'SQE', 'DOUBLECIRCLEEND', 'PE', '-)', 'STADIUMEND', 'SUBROUTINEEND', 'PIPE', 'CYLINDEREND', 'DIAMOND_STOP', 'TAGEND', 'TRAPEND', 'INVTRAPEND', 'UNICODE_TEXT', 'TEXT', 'TAGSTART', got '1'",
+            "sourceIntact": true
+          },
+          "mindmap": {
+            "kind": "fallback",
+            "message": "UnknownDiagramError: No diagram type detected matching given configuration for text: mindmap\n  root((Parent))\n    Child",
+            "sourceIntact": true
+          },
+          "pie": {
+            "kind": "svg",
+            "viewBox": "0 0 555.265625 450"
+          },
+          "sequence": {
+            "kind": "svg",
+            "viewBox": "-50 -10 450 317"
+          }
+        }
+      }
+    }
+  }
+}
