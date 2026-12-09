@@ -1,0 +1,76 @@
+{
+  "sourceCommit": "799460e6434c4c4f8c1b57eb3fb3b1406159b41d",
+  "binarySHA256": "e1f2761abdb4ec70f11afb3c1ff53da0617c32bbefa4b5770c2f0273a9cd321c",
+  "captures": [
+    [
+      "survey-raw",
+      [
+        "Estuary survey",
+        "Repeat at dusk"
+      ],
+      [
+        1920,
+        1100
+      ]
+    ],
+    [
+      "survey-preview",
+      [
+        "Estuary survey",
+        "Next pass",
+        "Repeat at dusk"
+      ],
+      [
+        1920,
+        1100
+      ]
+    ],
+    [
+      "survey-full-width",
+      [
+        "Estuary survey",
+        "Full Width"
+      ],
+      [
+        1920,
+        1100
+      ]
+    ],
+    [
+      "survey-edit",
+      [
+        "Evening sample",
+        "Edited",
+        "Station"
+      ],
+      [
+        2220,
+        1130
+      ]
+    ],
+    [
+      "survey-narrow",
+      [
+        "Estuary survey",
+        "Evening sample",
+        "Edited"
+      ],
+      [
+        1320,
+        1000
+      ]
+    ],
+    [
+      "release-source",
+      [
+        "Release checklist",
+        "Mermaid diagram source",
+        "flowchart LR"
+      ],
+      [
+        1920,
+        1000
+      ]
+    ]
+  ]
+}
