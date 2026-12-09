@@ -1,0 +1,133 @@
+{
+  "Obsidian": {
+    "build": "1.14.4",
+    "bundle_path": "/Applications/Obsidian.app",
+    "bundled_app_version": "1.14.4",
+    "frameworks_bytes_included": 522917810,
+    "hardlink_aliases": 0,
+    "logical_bytes": 552891662,
+    "main_executable_archs": [
+      "x86_64",
+      "arm64"
+    ],
+    "main_executable_bytes": 102400,
+    "mermaid_source_comment": "// Source: https://unpkg.com/mermaid@11.13.0/dist/mermaid.min.js",
+    "obsidian_asar_bytes": 27477966,
+    "packed_file_or_subtree_bytes": {
+      "app.js": 3942126,
+      "lib/codemirror": 1331416,
+      "lib/codemirror/markdown.js": 45052,
+      "lib/mathjax": 1467652,
+      "lib/mermaid.min.js": 2964042,
+      "lib/prism.min.js": 576531,
+      "lib/turndown.js": 10697
+    },
+    "symlink_paths": 14,
+    "symlink_target_string_bytes_excluded": 270,
+    "unique_regular_files": 286,
+    "unique_whole_file_content_bytes": 552879878,
+    "version": "1.14.4"
+  },
+  "Visual Studio Code": {
+    "build": "1.148.0",
+    "bundle_path": "/Applications/Visual Studio Code.app",
+    "commit": "661626d0e72f97806550790a98fb87116c9db825",
+    "extensions": {
+      "markdown-basics": {
+        "by_top_level_entry": {
+          "language-configuration.json": 728,
+          "package.json": 3516,
+          "package.nls.json": 114,
+          "snippets": 2447,
+          "syntaxes": 60461
+        },
+        "logical_bytes": 67266,
+        "unique_whole_file_content_bytes": 67266
+      },
+      "markdown-language-features": {
+        "by_top_level_entry": {
+          "README.md": 475,
+          "dist": 3372829,
+          "icon.png": 903,
+          "markdown-editor-out": 2592019,
+          "markdown-editor-src": 91334,
+          "media": 43457,
+          "notebook-out": 184799,
+          "package.json": 53620,
+          "package.nls.json": 26916,
+          "schemas": 4704
+        },
+        "logical_bytes": 6371056,
+        "unique_whole_file_content_bytes": 6371056
+      },
+      "markdown-math": {
+        "by_top_level_entry": {
+          "README.md": 246,
+          "dist": 279550,
+          "icon.png": 903,
+          "notebook-out": 562284,
+          "package.json": 1993,
+          "package.nls.json": 363,
+          "preview-styles": 416,
+          "syntaxes": 4935
+        },
+        "logical_bytes": 850690,
+        "unique_whole_file_content_bytes": 850690
+      },
+      "mermaid-markdown-features": {
+        "by_top_level_entry": {
+          "README.md": 679,
+          "ThirdPartyNotices.txt": 15300,
+          "chat-webview-out": 10708676,
+          "dist": 16847,
+          "markdown-editor-out": 19095904,
+          "markdown-preview-out": 19088004,
+          "notebook-out": 19089844,
+          "package.json": 5861,
+          "package.nls.json": 2751
+        },
+        "logical_bytes": 68023866,
+        "unique_whole_file_content_bytes": 30867170
+      }
+    },
+    "frameworks_bytes_included": 292159461,
+    "hardlink_aliases": 0,
+    "logical_bytes": 1049031485,
+    "main_executable_archs": [
+      "arm64"
+    ],
+    "main_executable_bytes": 67840,
+    "markdown_document_icon_bytes": 65674,
+    "shared_katex_packed_member_bytes": 4049436,
+    "symlink_paths": 14,
+    "symlink_target_string_bytes_excluded": 270,
+    "unique_regular_files": 3457,
+    "unique_whole_file_content_bytes": 1011248539,
+    "version": "1.148.0"
+  },
+  "Zed": {
+    "build": "20261125.161922",
+    "bundle_path": "/Applications/Zed.app",
+    "file_bytes": {
+      "Contents/Info.plist": 8395,
+      "Contents/MacOS/cli": 2771760,
+      "Contents/MacOS/git": 3578192,
+      "Contents/MacOS/zed": 176147168,
+      "Contents/Resources/Document.icns": 1118811,
+      "Contents/Resources/Zed.icns": 636662,
+      "Contents/_CodeSignature/CodeResources": 3573,
+      "Contents/embedded.provisionprofile": 12477
+    },
+    "frameworks_bytes_included": 0,
+    "hardlink_aliases": 0,
+    "logical_bytes": 184277038,
+    "main_executable_archs": [
+      "arm64"
+    ],
+    "main_executable_bytes": 176147168,
+    "symlink_paths": 0,
+    "unique_regular_files": 8,
+    "unique_whole_file_content_bytes": 184277038,
+    "version": "1.30.2"
+  }
+}

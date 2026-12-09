@@ -1,0 +1,507 @@
+{
+  "version": "1.148.0",
+  "commit": "661626d0e72f97806550790a98fb87116c9db825",
+  "os": "macOS-27.2.1-arm64-arm-64bit",
+  "cpu": "Apple M5 Pro",
+  "ramBytes": 51539607552,
+  "mode": "desktop",
+  "trial": 2,
+  "fixtures": {
+    "short": {
+      "bytes": 68,
+      "sha256": "19d9a245454dc0859e86a0b372613ed5359c925a7007d310d4e9b0f4ed323421"
+    },
+    "readme": {
+      "bytes": 16970,
+      "sha256": "5262b619bc00ccafd6d1443929d4346db0a50863efaa9d6f5dd886b6c13aae82"
+    },
+    "tables": {
+      "bytes": 9675,
+      "sha256": "589041e7d0c90f31c1c5cf777e16db910f476b8b440c5734889959490ff28e1d"
+    },
+    "prose": {
+      "bytes": 187223,
+      "sha256": "4788d3f5bc472d61c67ec0525a3ff3b905dc3d18ee90a33837f3bc99d8005b71"
+    },
+    "swift-code": {
+      "bytes": 66040,
+      "sha256": "b82ac31cea06526c96e928d3d5ce53332d255066e0fa3d6a6a674adf58ec568e"
+    },
+    "large-log": {
+      "bytes": 1087538,
+      "sha256": "0fbbd6fa897cb79fb9d208d887107fd40f916e1c6ad297ffd4d759b0e692bba9"
+    },
+    "images": {
+      "bytes": 439,
+      "sha256": "e853a6ab4ba1c58ffc1630171d1b2577b7e3370653dded94fa9ce249dda0ae88"
+    },
+    "one-diagram": {
+      "bytes": 83,
+      "sha256": "a30421b687336fd2db2061ee30612185648801f711e37baf44b7c3748c377722"
+    },
+    "ten-diagrams": {
+      "bytes": 588,
+      "sha256": "8d7e70f839f5f31473d7c4eb898574559a892d177d4c4c45ffb23dbc9a387496"
+    }
+  },
+  "generatorSha256": "d1c4ba0668d1cbf98d8fb2b4b13caef4df3808696f9fbd8f86bab7a4930199b1",
+  "extensionBundleSha256": "4d9354a814ee9f42fa73bc0bed0daa0c581fb580c2fa7c510ad8abb8e3c9dd88",
+  "runtime": {
+    "node": "24.22.1",
+    "acorn": "8.18.0",
+    "ada": "4.0.0",
+    "amaro": "1.1.11",
+    "ares": "1.34.9",
+    "brotli": "1.2.0",
+    "cldr": "48.0",
+    "icu": "78.2",
+    "llhttp": "9.4.3",
+    "merve": "1.2.2",
+    "modules": "148",
+    "napi": "10",
+    "nbytes": "0.1.4",
+    "ncrypto": "0.0.1",
+    "nghttp2": "1.70.0",
+    "nghttp3": "",
+    "ngtcp2": "",
+    "openssl": "0.0.0",
+    "simdjson": "4.6.11",
+    "simdutf": "7.7.0",
+    "sqlite": "3.53.4",
+    "tz": "2026e",
+    "undici": "7.30.1",
+    "unicode": "17.0",
+    "uv": "1.52.1",
+    "uvwasi": "0.0.23",
+    "v8": "15.0.245.31-electron.0",
+    "zlib": "1.3.2.1-motley",
+    "zstd": "1.6.0",
+    "electron": "43.8.10",
+    "chrome": "150.0.7871.250",
+    "microsoft-build": "16052126"
+  },
+  "builtin": {
+    "markdown-language-features": "10.0.0",
+    "mermaid-markdown-features": "10.0.0",
+    "markdown-math": "10.0.0"
+  },
+  "samples": {
+    "first-short": [
+      {
+        "stage": "first",
+        "textMs": 352.746,
+        "readyMs": 352.753,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 4.241,
+        "textMs": 313.898,
+        "readyMs": 313.901,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.358,
+        "textMs": 305.568,
+        "readyMs": 305.57,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.313,
+        "textMs": 304.622,
+        "readyMs": 304.624,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      }
+    ],
+    "ten-diagrams": [
+      {
+        "stage": "first",
+        "textMs": 89.855,
+        "readyMs": 247.08,
+        "ready": true,
+        "images": 0,
+        "diagrams": 10,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.995,
+        "textMs": 333.012,
+        "readyMs": 402.02,
+        "ready": true,
+        "images": 0,
+        "diagrams": 10,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.165,
+        "textMs": 324.285,
+        "readyMs": 396.598,
+        "ready": true,
+        "images": 0,
+        "diagrams": 10,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.272,
+        "textMs": 331.459,
+        "readyMs": 404.737,
+        "ready": true,
+        "images": 0,
+        "diagrams": 10,
+        "rows": 0
+      }
+    ],
+    "short": [
+      {
+        "stage": "first",
+        "textMs": 81.956,
+        "readyMs": 81.958,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.593,
+        "textMs": 313.408,
+        "readyMs": 313.41,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.106,
+        "textMs": 305.457,
+        "readyMs": 305.459,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.164,
+        "textMs": 312.1,
+        "readyMs": 312.102,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      }
+    ],
+    "readme": [
+      {
+        "stage": "first",
+        "textMs": 100.647,
+        "readyMs": 124.249,
+        "ready": true,
+        "images": 1,
+        "diagrams": 0,
+        "rows": 13
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.806,
+        "textMs": 308.195,
+        "readyMs": 308.197,
+        "ready": true,
+        "images": 1,
+        "diagrams": 0,
+        "rows": 13
+      },
+      {
+        "stage": "edit",
+        "ackMs": 2.136,
+        "textMs": 311.842,
+        "readyMs": 311.843,
+        "ready": true,
+        "images": 1,
+        "diagrams": 0,
+        "rows": 13
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.037,
+        "textMs": 305.045,
+        "readyMs": 305.047,
+        "ready": true,
+        "images": 1,
+        "diagrams": 0,
+        "rows": 13
+      }
+    ],
+    "tables": [
+      {
+        "stage": "first",
+        "textMs": 100.738,
+        "readyMs": 100.74,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 513
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.665,
+        "textMs": 311.65,
+        "readyMs": 311.651,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 513
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.179,
+        "textMs": 310.223,
+        "readyMs": 310.224,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 513
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.262,
+        "textMs": 308.608,
+        "readyMs": 308.61,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 513
+      }
+    ],
+    "prose": [
+      {
+        "stage": "first",
+        "textMs": 157.488,
+        "readyMs": 157.49,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.686,
+        "textMs": 377.662,
+        "readyMs": 377.664,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 0.86,
+        "textMs": 369.383,
+        "readyMs": 369.385,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 0.956,
+        "textMs": 371.201,
+        "readyMs": 371.202,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      }
+    ],
+    "swift-code": [
+      {
+        "stage": "first",
+        "textMs": 287.533,
+        "readyMs": 287.534,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.575,
+        "textMs": 476.781,
+        "readyMs": 476.783,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 0.823,
+        "textMs": 476.485,
+        "readyMs": 476.487,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 0.906,
+        "textMs": 475.095,
+        "readyMs": 475.095,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      }
+    ],
+    "large-log": [
+      {
+        "stage": "first",
+        "textMs": 151.905,
+        "readyMs": 151.906,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.591,
+        "textMs": 315.102,
+        "readyMs": 315.103,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 2.081,
+        "textMs": 312.775,
+        "readyMs": 312.776,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 0.848,
+        "textMs": 315.578,
+        "readyMs": 315.579,
+        "ready": true,
+        "images": 0,
+        "diagrams": 0,
+        "rows": 0
+      }
+    ],
+    "images": [
+      {
+        "stage": "first",
+        "textMs": 87.772,
+        "readyMs": 102.454,
+        "ready": true,
+        "images": 16,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.897,
+        "textMs": 306.298,
+        "readyMs": 306.298,
+        "ready": true,
+        "images": 16,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 0.978,
+        "textMs": 309.545,
+        "readyMs": 309.546,
+        "ready": true,
+        "images": 16,
+        "diagrams": 0,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 0.826,
+        "textMs": 311.541,
+        "readyMs": 311.542,
+        "ready": true,
+        "images": 16,
+        "diagrams": 0,
+        "rows": 0
+      }
+    ],
+    "one-diagram": [
+      {
+        "stage": "first",
+        "textMs": 81.42,
+        "readyMs": 130.877,
+        "ready": true,
+        "images": 0,
+        "diagrams": 1,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 1.497,
+        "textMs": 316.601,
+        "readyMs": 316.602,
+        "ready": true,
+        "images": 0,
+        "diagrams": 1,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 0.907,
+        "textMs": 309.257,
+        "readyMs": 321.459,
+        "ready": true,
+        "images": 0,
+        "diagrams": 1,
+        "rows": 0
+      },
+      {
+        "stage": "edit",
+        "ackMs": 0.977,
+        "textMs": 307.886,
+        "readyMs": 322.041,
+        "ready": true,
+        "images": 0,
+        "diagrams": 1,
+        "rows": 0
+      }
+    ]
+  },
+  "complete": true,
+  "viewport": [
+    1440,
+    900,
+    2
+  ],
+  "playwright": "1.66.0-alpha-2026-11-18"
+}

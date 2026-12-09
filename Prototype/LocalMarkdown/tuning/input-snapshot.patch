@@ -1,0 +1,9 @@
+--- a/Sources/Search/LocalMarkdownView.swift
++++ b/Sources/Search/LocalMarkdownView.swift
+@@ -188 +188,5 @@
+-        document.text = storage.string
++        // TextKit can return a fragmented NSString. Snapshot it once so
++        // SwiftUI comparisons and the preview parser share native UTF-8.
++        var text = storage.string
++        text.makeContiguousUTF8()
++        document.text = text

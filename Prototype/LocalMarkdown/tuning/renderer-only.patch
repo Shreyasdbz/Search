@@ -1,0 +1,9 @@
+--- a/Sources/Search/LocalMarkdownPreview.swift
++++ b/Sources/Search/LocalMarkdownPreview.swift
+@@ -168 +168,5 @@
+-            page = Markdown.page(text, base: nil, local: .init(image: assets.image, code: code))
++            // A draft from TextKit can still be backed by an NSString. Give
++            // the parser native UTF-8 once rather than bridging each index.
++            var source = text
++            source.makeContiguousUTF8()
++            page = Markdown.page(source, base: nil, local: .init(image: assets.image, code: code))

@@ -1,0 +1,27 @@
+{
+  "before": {
+    "appBytes": 18920531,
+    "zipBytes": 8999093,
+    "signedExecutableBytes": 17989696,
+    "arch": "arm64"
+  },
+  "after": {
+    "appBytes": 19056083,
+    "zipBytes": 9062138,
+    "signedExecutableBytes": 18125248,
+    "arch": "arm64"
+  },
+  "delta": {
+    "appBytes": 135552,
+    "zipBytes": 63045,
+    "signedExecutableBytes": 135552
+  },
+  "linkedAdded": [],
+  "linkedRemoved": [],
+  "changedEntries": {
+    "Contents/MacOS/Search": {
+      "before": 17989696,
+      "after": 18125248
+    }
+  }
+}

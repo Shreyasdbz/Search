@@ -1,0 +1,311 @@
+{
+  "version": "1.148.0",
+  "commit": "661626d0e72f97806550790a98fb87116c9db825",
+  "os": "macOS-27.2.1-arm64-arm-64bit",
+  "cpu": "Apple M5 Pro",
+  "ramBytes": 51539607552,
+  "mode": "renderer",
+  "trial": 0,
+  "fixtures": {
+    "short": {
+      "bytes": 68,
+      "sha256": "19d9a245454dc0859e86a0b372613ed5359c925a7007d310d4e9b0f4ed323421"
+    },
+    "readme": {
+      "bytes": 16970,
+      "sha256": "5262b619bc00ccafd6d1443929d4346db0a50863efaa9d6f5dd886b6c13aae82"
+    },
+    "tables": {
+      "bytes": 9675,
+      "sha256": "589041e7d0c90f31c1c5cf777e16db910f476b8b440c5734889959490ff28e1d"
+    },
+    "prose": {
+      "bytes": 187223,
+      "sha256": "4788d3f5bc472d61c67ec0525a3ff3b905dc3d18ee90a33837f3bc99d8005b71"
+    },
+    "swift-code": {
+      "bytes": 66040,
+      "sha256": "b82ac31cea06526c96e928d3d5ce53332d255066e0fa3d6a6a674adf58ec568e"
+    },
+    "large-log": {
+      "bytes": 1087538,
+      "sha256": "0fbbd6fa897cb79fb9d208d887107fd40f916e1c6ad297ffd4d759b0e692bba9"
+    },
+    "images": {
+      "bytes": 439,
+      "sha256": "e853a6ab4ba1c58ffc1630171d1b2577b7e3370653dded94fa9ce249dda0ae88"
+    },
+    "one-diagram": {
+      "bytes": 83,
+      "sha256": "a30421b687336fd2db2061ee30612185648801f711e37baf44b7c3748c377722"
+    },
+    "ten-diagrams": {
+      "bytes": 588,
+      "sha256": "8d7e70f839f5f31473d7c4eb898574559a892d177d4c4c45ffb23dbc9a387496"
+    }
+  },
+  "generatorSha256": "d1c4ba0668d1cbf98d8fb2b4b13caef4df3808696f9fbd8f86bab7a4930199b1",
+  "extensionBundleSha256": "4d9354a814ee9f42fa73bc0bed0daa0c581fb580c2fa7c510ad8abb8e3c9dd88",
+  "runtime": {
+    "node": "24.22.1",
+    "acorn": "8.18.0",
+    "ada": "4.0.0",
+    "amaro": "1.1.11",
+    "ares": "1.34.9",
+    "brotli": "1.2.0",
+    "cldr": "48.0",
+    "icu": "78.2",
+    "llhttp": "9.4.3",
+    "merve": "1.2.2",
+    "modules": "148",
+    "napi": "10",
+    "nbytes": "0.1.4",
+    "ncrypto": "0.0.1",
+    "nghttp2": "1.70.0",
+    "nghttp3": "",
+    "ngtcp2": "",
+    "openssl": "0.0.0",
+    "simdjson": "4.6.11",
+    "simdutf": "7.7.0",
+    "sqlite": "3.53.4",
+    "tz": "2026e",
+    "undici": "7.30.1",
+    "unicode": "17.0",
+    "uv": "1.52.1",
+    "uvwasi": "0.0.23",
+    "v8": "15.0.245.31-electron.0",
+    "zlib": "1.3.2.1-motley",
+    "zstd": "1.6.0",
+    "electron": "43.8.10",
+    "chrome": "150.0.7871.250",
+    "microsoft-build": "16052126"
+  },
+  "builtin": {
+    "markdown-language-features": "10.0.0",
+    "mermaid-markdown-features": "10.0.0",
+    "markdown-math": "10.0.0"
+  },
+  "samples": {
+    "first-short": [
+      {
+        "stage": "first",
+        "ms": 183.428,
+        "htmlBytes": 692
+      },
+      {
+        "stage": "edit",
+        "ms": 0.301,
+        "htmlBytes": 750
+      },
+      {
+        "stage": "edit",
+        "ms": 0.194,
+        "htmlBytes": 809
+      },
+      {
+        "stage": "edit",
+        "ms": 0.264,
+        "htmlBytes": 868
+      }
+    ],
+    "short": [
+      {
+        "stage": "first",
+        "ms": 0.17,
+        "htmlBytes": 692
+      },
+      {
+        "stage": "edit",
+        "ms": 0.144,
+        "htmlBytes": 750
+      },
+      {
+        "stage": "edit",
+        "ms": 0.13,
+        "htmlBytes": 809
+      },
+      {
+        "stage": "edit",
+        "ms": 0.134,
+        "htmlBytes": 868
+      }
+    ],
+    "readme": [
+      {
+        "stage": "first",
+        "ms": 5.899,
+        "htmlBytes": 24665
+      },
+      {
+        "stage": "edit",
+        "ms": 1.908,
+        "htmlBytes": 24725
+      },
+      {
+        "stage": "edit",
+        "ms": 1.117,
+        "htmlBytes": 24785
+      },
+      {
+        "stage": "edit",
+        "ms": 0.974,
+        "htmlBytes": 24845
+      }
+    ],
+    "tables": [
+      {
+        "stage": "first",
+        "ms": 1.122,
+        "htmlBytes": 57904
+      },
+      {
+        "stage": "edit",
+        "ms": 1.032,
+        "htmlBytes": 57964
+      },
+      {
+        "stage": "edit",
+        "ms": 5.517,
+        "htmlBytes": 58024
+      },
+      {
+        "stage": "edit",
+        "ms": 0.8,
+        "htmlBytes": 58084
+      }
+    ],
+    "prose": [
+      {
+        "stage": "first",
+        "ms": 5.409,
+        "htmlBytes": 343130
+      },
+      {
+        "stage": "edit",
+        "ms": 5.007,
+        "htmlBytes": 343191
+      },
+      {
+        "stage": "edit",
+        "ms": 4.654,
+        "htmlBytes": 343252
+      },
+      {
+        "stage": "edit",
+        "ms": 5.059,
+        "htmlBytes": 343313
+      }
+    ],
+    "swift-code": [
+      {
+        "stage": "first",
+        "ms": 13.347,
+        "htmlBytes": 402575
+      },
+      {
+        "stage": "edit",
+        "ms": 9.519,
+        "htmlBytes": 402636
+      },
+      {
+        "stage": "edit",
+        "ms": 8.649,
+        "htmlBytes": 402697
+      },
+      {
+        "stage": "edit",
+        "ms": 8.392,
+        "htmlBytes": 402758
+      }
+    ],
+    "large-log": [
+      {
+        "stage": "first",
+        "ms": 2.747,
+        "htmlBytes": 1088073
+      },
+      {
+        "stage": "edit",
+        "ms": 2.562,
+        "htmlBytes": 1088135
+      },
+      {
+        "stage": "edit",
+        "ms": 2.439,
+        "htmlBytes": 1088197
+      },
+      {
+        "stage": "edit",
+        "ms": 2.406,
+        "htmlBytes": 1088259
+      }
+    ],
+    "images": [
+      {
+        "stage": "first",
+        "ms": 0.239,
+        "htmlBytes": 2390
+      },
+      {
+        "stage": "edit",
+        "ms": 0.151,
+        "htmlBytes": 2449
+      },
+      {
+        "stage": "edit",
+        "ms": 0.131,
+        "htmlBytes": 2508
+      },
+      {
+        "stage": "edit",
+        "ms": 0.138,
+        "htmlBytes": 2567
+      }
+    ],
+    "one-diagram": [
+      {
+        "stage": "first",
+        "ms": 0.165,
+        "htmlBytes": 581
+      },
+      {
+        "stage": "edit",
+        "ms": 0.108,
+        "htmlBytes": 640
+      },
+      {
+        "stage": "edit",
+        "ms": 0.077,
+        "htmlBytes": 699
+      },
+      {
+        "stage": "edit",
+        "ms": 0.084,
+        "htmlBytes": 758
+      }
+    ],
+    "ten-diagrams": [
+      {
+        "stage": "first",
+        "ms": 0.114,
+        "htmlBytes": 1394
+      },
+      {
+        "stage": "edit",
+        "ms": 0.113,
+        "htmlBytes": 1453
+      },
+      {
+        "stage": "edit",
+        "ms": 0.107,
+        "htmlBytes": 1512
+      },
+      {
+        "stage": "edit",
+        "ms": 0.098,
+        "htmlBytes": 1571
+      }
+    ]
+  },
+  "complete": true
+}
