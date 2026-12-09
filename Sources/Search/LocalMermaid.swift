@@ -47,16 +47,19 @@ enum LocalMermaid {
         }
     }
 
-    // Foundation inflates the signed app resource off the UI thread, only
-    // after the parser has seen a supported fence.
-    static func engine() async throws -> String {
-        // build.sh ships plain resources in Contents/Resources; SwiftPM
-        // supplies a resource bundle when running the executable or tests.
-        let bundle = Bundle.main.bundleURL.pathExtension == "app" ? Bundle.main : Bundle.module
-        guard let url = bundle.url(forResource: "mermaid.tiny", withExtension: "lzfse", subdirectory: "Mermaid"),
-              let packed = NSData(contentsOf: url),
-              let source = String(data: try packed.decompressed(using: .lzfse) as Data, encoding: .utf8)
-        else { throw CocoaError(.fileReadCorruptFile) }
+    static func bundledEngine() async throws -> String {
+        guard Bundle.main.bundleURL.pathExtension == "app", let resources = Bundle.main.resourceURL else {
+            throw CocoaError(.fileReadNoSuchFile)
+        }
+        return try await engine(at: resources.appendingPathComponent("Mermaid/mermaid.tiny.lzfse"))
+    }
+
+    // Inflate the engine off the UI thread, only after a supported fence.
+    static func engine(at url: URL) async throws -> String {
+        let packed = try NSData(contentsOf: url, options: [])
+        guard let source = String(data: try packed.decompressed(using: .lzfse) as Data, encoding: .utf8) else {
+            throw CocoaError(.fileReadCorruptFile)
+        }
         return source
     }
 }
@@ -79,7 +82,7 @@ final class LocalMermaidWorker: NSObject, WKNavigationDelegate {
     private var outputs: LocalMermaid.Results = [:]
     private var completion: CheckedContinuation<LocalMermaid.Results, Never>?
 
-    init(timeLimit: Duration = .seconds(5), loadEngine: @escaping @Sendable () async throws -> String = { try await LocalMermaid.engine() }) {
+    init(timeLimit: Duration = .seconds(5), loadEngine: @escaping @Sendable () async throws -> String) {
         self.timeLimit = timeLimit
         self.loadEngine = loadEngine
     }

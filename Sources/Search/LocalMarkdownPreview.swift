@@ -32,11 +32,16 @@ struct LocalMarkdownPreview: NSViewRepresentable {
         private var previous: LocalMarkdownPreview?
         private var render: Task<Void, Never>?
         private let renderer = LocalPreviewRenderer()
+        private let loadDiagramEngine: @Sendable () async throws -> String
         private(set) var diagramWorker: LocalMermaidWorker?
         private var diagrams: LocalMermaid.Results = [:]
         private var displayedFile: URL?
         private var restoreScroll: (navigation: WKNavigation, offset: Double)?
         private(set) var document: LocalPreviewDocument?
+
+        init(loadDiagramEngine: @escaping @Sendable () async throws -> String = { try await LocalMermaid.bundledEngine() }) {
+            self.loadDiagramEngine = loadDiagramEngine
+        }
 
         func makeWebView() -> WKWebView {
             let config = WKWebViewConfiguration()
@@ -74,7 +79,7 @@ struct LocalMarkdownPreview: NSViewRepresentable {
                 }
                 self.diagrams = diagrams.filter { seen.contains($0.key) }
                 guard !needed.isEmpty else { return }
-                let worker = LocalMermaidWorker()
+                let worker = LocalMermaidWorker(loadEngine: self.loadDiagramEngine)
                 self.diagramWorker = worker
                 let results = await worker.render(needed)
                 guard !Task.isCancelled else { return }

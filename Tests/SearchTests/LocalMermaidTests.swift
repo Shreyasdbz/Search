@@ -12,8 +12,14 @@ final class LocalMermaidTests: XCTestCase {
     private let malformed = "flowchart TD\nend"
     private func fence(_ source: String) -> String { "```mermaid\n\(source)\n```" }
 
-    func testBundleContainsUnmodifiedPinnedEngine() async throws {
-        let source = try await LocalMermaid.engine()
+    private static let loadSourceTreeEngine: @Sendable () async throws -> String = {
+        let root = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
+            .deletingLastPathComponent().deletingLastPathComponent()
+        return try await LocalMermaid.engine(at: root.appendingPathComponent("Sources/Search/Mermaid/mermaid.tiny.lzfse"))
+    }
+
+    func testSourceTreeContainsUnmodifiedPinnedEngine() async throws {
+        let source = try await Self.loadSourceTreeEngine()
         XCTAssertEqual(SHA256.hash(data: Data(source.utf8)).map { String(format: "%02x", $0) }.joined(),
                        "b600fd4cc8927eb4f8f0b2883bfcd864d3575a983d07a44e243c949bdd3ea27f")
     }
@@ -59,7 +65,7 @@ final class LocalMermaidTests: XCTestCase {
     @MainActor
     func testRealWorkerReturnsBoundedPNGsForEightDistinctFences() async throws {
         let sources = (0..<9).map { "flowchart LR\nA[Station \($0)] --> B[Review]" }
-        let worker = LocalMermaidWorker()
+        let worker = LocalMermaidWorker(loadEngine: Self.loadSourceTreeEngine)
         let result = await worker.render(sources)
         XCTAssertEqual(result.count, 8)
         XCTAssertNil(result[Data(sources[8].utf8)])
@@ -86,7 +92,7 @@ final class LocalMermaidTests: XCTestCase {
     func testDeadlineReturnsCompletedNeighborsWhileWebKitStillHasAnUnfinishedRender() async throws {
         // The real first render finishes. The second reaches WebKit but settles
         // after the deadline. A timer keeps the promise reachable in WebKit.
-        let script = try await LocalMermaid.engine()
+        let script = try await Self.loadSourceTreeEngine()
         let stuck = "flowchart LR\nA[Stall here] --> B"
         let worker = LocalMermaidWorker(timeLimit: .seconds(2)) {
             script + """
@@ -137,7 +143,7 @@ final class LocalMermaidTests: XCTestCase {
         let composed = "flowchart LR\nA[Caf\u{e9}] --> B"
         let decomposed = "flowchart LR\nA[Cafe\u{301}] --> B"
         XCTAssertEqual(composed, decomposed)
-        let coordinator = LocalMarkdownPreview.Coordinator()
+        let coordinator = LocalMarkdownPreview.Coordinator(loadDiagramEngine: Self.loadSourceTreeEngine)
         let view = coordinator.makeWebView()
         view.frame.size = CGSize(width: 650, height: 500)
         defer { LocalMarkdownPreview.dismantleNSView(view, coordinator: coordinator) }
@@ -171,7 +177,7 @@ final class LocalMermaidTests: XCTestCase {
 
     @MainActor
     func testWebKitRendersLabelsAndKeepsSourceAtItsFenceAcrossEdits() async throws {
-        let coordinator = LocalMarkdownPreview.Coordinator()
+        let coordinator = LocalMarkdownPreview.Coordinator(loadDiagramEngine: Self.loadSourceTreeEngine)
         let view = coordinator.makeWebView()
         view.frame.size = CGSize(width: 600, height: 900)
         defer { LocalMarkdownPreview.dismantleNSView(view, coordinator: coordinator) }
@@ -239,7 +245,7 @@ final class LocalMermaidTests: XCTestCase {
 
     @MainActor
     func testNoFenceAndSupersedingAnInFlightDiagram() async throws {
-        let coordinator = LocalMarkdownPreview.Coordinator()
+        let coordinator = LocalMarkdownPreview.Coordinator(loadDiagramEngine: Self.loadSourceTreeEngine)
         let view = coordinator.makeWebView()
         defer { LocalMarkdownPreview.dismantleNSView(view, coordinator: coordinator) }
         var preview = LocalMarkdownPreview(draft: .init("```swift\nlet mermaid = 1\n```"), url: URL(fileURLWithPath: "/A.md"),
