@@ -2,7 +2,7 @@
 
 Run from the feature checkout: python3 verify_rendered_tabs.py OUTPUT_DIRECTORY
 Requires build/Search.app and Pillow for *reading screenshots*. The four public
-pages below were open, draft, merged and closed respectively on 2026-12-08.
+pages below were open, draft, merged and closed respectively on 2026-12-09.
 """
 from pathlib import Path
 import sys
@@ -15,11 +15,13 @@ import split_view as sv
 
 OUT = Path(sys.argv[1]).resolve()
 BASE = "https://github.com/driceroland/Search"
+PAGES = [f"{BASE}/pull/2288", "https://github.com/primer/react/pull/8993",
+         f"{BASE}/pull/1723/files", f"{BASE}/pull/2262"]
 SETTING = "tabs.pullRequestStatus"
 STATES = ["open", "draft", "merged", "closed"]
 # Interior stroke colors sampled in Search's light and dark PNGs on this Mac.
 PALETTES = {
-    "light": [(61, 125, 63), (91, 99, 109), (123, 82, 215), (190, 53, 54)],
+    "light": [(61, 125, 63), (91, 99, 109), (123, 82, 215), (192, 55, 55)],
     "dark": [(100, 183, 93), (146, 152, 160), (164, 127, 241), (229, 94, 81)],
 }
 
@@ -63,8 +65,7 @@ def main():
         sv.launch()
         assert not cmd("settings")["values"][SETTING]
         ids = []
-        for page in ["2288", "2286", "1723/files", "2262"]:
-            url = f"{BASE}/pull/{page}"
+        for url in PAGES:
             if not ids:
                 tab = cmd("tabs")["tabs"][0]["id"]
                 cmd("go", id=tab, url=url)

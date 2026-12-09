@@ -11,7 +11,7 @@ from PIL import Image, ImageChops
 
 sys.path.insert(0, str(Path.cwd() / "Tests"))
 import split_view as sv
-from verify_rendered_tabs import BASE, PALETTES, SETTING, cmd, switch
+from verify_rendered_tabs import PAGES, PALETTES, SETTING, cmd, switch
 
 OUT = Path(sys.argv[1]).resolve()
 
@@ -54,8 +54,7 @@ def main():
         cmd("resize", width=1180, height=780, steps=1)
         cmd("ui", look="light")
         ids = []
-        for page in ("2288", "2286", "1723/files", "2262"):
-            url = f"{BASE}/pull/{page}"
+        for url in PAGES:
             if ids:
                 tab = sv.sp("open", url=url)["resultID"][:8].lower()
             else:
