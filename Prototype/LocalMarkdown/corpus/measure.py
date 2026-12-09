@@ -218,6 +218,7 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--cases", nargs="+")
     parser.add_argument("--capture", type=Path)
+    parser.add_argument("--first", help="Name a corpus note to open first, in place of the short warmup")
     parser.add_argument("--app", type=Path, default=ROOT / ".build/MarkdownLab/corpus/Search.app")
     args = parser.parse_args()
     sv.use(f"markdown-ui-corpus-{os.getpid()}")
@@ -233,8 +234,10 @@ def main():
         md.bench("ui", sidebar=False, look="light")
         md.bench("resize", width=1180, height=760, steps=1)
         assert len(set(sv.pids()) & sv.started) == 1
-        cold = note("first", "First document after launch.")
+        cold = next(c for c in cases if c.name == args.first) if args.first else note("first", "First document after launch.")
         result["first"] = run_case(cold, args.variant, root, warmup=True)
+        if args.first:
+            result["first"]["case"] = args.first
         random.Random(args.round).shuffle(cases)
         for case in cases:
             if (args.variant == "raw" and case.refused) or (args.cases and case.name not in args.cases):

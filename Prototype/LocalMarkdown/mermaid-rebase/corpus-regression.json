@@ -1,0 +1,619 @@
+{
+  "variant": "stack",
+  "round": 1572,
+  "binary": "44cee2033d1660fda4c64c54a0b4162832720a5b75ebf94af218d918e45c0fe1",
+  "commit": "8851160dcc517660a0f933da1921e3667f6f9faf",
+  "samples": {
+    "invalid-utf8": {
+      "bytes": 11,
+      "lines": 2,
+      "sha256": "b6c98dc681aa0415ad3fb5167894155c22004d63f4112273c480649fcc25e8b5",
+      "rejectMs": 66.04
+    },
+    "short": {
+      "bytes": 68,
+      "lines": 6,
+      "sha256": "19d9a245454dc0859e86a0b372613ed5359c925a7007d310d4e9b0f4ed323421",
+      "openMs": 158.66,
+      "readyMs": 158.68,
+      "observed": {
+        "rows": 0,
+        "blocks": 0,
+        "figures": 0,
+        "images": 0,
+        "errors": 0,
+        "disclosures": 0
+      },
+      "editModeMs": 96.02,
+      "edits": [
+        {
+          "inputMs": 5.43,
+          "liveMs": 176.31
+        },
+        {
+          "inputMs": 1.01,
+          "liveMs": 163.56
+        },
+        {
+          "inputMs": 1.2,
+          "liveMs": 148.94
+        }
+      ],
+      "saveMs": 22.53
+    },
+    "byte-limit": {
+      "bytes": 5242881,
+      "lines": 1,
+      "sha256": "0dfe91c1523276cb57173a627b31502cba3d10d606ad32573494f6e134d8b1b0",
+      "rejectMs": 55.88
+    },
+    "tables": {
+      "bytes": 9675,
+      "lines": 519,
+      "sha256": "589041e7d0c90f31c1c5cf777e16db910f476b8b440c5734889959490ff28e1d",
+      "openMs": 149.75,
+      "readyMs": 149.76,
+      "observed": {
+        "rows": 513,
+        "blocks": 0,
+        "figures": 0,
+        "images": 0,
+        "errors": 0,
+        "disclosures": 0
+      },
+      "editModeMs": 92.15,
+      "edits": [
+        {
+          "inputMs": 1.92,
+          "liveMs": 181.29
+        },
+        {
+          "inputMs": 1.48,
+          "liveMs": 158.52
+        },
+        {
+          "inputMs": 1.38,
+          "liveMs": 161.08
+        }
+      ],
+      "saveMs": 15.51
+    },
+    "duplicates": {
+      "bytes": 474,
+      "lines": 43,
+      "sha256": "36c701605009bab4b385275076e198c04947c48d6408ed2e0be5ae8c257be3be",
+      "openMs": 166.03,
+      "readyMs": 266.17,
+      "observed": {
+        "rows": 0,
+        "blocks": 8,
+        "figures": 8,
+        "images": 8,
+        "errors": 0,
+        "disclosures": 8
+      },
+      "editModeMs": 97.79,
+      "edits": [
+        {
+          "inputMs": 2.1,
+          "liveMs": 166.6
+        },
+        {
+          "inputMs": 1.14,
+          "liveMs": 167.24
+        },
+        {
+          "inputMs": 1.16,
+          "liveMs": 158.71
+        }
+      ],
+      "saveMs": 13.6
+    },
+    "Release checklist": {
+      "bytes": 224,
+      "lines": 18,
+      "sha256": "679a73fc43d87dbe5b8d8efdd64c16d63ca55f8ed031609540b07af6d10d4a52",
+      "openMs": 153.66,
+      "readyMs": 266.42,
+      "observed": {
+        "rows": 3,
+        "blocks": 1,
+        "figures": 1,
+        "images": 1,
+        "errors": 0,
+        "disclosures": 1
+      },
+      "editModeMs": 84.73,
+      "edits": [
+        {
+          "inputMs": 0.89,
+          "liveMs": 157.24
+        },
+        {
+          "inputMs": 0.95,
+          "liveMs": 170.27
+        },
+        {
+          "inputMs": 1.49,
+          "liveMs": 159.62
+        }
+      ],
+      "saveMs": 10.84
+    },
+    "large-log": {
+      "bytes": 1087538,
+      "lines": 14506,
+      "sha256": "0fbbd6fa897cb79fb9d208d887107fd40f916e1c6ad297ffd4d759b0e692bba9",
+      "openMs": 178.87,
+      "readyMs": 178.88,
+      "observed": {
+        "rows": 0,
+        "blocks": 1,
+        "figures": 0,
+        "images": 0,
+        "errors": 0,
+        "disclosures": 0
+      },
+      "editModeMs": 80.9,
+      "edits": [
+        {
+          "inputMs": 2.98,
+          "liveMs": 312.1
+        },
+        {
+          "inputMs": 2.44,
+          "liveMs": 302.16
+        },
+        {
+          "inputMs": 2.8,
+          "liveMs": 303.78
+        }
+      ],
+      "saveMs": 42.71
+    },
+    "unicode-crlf": {
+      "bytes": 2386,
+      "lines": 99,
+      "sha256": "38aa094a5bda4ed49f1037f7abada6b37f11dc7553a87a0cd7524e62dbea0ca9",
+      "openMs": 161.92,
+      "readyMs": 161.93,
+      "observed": {
+        "rows": 0,
+        "blocks": 0,
+        "figures": 0,
+        "images": 0,
+        "errors": 0,
+        "disclosures": 0
+      },
+      "editModeMs": 83.89,
+      "edits": [
+        {
+          "inputMs": 2.48,
+          "liveMs": 161.52
+        },
+        {
+          "inputMs": 1.24,
+          "liveMs": 158.03
+        },
+        {
+          "inputMs": 1.22,
+          "liveMs": 158.49
+        }
+      ],
+      "saveMs": 11.25
+    },
+    "unsupported": {
+      "bytes": 94,
+      "lines": 8,
+      "sha256": "5873aa975b39393406307775cceaa5ad9fe1bbeb6572c2378715117d3385762c",
+      "openMs": 124.08,
+      "readyMs": 124.09,
+      "observed": {
+        "rows": 0,
+        "blocks": 1,
+        "figures": 1,
+        "images": 0,
+        "errors": 0,
+        "disclosures": 0
+      },
+      "editModeMs": 77.93,
+      "edits": [
+        {
+          "inputMs": 1.03,
+          "liveMs": 159.85
+        },
+        {
+          "inputMs": 1.03,
+          "liveMs": 161.08
+        },
+        {
+          "inputMs": 1.19,
+          "liveMs": 160.28
+        }
+      ],
+      "saveMs": 13.24
+    },
+    "empty": {
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "openMs": 133.16,
+      "readyMs": 133.19,
+      "observed": {
+        "rows": 0,
+        "blocks": 0,
+        "figures": 0,
+        "images": 0,
+        "errors": 0,
+        "disclosures": 0
+      },
+      "editModeMs": 69.27,
+      "edits": [
+        {
+          "inputMs": 0.91,
+          "liveMs": 155.25
+        },
+        {
+          "inputMs": 1.6,
+          "liveMs": 160.06
+        },
+        {
+          "inputMs": 0.96,
+          "liveMs": 158.07
+        }
+      ],
+      "saveMs": 11.72
+    },
+    "mixed-diagrams": {
+      "bytes": 269,
+      "lines": 30,
+      "sha256": "a134c8cbc407b6ae0139c02d43d8addb00d53ae4a4d9a543a3296e16b076762e",
+      "openMs": 148.15,
+      "readyMs": 315.3,
+      "observed": {
+        "rows": 0,
+        "blocks": 5,
+        "figures": 5,
+        "images": 3,
+        "errors": 1,
+        "disclosures": 3
+      },
+      "editModeMs": 107.06,
+      "edits": [
+        {
+          "inputMs": 1.05,
+          "liveMs": 160.31
+        },
+        {
+          "inputMs": 1.09,
+          "liveMs": 160.14
+        },
+        {
+          "inputMs": 0.98,
+          "liveMs": 164.94
+        }
+      ],
+      "saveMs": 11.4
+    },
+    "unfinished": {
+      "bytes": 83,
+      "lines": 10,
+      "sha256": "1eecf877f3f8671adc51cb32bd9e7d399dd3f6c133b284015f2d340de6fc67e7",
+      "openMs": 129.22,
+      "readyMs": 129.23,
+      "observed": {
+        "rows": 0,
+        "blocks": 1,
+        "figures": 0,
+        "images": 0,
+        "errors": 0,
+        "disclosures": 0
+      },
+      "editModeMs": 67.91,
+      "edits": [
+        {
+          "inputMs": 1.01,
+          "liveMs": 158.74
+        },
+        {
+          "inputMs": 0.95,
+          "liveMs": 157.53
+        },
+        {
+          "inputMs": 0.9,
+          "liveMs": 163.0
+        }
+      ],
+      "saveMs": 10.28
+    },
+    "line-limit": {
+      "bytes": 300034,
+      "lines": 50006,
+      "sha256": "6659f6f9e6d11c7c76e762d6325c26509c5fd27e68d6dbecd5101445077f4046",
+      "openMs": 123.59,
+      "readyMs": 123.6,
+      "observed": {
+        "rows": 0,
+        "blocks": 0,
+        "figures": 0,
+        "images": 0,
+        "errors": 0,
+        "disclosures": 0
+      },
+      "editModeMs": 82.57,
+      "edits": [
+        {
+          "inputMs": 1.83
+        },
+        {
+          "inputMs": 5.57
+        },
+        {
+          "inputMs": 7.62
+        }
+      ],
+      "saveMs": 22.62
+    },
+    "ten-diagrams": {
+      "bytes": 588,
+      "lines": 53,
+      "sha256": "8d7e70f839f5f31473d7c4eb898574559a892d177d4c4c45ffb23dbc9a387496",
+      "openMs": 149.13,
+      "readyMs": 334.73,
+      "observed": {
+        "rows": 0,
+        "blocks": 10,
+        "figures": 10,
+        "images": 8,
+        "errors": 0,
+        "disclosures": 8
+      },
+      "editModeMs": 85.99,
+      "edits": [
+        {
+          "inputMs": 1.21,
+          "liveMs": 162.31
+        },
+        {
+          "inputMs": 1.05,
+          "liveMs": 170.28
+        },
+        {
+          "inputMs": 1.17,
+          "liveMs": 161.17
+        }
+      ],
+      "saveMs": 10.6
+    },
+    "nul": {
+      "bytes": 13,
+      "lines": 1,
+      "sha256": "414d4d8b2605c4cb0c70e55b53448265d6b6b291f74bb6355a89e89f013b01cc",
+      "rejectMs": 38.11
+    },
+    "readme": {
+      "bytes": 16970,
+      "lines": 148,
+      "sha256": "5262b619bc00ccafd6d1443929d4346db0a50863efaa9d6f5dd886b6c13aae82",
+      "openMs": 118.78,
+      "readyMs": 134.77,
+      "observed": {
+        "rows": 13,
+        "blocks": 2,
+        "figures": 0,
+        "images": 1,
+        "errors": 0,
+        "disclosures": 0
+      },
+      "editModeMs": 70.1,
+      "edits": [
+        {
+          "inputMs": 1.54,
+          "liveMs": 175.55
+        },
+        {
+          "inputMs": 1.18,
+          "liveMs": 160.52
+        },
+        {
+          "inputMs": 1.96,
+          "liveMs": 173.25
+        }
+      ],
+      "saveMs": 11.57
+    },
+    "one-diagram": {
+      "bytes": 83,
+      "lines": 8,
+      "sha256": "a30421b687336fd2db2061ee30612185648801f711e37baf44b7c3748c377722",
+      "openMs": 145.25,
+      "readyMs": 236.05,
+      "observed": {
+        "rows": 0,
+        "blocks": 1,
+        "figures": 1,
+        "images": 1,
+        "errors": 0,
+        "disclosures": 1
+      },
+      "editModeMs": 97.86,
+      "edits": [
+        {
+          "inputMs": 0.92,
+          "liveMs": 157.79
+        },
+        {
+          "inputMs": 0.95,
+          "liveMs": 161.48
+        },
+        {
+          "inputMs": 0.94,
+          "liveMs": 163.13
+        }
+      ],
+      "saveMs": 10.16
+    },
+    "swift-code": {
+      "bytes": 66040,
+      "lines": 3006,
+      "sha256": "b82ac31cea06526c96e928d3d5ce53332d255066e0fa3d6a6a674adf58ec568e",
+      "openMs": 132.05,
+      "readyMs": 132.06,
+      "observed": {
+        "rows": 0,
+        "blocks": 1,
+        "figures": 0,
+        "images": 0,
+        "errors": 0,
+        "disclosures": 0
+      },
+      "editModeMs": 85.94,
+      "edits": [
+        {
+          "inputMs": 1.67,
+          "liveMs": 184.29
+        },
+        {
+          "inputMs": 2.66,
+          "liveMs": 176.65
+        },
+        {
+          "inputMs": 1.19,
+          "liveMs": 176.79
+        }
+      ],
+      "saveMs": 12.22
+    },
+    "prose": {
+      "bytes": 187223,
+      "lines": 4805,
+      "sha256": "4788d3f5bc472d61c67ec0525a3ff3b905dc3d18ee90a33837f3bc99d8005b71",
+      "openMs": 151.01,
+      "readyMs": 151.02,
+      "observed": {
+        "rows": 0,
+        "blocks": 0,
+        "figures": 0,
+        "images": 0,
+        "errors": 0,
+        "disclosures": 0
+      },
+      "editModeMs": 83.45,
+      "edits": [
+        {
+          "inputMs": 1.97,
+          "liveMs": 236.12
+        },
+        {
+          "inputMs": 1.65,
+          "liveMs": 240.9
+        },
+        {
+          "inputMs": 1.63,
+          "liveMs": 238.32
+        }
+      ],
+      "saveMs": 15.64
+    },
+    "images": {
+      "bytes": 439,
+      "lines": 39,
+      "sha256": "e853a6ab4ba1c58ffc1630171d1b2577b7e3370653dded94fa9ce249dda0ae88",
+      "openMs": 126.4,
+      "readyMs": 126.41,
+      "observed": {
+        "rows": 0,
+        "blocks": 0,
+        "figures": 0,
+        "images": 16,
+        "errors": 0,
+        "disclosures": 0
+      },
+      "editModeMs": 79.96,
+      "edits": [
+        {
+          "inputMs": 1.06,
+          "liveMs": 161.91
+        },
+        {
+          "inputMs": 1.14,
+          "liveMs": 160.91
+        },
+        {
+          "inputMs": 1.17,
+          "liveMs": 162.64
+        }
+      ],
+      "saveMs": 10.32
+    }
+  },
+  "first": {
+    "bytes": 51,
+    "lines": 5,
+    "sha256": "98d5e4182a81e2f80404ed37feb851e16f713f84545685107bbddc1938d0c2a4",
+    "openMs": 271.98,
+    "readyMs": 272.0,
+    "observed": {
+      "rows": 0,
+      "blocks": 0,
+      "figures": 0,
+      "images": 0,
+      "errors": 0,
+      "disclosures": 0
+    }
+  },
+  "mutations": {
+    "1": [
+      {
+        "inputMs": 1.17,
+        "tail": "B --> C",
+        "valid": true,
+        "sourceMs": 173.55,
+        "readyMs": 304.87,
+        "images": 1
+      },
+      {
+        "inputMs": 0.88,
+        "tail": "C -->",
+        "valid": false,
+        "sourceMs": 157.38,
+        "readyMs": 157.81,
+        "images": 0
+      },
+      {
+        "inputMs": 0.83,
+        "tail": "C --> D[Finished]",
+        "valid": true,
+        "sourceMs": 179.98,
+        "readyMs": 309.36,
+        "images": 1
+      }
+    ],
+    "8": [
+      {
+        "inputMs": 1.16,
+        "tail": "B --> C",
+        "valid": true,
+        "sourceMs": 154.68,
+        "readyMs": 308.61,
+        "images": 8
+      },
+      {
+        "inputMs": 1.26,
+        "tail": "C -->",
+        "valid": false,
+        "sourceMs": 162.96,
+        "readyMs": 163.37,
+        "images": 7
+      },
+      {
+        "inputMs": 0.9,
+        "tail": "C --> D[Finished]",
+        "valid": true,
+        "sourceMs": 181.76,
+        "readyMs": 321.94,
+        "images": 8
+      }
+    ]
+  }
+}

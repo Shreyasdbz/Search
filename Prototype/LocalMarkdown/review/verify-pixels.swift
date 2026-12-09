@@ -3,7 +3,8 @@ import Vision
 
 let root = URL(fileURLWithPath: CommandLine.arguments[1], isDirectory: true)
 var count = 0
-for name in ["base", "stack"] {
+let variants = CommandLine.arguments.dropFirst(2)
+for name in variants.isEmpty ? ["base", "stack"] : Array(variants) {
     let manifest = root.appendingPathComponent("\(name)-captures.json")
     let data = try Data(contentsOf: manifest)
     let fields = try JSONSerialization.jsonObject(with: data) as! [String: Any]

@@ -1,0 +1,148 @@
+{
+  "variant": "base",
+  "round": 5,
+  "binary": "5bbd30e997a2d969a1d94006310b351723571d68c96c62e81e5a3d86f8d895a8",
+  "commit": "0f3f3c9126a6906245c296ec928d155946dd4fbb",
+  "samples": {
+    "short": {
+      "bytes": 68,
+      "lines": 6,
+      "sha256": "19d9a245454dc0859e86a0b372613ed5359c925a7007d310d4e9b0f4ed323421",
+      "openMs": 154.24,
+      "readyMs": 154.26,
+      "observed": {
+        "rows": 0,
+        "blocks": 0,
+        "figures": 0,
+        "images": 0,
+        "errors": 0,
+        "disclosures": 0
+      },
+      "editModeMs": 74.94,
+      "edits": [
+        {
+          "inputMs": 4.91,
+          "liveMs": 169.13
+        },
+        {
+          "inputMs": 1.21,
+          "liveMs": 162.76
+        },
+        {
+          "inputMs": 1.1,
+          "liveMs": 159.68
+        }
+      ],
+      "saveMs": 20.48
+    },
+    "one-diagram": {
+      "bytes": 83,
+      "lines": 8,
+      "sha256": "a30421b687336fd2db2061ee30612185648801f711e37baf44b7c3748c377722",
+      "openMs": 120.44,
+      "readyMs": 120.45,
+      "observed": {
+        "rows": 0,
+        "blocks": 1,
+        "figures": 1,
+        "images": 0,
+        "errors": 0,
+        "disclosures": 0
+      },
+      "editModeMs": 76.26,
+      "edits": [
+        {
+          "inputMs": 0.89,
+          "liveMs": 159.83
+        },
+        {
+          "inputMs": 1.12,
+          "liveMs": 161.18
+        },
+        {
+          "inputMs": 1.18,
+          "liveMs": 165.76
+        }
+      ],
+      "saveMs": 15.2
+    },
+    "mixed-diagrams": {
+      "bytes": 269,
+      "lines": 30,
+      "sha256": "a134c8cbc407b6ae0139c02d43d8addb00d53ae4a4d9a543a3296e16b076762e",
+      "openMs": 125.22,
+      "readyMs": 125.25,
+      "observed": {
+        "rows": 0,
+        "blocks": 5,
+        "figures": 5,
+        "images": 0,
+        "errors": 0,
+        "disclosures": 0
+      },
+      "editModeMs": 67.19,
+      "edits": [
+        {
+          "inputMs": 1.08,
+          "liveMs": 161.4
+        },
+        {
+          "inputMs": 1.2,
+          "liveMs": 160.59
+        },
+        {
+          "inputMs": 1.26,
+          "liveMs": 164.8
+        }
+      ],
+      "saveMs": 14.43
+    },
+    "ten-diagrams": {
+      "bytes": 588,
+      "lines": 53,
+      "sha256": "8d7e70f839f5f31473d7c4eb898574559a892d177d4c4c45ffb23dbc9a387496",
+      "openMs": 115.71,
+      "readyMs": 115.73,
+      "observed": {
+        "rows": 0,
+        "blocks": 10,
+        "figures": 10,
+        "images": 0,
+        "errors": 0,
+        "disclosures": 0
+      },
+      "editModeMs": 63.21,
+      "edits": [
+        {
+          "inputMs": 1.5,
+          "liveMs": 157.55
+        },
+        {
+          "inputMs": 1.54,
+          "liveMs": 150.03
+        },
+        {
+          "inputMs": 1.71,
+          "liveMs": 162.59
+        }
+      ],
+      "saveMs": 13.62
+    }
+  },
+  "first": {
+    "bytes": 83,
+    "lines": 8,
+    "sha256": "a30421b687336fd2db2061ee30612185648801f711e37baf44b7c3748c377722",
+    "openMs": 337.62,
+    "readyMs": 337.64,
+    "observed": {
+      "rows": 0,
+      "blocks": 1,
+      "figures": 1,
+      "images": 0,
+      "errors": 0,
+      "disclosures": 0
+    },
+    "case": "one-diagram"
+  }
+}

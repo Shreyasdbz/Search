@@ -1,0 +1,58 @@
+{
+  "sourceCommit": "8851160dcc517660a0f933da1921e3667f6f9faf",
+  "binarySHA256": "44cee2033d1660fda4c64c54a0b4162832720a5b75ebf94af218d918e45c0fe1",
+  "captures": [
+    [
+      "release-preview",
+      [
+        "Release checklist",
+        "Draft",
+        "Review",
+        "Publish"
+      ],
+      [
+        1920,
+        1000
+      ]
+    ],
+    [
+      "release-edit",
+      [
+        "Release checklist",
+        "flowchart LR",
+        "Publish"
+      ],
+      [
+        2220,
+        1000
+      ]
+    ],
+    [
+      "mixed-fallback",
+      [
+        "Release handoff",
+        "Couldn\u2019t render",
+        "Writer",
+        "Editor",
+        "Ready"
+      ],
+      [
+        1520,
+        1410
+      ]
+    ],
+    [
+      "release-pie",
+      [
+        "Release check results",
+        "Passed",
+        "Pending",
+        "80%"
+      ],
+      [
+        1520,
+        1380
+      ]
+    ]
+  ]
+}

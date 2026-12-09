@@ -1,0 +1,55 @@
+{
+  "before": {
+    "appBytes": 19222355,
+    "zipBytes": 9139107,
+    "signedExecutableBytes": 18291520,
+    "arch": "arm64"
+  },
+  "after": {
+    "appBytes": 20161641,
+    "zipBytes": 10006323,
+    "signedExecutableBytes": 18325216,
+    "arch": "arm64"
+  },
+  "delta": {
+    "appBytes": 939286,
+    "zipBytes": 867216,
+    "signedExecutableBytes": 33696
+  },
+  "linkedAdded": [],
+  "linkedRemoved": [],
+  "changedEntries": {
+    "Contents/Info.plist": {
+      "before": 6606,
+      "after": 6606
+    },
+    "Contents/MacOS/Search": {
+      "before": 18291520,
+      "after": 18325216
+    },
+    "Contents/Resources/Assets.car": {
+      "before": 764824,
+      "after": 764824
+    },
+    "Contents/Resources/Mermaid/DEPENDENCY_LICENSES": {
+      "before": 0,
+      "after": 73323
+    },
+    "Contents/Resources/Mermaid/LICENSE": {
+      "before": 0,
+      "after": 1089
+    },
+    "Contents/Resources/Mermaid/THIRD_PARTY_NOTICES": {
+      "before": 0,
+      "after": 2139
+    },
+    "Contents/Resources/Mermaid/mermaid.tiny.lzfse": {
+      "before": 0,
+      "after": 828025
+    },
+    "Contents/_CodeSignature/CodeResources": {
+      "before": 2900,
+      "after": 3914
+    }
+  }
+}

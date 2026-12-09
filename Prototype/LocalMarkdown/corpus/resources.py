@@ -33,10 +33,11 @@ def main():
     parser.add_argument("variant", choices=["raw", "base", "stack"])
     parser.add_argument("case")
     parser.add_argument("output", type=Path)
+    parser.add_argument("--app", type=Path, default=ROOT / ".build/MarkdownLab/corpus/Search.app")
     args = parser.parse_args()
     binary = sampler()
     sv.use(f"markdown-ui-cost-{os.getpid()}")
-    sv.APP = str(ROOT / ".build/MarkdownLab/corpus/Search.app")
+    sv.APP = str(args.app.resolve())
     sv.setup(**{"markdown.local": args.variant != "raw"})
     root = Path(sv.SUPPORT, "markdown-fixtures")
     root.mkdir(parents=True)
@@ -77,6 +78,7 @@ def main():
         highest = {p["pid"]: p["cpuMs"] for s in samples for p in s["processes"]}
         totals = [sum(p["bytes"] for p in s["processes"]) for s in samples]
         result = {"case": case.name, "variant": args.variant, "binary": md.binary_sha256(),
+                  "commit": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
                   "baselineMiB": totals[0] / 2**20, "peakExtraMiB": (max(totals) - totals[0]) / 2**20,
                   "settledExtraMiB": (totals[-1] - totals[0]) / 2**20,
                   "observedCpuMs": sum(cpu - baseline.get(p, 0) for p, cpu in highest.items()),
