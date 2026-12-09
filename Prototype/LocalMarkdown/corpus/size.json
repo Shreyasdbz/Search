@@ -1,0 +1,23 @@
+{
+  "main": {
+    "strippedBytes": 18094768,
+    "appBytes": 18920531,
+    "zipBytes": 8999093
+  },
+  "base": {
+    "strippedBytes": 18231088,
+    "appBytes": 19056083,
+    "zipBytes": 9062138
+  },
+  "stack": {
+    "strippedBytes": 18264768,
+    "appBytes": 19995161,
+    "zipBytes": 9924479
+  },
+  "method": "Same arm64 app shell: install the stripped -Osize binary, add only bundled Mermaid resources to stack, ad-hoc sign and verify. App is sum of logical file sizes; ZIP is ditto -c -k --norsrc --noextattr --noacl --keepParent. Archive metadata affects compressed byte counts.",
+  "commits": {
+    "main": "8295251270cad3a497ec84c9382b15edeae6efcd",
+    "base": "ea6512b0b68e640bbbbe16400923f6438da0b447",
+    "stack": "4cd91e6bf0baec388b6e34b498a8d250ab88b9e0"
+  }
+}
