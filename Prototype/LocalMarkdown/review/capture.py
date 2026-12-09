@@ -33,6 +33,19 @@ The crew measured three stations at **low tide**.
 - [ ] Repeat at dusk
 """
 
+FIELD_PLAN = """# Estuary field plan
+
+Start at Alder while the tide is still falling, then follow the eastern channel past the willow stand. Take a depth and temperature reading at each station before moving on, and mark any station you could not reach on the return walk.
+
+## Station order
+
+```text
+Alder → Willow → Heron
+```
+
+Run the same route at dusk so the two sets of readings can be compared.
+"""
+
 def fence(source):
     return "```mermaid\n" + source + "\n```"
 
@@ -105,6 +118,20 @@ try:
         md.probe("save")
         assert survey.read_text() == SURVEY + addition
         md.bench("split", action="close", id=survey_tab)
+
+        plan = root / "field-plan.md"
+        plan.write_text(FIELD_PLAN)
+        viewport(1180, 540)
+        plan_tab = md.opened(plan)
+        for full, name in [(False, "plan-centered"), (True, "plan-full-width")]:
+            if full:
+                assert md.probe("width")["pressed"]
+            page = md.mounted("page", lambda r: r.get("heading") == "Estuary field plan" and r.get("fullWidth") == full)
+            assert page["fullWidth"] == full and abs(page["left"] - page["right"]) < 1
+            assert abs(page["width"] - (1116 if full else 708)) < 1
+            captures.append(shot(name, ["Estuary field plan", "Station order", "Willow"]))
+        md.bench("split", action="close", id=plan_tab)
+
         note = root / "release.md"
         note.write_text(RELEASE)
         viewport(960, 500)

@@ -1,6 +1,6 @@
 {
-  "sourceCommit": "799460e6434c4c4f8c1b57eb3fb3b1406159b41d",
-  "binarySHA256": "e1f2761abdb4ec70f11afb3c1ff53da0617c32bbefa4b5770c2f0273a9cd321c",
+  "sourceCommit": "adcacc8868a25a8d1c6309c23356c2c66d32d306",
+  "binarySHA256": "7cfa6071c5beac6f653f12d685a5f3216959efa50a12543b1f1031471d0ab52a",
   "captures": [
     [
       "survey-raw",
@@ -58,6 +58,30 @@
       [
         1320,
         1000
+      ]
+    ],
+    [
+      "plan-centered",
+      [
+        "Estuary field plan",
+        "Station order",
+        "Willow"
+      ],
+      [
+        2360,
+        1080
+      ]
+    ],
+    [
+      "plan-full-width",
+      [
+        "Estuary field plan",
+        "Station order",
+        "Willow"
+      ],
+      [
+        2360,
+        1080
       ]
     ],
     [

@@ -1,0 +1,108 @@
+{
+  "base": {
+    "commit": "adcacc8868a25a8d1c6309c23356c2c66d32d306",
+    "binarySHA256": "7cfa6071c5beac6f653f12d685a5f3216959efa50a12543b1f1031471d0ab52a",
+    "swiftPassed": 71,
+    "packagedPassed": 70,
+    "geometry": [
+      {
+        "name": "dark 1180: centered column with the expected width and no horizontal page overflow",
+        "width": 1116,
+        "viewport": 1180,
+        "left": 32,
+        "right": 32,
+        "fullWidth": true,
+        "scrollWidth": 1180
+      },
+      {
+        "name": "light 1180: centered column with the expected width and no horizontal page overflow",
+        "width": 708,
+        "viewport": 1180,
+        "left": 236,
+        "right": 236,
+        "fullWidth": false,
+        "scrollWidth": 1180
+      },
+      {
+        "name": "dark 700: centered column with the expected width and no horizontal page overflow",
+        "width": 658,
+        "viewport": 700,
+        "left": 21,
+        "right": 21,
+        "fullWidth": true,
+        "scrollWidth": 700
+      },
+      {
+        "name": "light 700: centered column with the expected width and no horizontal page overflow",
+        "width": 658,
+        "viewport": 700,
+        "left": 21,
+        "right": 21,
+        "fullWidth": false,
+        "scrollWidth": 700
+      },
+      {
+        "name": "the reading column stays 708 px across wider windows",
+        "width": 708,
+        "viewport": 960,
+        "left": 126,
+        "right": 126,
+        "fullWidth": false,
+        "scrollWidth": 960
+      }
+    ]
+  },
+  "stack": {
+    "commit": "684d677aa502b6cf956c27ff45fbc2ed135529ad",
+    "binarySHA256": "5fa2d2bf14741155ca76eac3e889e85f0b092601c58d4ed07c6f6caab53d6a18",
+    "swiftPassed": 75,
+    "packagedPassed": 70,
+    "geometry": [
+      {
+        "name": "dark 1180: centered column with the expected width and no horizontal page overflow",
+        "width": 1116,
+        "viewport": 1180,
+        "left": 32,
+        "right": 32,
+        "fullWidth": true,
+        "scrollWidth": 1180
+      },
+      {
+        "name": "light 1180: centered column with the expected width and no horizontal page overflow",
+        "width": 708,
+        "viewport": 1180,
+        "left": 236,
+        "right": 236,
+        "fullWidth": false,
+        "scrollWidth": 1180
+      },
+      {
+        "name": "dark 700: centered column with the expected width and no horizontal page overflow",
+        "width": 658,
+        "viewport": 700,
+        "left": 21,
+        "right": 21,
+        "fullWidth": true,
+        "scrollWidth": 700
+      },
+      {
+        "name": "light 700: centered column with the expected width and no horizontal page overflow",
+        "width": 658,
+        "viewport": 700,
+        "left": 21,
+        "right": 21,
+        "fullWidth": false,
+        "scrollWidth": 700
+      },
+      {
+        "name": "the reading column stays 708 px across wider windows",
+        "width": 708,
+        "viewport": 960,
+        "left": 126,
+        "right": 126,
+        "fullWidth": false,
+        "scrollWidth": 960
+      }
+    ]
+  }
+}

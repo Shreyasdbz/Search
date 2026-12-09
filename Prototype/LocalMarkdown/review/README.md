@@ -1,6 +1,8 @@
 # Markdown review captures and checks
 
-The screenshots are real Search windows captured from installed-style debug app bundles. They show two short fixtures: `survey.md` (headings, table, task list and an unsaved edit), and `release.md` (the same fenced flowchart on parent and stack). The additional stack fixtures show an invalid fence followed by a valid sequence, and an 80/20 pie. The probes checked the mounted DOM and verified the unsaved survey edit was absent from disk until Save. Vision OCR checked the visible labels in all ten PNGs. The capture manifests identify the source revisions and binary hashes.
+The screenshots are real Search windows captured from installed-style debug app bundles. They show `survey.md` (headings, table, task list and an unsaved edit) and `release.md` (the same fenced flowchart on parent and stack). The additional stack fixtures show an invalid fence followed by a valid sequence, and an 80/20 pie. The probes checked the mounted DOM and verified the unsaved survey edit was absent from disk until Save. Vision OCR checked the visible labels in the PNGs. The capture manifests identify the source revisions and binary hashes.
+
+The width follow-up shows the same `field-plan.md` at 1180 pt: the [centered reading column](plan-centered.png) is 708 CSS px, and [Full Width](plan-full-width.png) uses 1116 px with 32 px on each side. The underlying text stays left-aligned. The packaged test checks centering, page overflow and the available width at 700, 960 and 1180 pt.
 
 To reproduce, build each branch with `SEARCH_DEV=1 ./build.sh debug`. From the parent worktree run `python3 -B /path/to/capture.py base OUTPUT_DIRECTORY`. Run with `stack` from the stacked worktree. Use the same output directory, then run `swift verify-pixels.swift OUTPUT_DIRECTORY`.
 
