@@ -1,0 +1,286 @@
+{
+  "base": "659f6d0ccf9db296edbb3743eb4fcb58dd890da5",
+  "initial_pr": "553e170a36c10ba5d866c63545b7a70c6866944a",
+  "head": "75f3b80ea66cec26d8ea49a4c47f199b0b795a42",
+  "environment": "Apple M5 Pro, macOS 27.2.1 (26B131), Swift 6.4.2, ad-hoc debug app builds",
+  "restart_matrix": {
+    "passed": 81,
+    "failed": 0,
+    "cases": {
+      "fresh-sidebar": [
+        "quit wrote five regular windows and no private URL",
+        "restored exactly the qualifying windows",
+        "shared pin restored in every window",
+        "the group and its two tabs survived in order",
+        "the group's split keeps its fraction; the partial split disappears only on fresh start",
+        "the named tab survives either way; the loose tab only in Continue mode",
+        "named-only window survives",
+        "the private tab does not come back",
+        "only the fresh run starts on a New Tab page"
+      ],
+      "fresh-strip": [
+        "quit wrote five regular windows and no private URL",
+        "restored exactly the qualifying windows",
+        "shared pin restored in every window",
+        "the group and its two tabs survived in order",
+        "the group's split keeps its fraction; the partial split disappears only on fresh start",
+        "the named tab survives either way; the loose tab only in Continue mode",
+        "named-only window survives",
+        "the private tab does not come back",
+        "only the fresh run starts on a New Tab page"
+      ],
+      "continue-sidebar": [
+        "quit wrote five regular windows and no private URL",
+        "restored exactly the qualifying windows",
+        "shared pin restored in every window",
+        "the group and its two tabs survived in order",
+        "the group's split keeps its fraction; the partial split disappears only on fresh start",
+        "the named tab survives either way; the loose tab only in Continue mode",
+        "named-only window survives",
+        "the private tab does not come back",
+        "only the fresh run starts on a New Tab page"
+      ],
+      "continue-strip": [
+        "quit wrote five regular windows and no private URL",
+        "restored exactly the qualifying windows",
+        "shared pin restored in every window",
+        "the group and its two tabs survived in order",
+        "the group's split keeps its fraction; the partial split disappears only on fresh start",
+        "the named tab survives either way; the loose tab only in Continue mode",
+        "named-only window survives",
+        "the private tab does not come back",
+        "only the fresh run starts on a New Tab page"
+      ],
+      "parked": [
+        "a group in an offscreen Space qualifies its window",
+        "window opens in its last Space, on a New Tab page",
+        "the current Space's loose tab is gone",
+        "switching Space shows both group members and original group metadata",
+        "the parked Space opens on a New Tab page too",
+        "the parked group is still intact after a second fresh start"
+      ],
+      "mirrored": [
+        "before quit, both windows share the group but keep their own fold",
+        "both mirrored windows with the group return",
+        "the group and its window-local fold states survive",
+        "each window has one copy of each grouped tab and no loose tab",
+        "both windows have a new blank tab in front"
+      ],
+      "mirrored-live-pages": [
+        "before quit, both windows share the group but keep their own fold",
+        "both mirrored windows with the group return",
+        "the group and its window-local fold states survive",
+        "each window has one copy of each grouped tab and no loose tab",
+        "both windows have a new blank tab in front"
+      ],
+      "small-window-launch": [
+        "external link opens in its own small window",
+        "a quit from the small-window launch still leaves the group for the next start"
+      ],
+      "profiles": [
+        "same group name is separate in each profile before quit",
+        "both profiles' windows with retained tabs come back",
+        "groups with the same name keep their separate memberships and IDs",
+        "Office's tabs stay in Office's WebKit store",
+        "merged windows keep their active profile; separate windows stay separate"
+      ],
+      "merged-profiles": [
+        "same group name is separate in each profile before quit",
+        "both profiles' windows with retained tabs come back",
+        "groups with the same name keep their separate memberships and IDs",
+        "Office's tabs stay in Office's WebKit store",
+        "merged windows keep their active profile; separate windows stay separate"
+      ],
+      "merged-loose-head": [
+        "both profiles' windows with retained tabs come back",
+        "groups with the same name keep their separate memberships and IDs",
+        "Office's tabs stay in Office's WebKit store",
+        "merged windows keep their active profile; separate windows stay separate"
+      ],
+      "stale-profile": [
+        "the per-Space file has newer group data than the frame snapshot",
+        "the older frame snapshot does not replace the newer profile session",
+        "the newer group remains in the authoritative file"
+      ],
+      "stale-mirror": [
+        "both files held a grouped copy of the same twin",
+        "the old snapshot cannot bring the loose tab back into the primary window",
+        "the old mirrored copy cannot qualify a window"
+      ],
+      "stale-mirror-off": [
+        "both files held a grouped copy of the same twin",
+        "the old snapshot cannot bring the loose tab back into the primary window",
+        "with mirroring off, the group's independent copy still qualifies its window"
+      ],
+      "profile-file-owner": [
+        "secondary Office window cannot take the file from the original owner",
+        "Office's owner keeps its window-local mute state",
+        "the other Office window still keeps its own group and members"
+      ],
+      "missing-profile-file": [
+        "missing profile file can still be restored from its window record"
+      ]
+    }
+  },
+  "packaged_app_suites": {
+    "close_grouped_tabs_setting": {
+      "passed": 29,
+      "failed": 0
+    },
+    "closed_window_new_tab": {
+      "passed": 6,
+      "failed": 0
+    },
+    "closed_windows": {
+      "passed": 3,
+      "failed": 0
+    },
+    "data_loss_1458": {
+      "passed": 37,
+      "failed": 0
+    },
+    "fresh_window": {
+      "passed": 15,
+      "failed": 0
+    },
+    "group_to_space": {
+      "passed": 8,
+      "failed": 0
+    },
+    "handoff_scene": {
+      "status": "pass"
+    },
+    "icloud_groups": {
+      "passed": 6,
+      "failed": 0
+    },
+    "icloud_sync_off": {
+      "passed": 10,
+      "failed": 0
+    },
+    "little_window": {
+      "passed": 81,
+      "failed": 0
+    },
+    "mirror_tabs": {
+      "passed": 31,
+      "failed": 0
+    },
+    "new_tab_grouped_blank": {
+      "passed": 5,
+      "failed": 0
+    },
+    "pin_split": {
+      "passed": 9,
+      "failed": 0
+    },
+    "private_tab_window": {
+      "passed": 22,
+      "failed": 0
+    },
+    "profiles": {
+      "passed": 55,
+      "failed": 0
+    },
+    "profiles_one_window": {
+      "passed": 53,
+      "failed": 0
+    },
+    "spaces_quit_keep": {
+      "passed": 28,
+      "failed": 0
+    },
+    "split_layout": {
+      "passed": 22,
+      "failed": 0
+    }
+  },
+  "targeted_swift": {
+    "tests": 316,
+    "failed": 1,
+    "failures": [
+      [
+        "SearchTests.SettingsIndexTests",
+        "testHalfAsLong",
+        "XCTAssertLessThanOrEqual failed: (\"114\") is greater than (\"112\") - rows with Advanced open"
+      ]
+    ]
+  },
+  "base_settings_budget_control": {
+    "tests": 1,
+    "failed": 1,
+    "failures": [
+      [
+        "SearchTests.SettingsIndexTests",
+        "testHalfAsLong",
+        "XCTAssertLessThanOrEqual failed: (\"114\") is greater than (\"112\") - rows with Advanced open"
+      ]
+    ]
+  },
+  "upstream_baseline_matrix": {
+    "revision": "dc204173",
+    "passed": 34,
+    "failed": 13
+  },
+  "current_base_matrix_subset": {
+    "passed": 16,
+    "failed": 1
+  },
+  "capture_state": {
+    "current-base": {
+      "layout": "sidebar",
+      "groups_before": [
+        "Trip planning"
+      ],
+      "windows_saved": 2,
+      "windows_after": 1,
+      "groups_after": [],
+      "before_pixels": [
+        2080,
+        1340
+      ],
+      "after_pixels": [
+        2080,
+        1340
+      ]
+    },
+    "integrated-sidebar": {
+      "layout": "sidebar",
+      "groups_before": [
+        "Trip planning"
+      ],
+      "windows_saved": 2,
+      "windows_after": 2,
+      "groups_after": [
+        "Trip planning"
+      ],
+      "before_pixels": [
+        2080,
+        1340
+      ],
+      "after_pixels": [
+        2080,
+        1340
+      ]
+    },
+    "integrated-strip": {
+      "layout": "strip",
+      "groups_before": [
+        "Trip planning"
+      ],
+      "windows_saved": 2,
+      "windows_after": 2,
+      "groups_after": [
+        "Trip planning"
+      ],
+      "before_pixels": [
+        2080,
+        1340
+      ],
+      "after_pixels": [
+        2080,
+        1340
+      ]
+    }
+  }
+}
