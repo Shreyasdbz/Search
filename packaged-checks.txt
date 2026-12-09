@@ -1,0 +1,8 @@
+default-off: [[], [], [], []]
+live-light: [['open'], ['draft'], ['merged'], ['closed']]
+live-dark: [['open'], ['draft'], ['merged'], ['closed']]
+disabled: [[], [], [], []]
+live-commits: [['open'], ['draft'], ['merged'], ['closed']]
+fixture-closed: [['closed'], ['draft'], ['merged'], ['closed']]
+after-refresh: [['open'], ['draft'], ['merged'], ['closed']]
+non-pr: [[], ['draft'], ['merged'], ['closed']]
