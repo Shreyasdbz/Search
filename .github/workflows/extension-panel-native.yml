@@ -1,0 +1,86 @@
+name: Extension panel native verification
+
+on:
+  push:
+    branches: [verify/extension-panel-native-2336]
+
+permissions:
+  contents: read
+
+jobs:
+  native:
+    name: ${{ matrix.runner }}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: xcode-27
+            os: '27.'
+            arch: arm64
+          - runner: macos-15-intel
+            os: '15.'
+            arch: x86_64
+    env:
+      REVISION: 275dd4e8ec32aee8f7d19dd1f814041574f86126
+      EXPECT_OS: ${{ matrix.os }}
+      EXPECT_ARCH: ${{ matrix.arch }}
+      SEARCH_SIGN_IDENTITY: '-'
+      HOMEBREW_NO_AUTO_UPDATE: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ env.REVISION }}
+          persist-credentials: false
+      - name: Verify runner and build
+        shell: bash
+        run: |
+          sw_vers
+          uname -m
+          sysctl -n machdep.cpu.brand_string
+          xcodebuild -version
+          swift --version
+          stat -f 'console user: %Su' /dev/console
+          id -un
+          defaults read /System/Library/Frameworks/WebKit.framework/Resources/Info CFBundleVersion || true
+          test "$(git rev-parse HEAD)" = "$REVISION"
+          [[ "$(sw_vers -productVersion)" == "$EXPECT_OS"* ]]
+          test "$(uname -m)" = "$EXPECT_ARCH"
+          # Public CI captures stdout and needs no signing or provider credentials.
+          swift() {
+            if [[ "$1" == build ]]; then
+              shift
+              /usr/bin/swift build --jobs 2 "$@"
+            else
+              /usr/bin/swift "$@"
+            fi
+          }
+          export -f swift
+          ./build.sh debug
+          if [[ "$EXPECT_ARCH" == x86_64 ]]; then
+            ditto build/intel/Search.app build/Search.app
+          fi
+          test "$(lipo -archs build/Search.app/Contents/MacOS/Search)" = "$EXPECT_ARCH"
+          shasum -a 256 build/Search.app/Contents/MacOS/Search
+      - name: Run packaged WebKit probes
+        shell: bash
+        run: |
+          failed=0
+          run_probe() {
+            printf '\n--- %s ---\n' "$*"
+            probe="$1"
+            shift
+            set +e
+            perl -e 'alarm shift; exec @ARGV or die $!' 180 python3 -u "Tests/$probe" "$@"
+            status=$?
+            set -e
+            printf 'exit status: %s\n' "$status"
+            if [[ "$status" != 0 ]]; then failed=1; fi
+          }
+          run_probe extension_panel_sign_in.py
+          run_probe extension_panel_sign_in.py --delay 36
+          run_probe extension_panel_redirects.py
+          run_probe extension_panel_migration.py
+          run_probe extension_worker_cryptokey.py
+          exit "$failed"
