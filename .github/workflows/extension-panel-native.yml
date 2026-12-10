@@ -1,4 +1,4 @@
-name: Extension panel native verification
+name: Extension panel native verification (Intel)
 
 on:
   push:
@@ -7,47 +7,28 @@ on:
 permissions:
   contents: read
 
+env:
+  REVISION: a3d7156124a867fef68c8c6ccd8001d51c02c520
+
 jobs:
-  native:
-    name: ${{ matrix.runner }}
-    runs-on: ${{ matrix.runner }}
-    timeout-minutes: 30
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - runner: xcode-27
-            os: '27.'
-            arch: arm64
-          - runner: macos-15-intel
-            os: '15.'
-            arch: x86_64
-    env:
-      REVISION: 275dd4e8ec32aee8f7d19dd1f814041574f86126
-      EXPECT_OS: ${{ matrix.os }}
-      EXPECT_ARCH: ${{ matrix.arch }}
-      SEARCH_SIGN_IDENTITY: '-'
-      HOMEBREW_NO_AUTO_UPDATE: '1'
+  build-intel:
+    runs-on: xcode-27
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: ${{ env.REVISION }}
           persist-credentials: false
-      - name: Verify runner and build
+      - name: Build the x86_64 package with the macOS 27 SDK
         shell: bash
+        env:
+          SEARCH_SIGN_IDENTITY: '-'
+          SEARCH_ARCH: x86_64
         run: |
-          sw_vers
-          uname -m
-          sysctl -n machdep.cpu.brand_string
-          xcodebuild -version
-          swift --version
-          stat -f 'console user: %Su' /dev/console
-          id -un
-          defaults read /System/Library/Frameworks/WebKit.framework/Resources/Info CFBundleVersion || true
           test "$(git rev-parse HEAD)" = "$REVISION"
-          [[ "$(sw_vers -productVersion)" == "$EXPECT_OS"* ]]
-          test "$(uname -m)" = "$EXPECT_ARCH"
-          # Public CI captures stdout and needs no signing or provider credentials.
+          sw_vers
+          xcodebuild -version
+          xcrun --sdk macosx --show-sdk-version
           swift() {
             if [[ "$1" == build ]]; then
               shift
@@ -58,10 +39,48 @@ jobs:
           }
           export -f swift
           ./build.sh debug
-          if [[ "$EXPECT_ARCH" == x86_64 ]]; then
-            ditto build/intel/Search.app build/Search.app
-          fi
-          test "$(lipo -archs build/Search.app/Contents/MacOS/Search)" = "$EXPECT_ARCH"
+          app=build/intel/Search.app
+          test "$(lipo -archs "$app/Contents/MacOS/Search")" = x86_64
+          codesign --verify --strict "$app"
+          mkdir evidence
+          ditto -c -k --keepParent "$app" evidence/Search-Intel.zip
+          cd evidence
+          shasum -a 256 Search-Intel.zip | tee SHA256SUMS
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: extension-panel-intel
+          path: evidence
+          retention-days: 7
+
+  test-intel:
+    runs-on: macos-15-intel
+    needs: build-intel
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ env.REVISION }}
+          persist-credentials: false
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
+        with:
+          name: extension-panel-intel
+          path: evidence
+      - name: Verify the native Intel environment and packaged app
+        shell: bash
+        run: |
+          test "$(git rev-parse HEAD)" = "$REVISION"
+          sw_vers
+          uname -m
+          sysctl -n machdep.cpu.brand_string
+          [[ "$(sw_vers -productVersion)" == 15.* ]]
+          test "$(uname -m)" = x86_64
+          test "$(stat -f %Su /dev/console)" = "$(id -un)"
+          defaults read /System/Library/Frameworks/WebKit.framework/Resources/Info CFBundleVersion || true
+          (cd evidence && shasum -a 256 -c SHA256SUMS)
+          mkdir -p build
+          ditto -x -k evidence/Search-Intel.zip build
+          test "$(lipo -archs build/Search.app/Contents/MacOS/Search)" = x86_64
+          codesign --verify --strict build/Search.app
           shasum -a 256 build/Search.app/Contents/MacOS/Search
       - name: Run packaged WebKit probes
         shell: bash
@@ -71,10 +90,8 @@ jobs:
             printf '\n--- %s ---\n' "$*"
             probe="$1"
             shift
-            set +e
-            perl -e 'alarm shift; exec @ARGV or die $!' 180 python3 -u "Tests/$probe" "$@"
-            status=$?
-            set -e
+            status=0
+            perl -e 'alarm shift; exec @ARGV or die $!' 180 python3 -u "Tests/$probe" "$@" || status=$?
             printf 'exit status: %s\n' "$status"
             if [[ "$status" != 0 ]]; then failed=1; fi
           }
