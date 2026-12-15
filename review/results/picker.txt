@@ -1,0 +1,40 @@
+  ok   one space, no wash
+  ok   one Color… item in the space's menu, no submenu
+  ok   picker: None ringed, the preview says no color
+  ok   picker: None and five colours, six ready-made gradients
+  ok   Two on screen with a gradient: washed with it
+  ok   three colours, its angle and grain, drawn as 24 stops
+  ok   picker: a gradient of its own, nothing in the rows ringed
+  ok   spaces.json: kept beside the colour
+  ok   spaces.json: a space without one is written as before
+  ok   ⌃1: Personal, no wash
+  ok   ⌃2: the gradient again
+  ok   swiped back to Personal: no wash
+  ok   swiped on to Two: the gradient
+  ok   held mid-swipe: still Two's gradient
+  ok   let go, and back on Two
+  ok   removed: back to its colour
+  ok   picker: Blue ringed again
+  ok   spaces.json: the gradient gone, the colour kept
+  ok   a colour picked replaces the gradient
+  ok   one colour is no gradient
+  ok   a ready-made gradient: washed with it, ringed
+  ok   a colour: the gradient goes
+  ok   Custom from a colour: a first gradient of its own
+  ok   None: no wash, nothing kept
+  ok   Escape: what it had back
+  ok   strength: Subtle, unwritten
+  ok   Vivid on a colour: washed stronger, toned
+  ok   spaces.json: vivid kept beside the colour
+  ok   a gradient picked keeps the strength
+  ok   ⌃1: Personal, no wash, Subtle
+  ok   ⌃2: Vivid again
+  ok   Rich
+  ok   a strength there isn't: refused, Rich kept
+  ok   Escape: the strength it had back
+  ok   Subtle again: unwritten
+  ok   relaunched: Two still has its gradient
+  ok   relaunched: and its strength
+  ok   damaged strength: Subtle
+  ok   damaged gradient: both spaces there, Two washed with its colour
+39 passed, 0 failed

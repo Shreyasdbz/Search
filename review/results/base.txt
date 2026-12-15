@@ -1,0 +1,12 @@
+Tests/SearchTests/SettingsIndexTests.swift:485: error: -[SearchTests.SettingsIndexTests testHalfAsLong] : XCTAssertLessThanOrEqual failed: ("113") is greater than ("112") - rows with Advanced open
+Test Case '-[SearchTests.SettingsIndexTests testHalfAsLong]' failed (1.400 seconds).
+Test Suite 'SettingsIndexTests' failed at 2026-12-15 13:34:46.382.
+	 Executed 1 test, with 1 failure (0 unexpected) in 1.400 (1.446) seconds
+Test Suite 'SearchTests.xctest' failed at 2026-12-15 13:34:46.382.
+	 Executed 1 test, with 1 failure (0 unexpected) in 1.400 (1.446) seconds
+Test Suite 'Selected tests' failed at 2026-12-15 13:34:46.382.
+	 Executed 1 test, with 1 failure (0 unexpected) in 1.400 (1.446) seconds
+Test Suite 'DevToolsFullUnitTests.xctest' passed at 2026-12-15 13:34:47.003.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-15 13:34:47.003.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds

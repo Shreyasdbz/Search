@@ -1,0 +1,19 @@
+Upstream vs default: 0 / 430592 changed pixels
+Upstream vs default-dark: 0 / 430592 changed pixels
+All four cleared: 0 / 430592 changed pixels
+Nested override cleared: 0 / 430592 changed pixels
+colors changed bounds: (20, 104, 444, 640)
+  104 280 (243, 249, 245, 255)
+  284 400 (248, 244, 253, 255)
+  404 520 (243, 246, 254, 255)
+  524 640 (253, 248, 242, 255)
+colors outside (0, 0, 464, 104): 0 / 48256 changed pixels
+colors outside (0, 640, 464, 928): 0 / 133632 changed pixels
+dark changed bounds: (20, 104, 444, 640)
+  104 280 (35, 43, 38, 255)
+  284 400 (42, 36, 49, 255)
+  404 520 (34, 39, 51, 255)
+  524 640 (51, 43, 33, 255)
+dark outside (0, 0, 464, 104): 0 / 48256 changed pixels
+dark outside (0, 640, 464, 928): 0 / 133632 changed pixels
+Swipe, after compensating for 8 pt horizontal movement: 0 / 227264 changed pixels

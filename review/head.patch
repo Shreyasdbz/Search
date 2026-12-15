@@ -1,0 +1,94 @@
+--- a/Tests/SearchTests/PinFolderColumnTests.swift
++++ b/Tests/SearchTests/PinFolderColumnTests.swift
+@@ -379,6 +379,91 @@
+ 
+     // MARK: - helpers
+ 
++    func testFolderColorPictures() async throws {
++        Session.write(now: true, space: Space.firstID, Session.Shape(tabs: [], active: 0))
++        let browser = makeBrowser()
++        let prefs = browser.prefs
++        let original = (prefs.sideIcons, prefs.roomyTabs, prefs.highContrastText)
++        defer { (prefs.sideIcons, prefs.roomyTabs, prefs.highContrastText) = original }
++        prefs.sideIcons = false
++        prefs.roomyTabs = false
++        prefs.highContrastText = false
++        let (one, two, three, four) = (made[0], made[1], made[2], made[3])
++        for (tab, name) in zip(made, ["Timetable", "Tickets", "Museum map", "Reading list"]) {
++            tab.restore(url: URL(string: "https://\(name.lowercased().replacingOccurrences(of: " ", with: "-")).example/")!, title: name, name: name)
++            browser.pin(tab, listed: true)
++        }
++        browser.newTab()
++        let travel = try XCTUnwrap(browser.newPinFolder(named: "Travel", holding: one, rename: false))
++        browser.movePin(two, into: travel)
++        let weekend = try XCTUnwrap(browser.newPinFolder(named: "Weekend", holding: three, rename: false))
++        let notes = try XCTUnwrap(browser.newPinFolder(named: "Reading", holding: four, rename: false))
++        let feed = PinFolder(id: UUID(), name: "News", feed: URL(string: "https://news.example/rss"),
++                             items: [FeedItem(id: UUID(), title: "City guide", link: URL(string: "https://news.example/city")!)])
++        PinFolders.set(browser.spaceID, browser.pinFolders + [feed], from: nil)
++        let dir = URL(fileURLWithPath: try XCTUnwrap(ProcessInfo.processInfo.environment["SNAPSHOT_DIR"]))
++        func picture<V: View>(_ name: String, _ view: V, width: CGFloat, height: CGFloat, dark: Bool) async throws {
++            let host = NSHostingView(rootView: view.frame(width: width, height: height))
++            host.appearance = NSAppearance(named: dark ? .darkAqua : .aqua)
++            host.frame = NSRect(x: 0, y: 0, width: width, height: height)
++            let window = NSWindow(contentRect: host.frame, styleMask: .borderless, backing: .buffered, defer: false)
++            window.isReleasedWhenClosed = false
++            window.appearance = host.appearance
++            window.contentView = host
++            windows.append(window)
++            host.layoutSubtreeIfNeeded()
++            try await Task.sleep(for: .milliseconds(500))
++            host.layoutSubtreeIfNeeded()
++            let rep = try XCTUnwrap(host.bitmapImageRepForCachingDisplay(in: host.bounds))
++            host.cacheDisplay(in: host.bounds, to: rep)
++            try XCTUnwrap(rep.representation(using: .png, properties: [:])).write(to: dir.appendingPathComponent(name + ".png"))
++            XCTAssertFalse(window.isVisible)
++            window.contentView = nil
++        }
++        func capture(_ name: String, dark: Bool = false) async throws {
++            try await picture(name, SideBar(browser: browser, prefs: prefs), width: prefs.columnWidth, height: 464, dark: dark)
++        }
++        try await capture("default")
++        try await capture("default-dark", dark: true)
++        // HEAD
++        for (id, index) in [(travel, 2), (weekend, 5), (notes, 1), (feed.id, 3)] {
++            browser.setPinFolderColor(id, to: index)
++        }
++        try await capture("colors")
++        try await capture("dark", dark: true)
++        try await picture("swatches", ColourSwatches(selected: 2) { _ in }.padding(16).background(Color.white),
++                          width: 250, height: 60, dark: false)
++        browser.spaceSwipe = -8
++        try await capture("swipe", dark: true)
++        browser.spaceSwipe = 0
++        prefs.roomyTabs = true
++        try await capture("roomy")
++        prefs.roomyTabs = false
++        prefs.sideIcons = true
++        try await capture("icons")
++        prefs.sideIcons = false
++        prefs.highContrastText = true
++        try await capture("contrast")
++        prefs.highContrastText = false
++        for id in [travel, weekend, notes, feed.id] { browser.setPinFolderColor(id, to: 0) }
++        try await capture("cleared")
++        browser.setPinFolderColor(travel, to: 2)
++        browser.movePinFolder(weekend, into: travel)
++        try await capture("inherited")
++        browser.setPinFolderColor(weekend, to: 5)
++        try await capture("override")
++        browser.setPinFolderColor(weekend, to: 0)
++        try await capture("reset")
++        browser.setPinFolderColor(weekend, to: 5)
++        browser.select(two)
++        browser.setPinFolderFolded(travel, true)
++        try await capture("folded-active")
++        browser.newTab()
++        try await capture("folded")
++        // END
++    }
++
++
+     private func described(_ browser: Browser) -> [String] {
+         browser.pinRowLines().map { line in
+             switch line {
