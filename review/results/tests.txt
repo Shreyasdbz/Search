@@ -1,0 +1,126 @@
+Build complete! (0.37 sec)
+Test Case '-[SearchTests.ColumnCarryTests testASecondGoWhileTheSwitchIsPendingDoesNothing]' passed (0.279 seconds).
+Test Case '-[SearchTests.ColumnCarryTests testASecondStartReplacesTheFirst]' passed (0.092 seconds).
+Test Case '-[SearchTests.ColumnCarryTests testLeftColumnGoingRightStaysInTheColumn]' passed (0.067 seconds).
+Test Case '-[SearchTests.ColumnCarryTests testNoOverlayOutOfFullScreenFoldedOrReduced]' passed (0.043 seconds).
+Test Case '-[SearchTests.ColumnCarryTests testNoRowsBandMeansTheWholeColumn]' passed (0.072 seconds).
+Test Case '-[SearchTests.ColumnCarryTests testOnlyTheRowsBandIsPictured]' passed (0.066 seconds).
+Test Case '-[SearchTests.ColumnCarryTests testRetireRemovesTheOverlay]' passed (0.078 seconds).
+Test Case '-[SearchTests.ColumnCarryTests testRightColumnGoingLeftStaysInTheColumn]' passed (0.108 seconds).
+Test Case '-[SearchTests.ColumnCarryTests testRightColumnSlidesFromTheRight]' passed (0.073 seconds).
+Test Case '-[SearchTests.ColumnCarryTests testRowsStayOutOnlyWhileATradesLeavingViewShows]' passed (0.001 seconds).
+Test Case '-[SearchTests.ColumnCarryTests testStartPutsOneOverlayOverTheColumnAndParksTheRows]' passed (0.116 seconds).
+Test Case '-[SearchTests.ColumnCarryTests testTheDeferredSwitchGivesUpOnStaleState]' passed (0.326 seconds).
+Test Case '-[SearchTests.ColumnCarryTests testTheDeferredSwitchGoesOnWhenNothingChanged]' passed (0.162 seconds).
+Test Case '-[SearchTests.ColumnCarryTests testTheInnerEdgeStaysOutOfThePicture]' passed (0.097 seconds).
+Test Case '-[SearchTests.ColumnCarryTests testTheOverlaySpringsOutTheWayOfTheStep]' passed (0.098 seconds).
+Test Case '-[SearchTests.ColumnCarryTests testTheRowsBandOnTheRight]' passed (0.126 seconds).
+Test Suite 'ColumnCarryTests' passed at 2026-12-14 19:39:34.479.
+	 Executed 16 tests, with 0 failures (0 unexpected) in 1.803 (1.864) seconds
+Test Case '-[SearchTests.FoldedColumnDragTests testReorderingInTheColumnOutOverThePageSplitsNothing]' passed (2.613 seconds).
+Test Case '-[SearchTests.FoldedColumnDragTests testTheColumnsMarkerIsOnlyOverThePageWhileItIsOut]' passed (1.278 seconds).
+Test Suite 'FoldedColumnDragTests' passed at 2026-12-14 19:39:38.370.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 3.891 (3.891) seconds
+Test Case '-[SearchTests.GroupPeekTests testAFoldedGroupPeeksWithTabsOnTop]' passed (0.214 seconds).
+Test Case '-[SearchTests.GroupPeekTests testAFoldedGroupsPeek]' passed (0.363 seconds).
+Test Case '-[SearchTests.GroupPeekTests testLookedFirstOrders]' passed (0.032 seconds).
+Test Case '-[SearchTests.GroupPeekTests testNoPeekForAGoneGroup]' passed (0.361 seconds).
+Test Case '-[SearchTests.GroupPeekTests testRenamingAGroupRefuses]' passed (0.419 seconds).
+Test Suite 'GroupPeekTests' passed at 2026-12-14 19:39:39.762.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 1.391 (1.391) seconds
+Test Case '-[SearchTests.IconColumnTests testAPairIsOneTileOfTwo]' passed (1.746 seconds).
+Test Case '-[SearchTests.IconColumnTests testATileCarriedUpTheColumnMovesItsTab]' passed (2.989 seconds).
+Test Case '-[SearchTests.IconColumnTests testCloseButtonInTheMiddleWhenTurnedOn]' passed (4.077 seconds).
+Test Case '-[SearchTests.IconColumnTests testHoveredActiveTileClosesOnlyFromTheCornerAfterTheDwell]' passed (4.615 seconds).
+Test Case '-[SearchTests.IconColumnTests testHoveredBackgroundTileSelectsBeforeItCanClose]' passed (4.114 seconds).
+Test Case '-[SearchTests.IconColumnTests testHoveredSplitHalfClosesOnlyFocusedPage]' passed (2.306 seconds).
+Test Case '-[SearchTests.IconColumnTests testNothingGrowsUnderThePointer]' passed (1.535 seconds).
+Test Case '-[SearchTests.IconColumnTests testTheCrossIsInACornerClearOfTheMiddle]' passed (0.361 seconds).
+Test Case '-[SearchTests.IconColumnTests testTilesOfAFixedNarrowWidth]' passed (1.105 seconds).
+Test Suite 'IconColumnTests' passed at 2026-12-14 19:40:02.610.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 22.847 (22.848) seconds
+Test Case '-[SearchTests.PinFolderColumnTests testAFoldedFoldersPeek]' passed (1.182 seconds).
+Test Case '-[SearchTests.PinFolderColumnTests testAFolderIsMovedByDraggingItsHeading]' passed (5.251 seconds).
+Test Case '-[SearchTests.PinFolderColumnTests testAFolderRowIsAsTallAsATabRow]' passed (2.724 seconds).
+Test Case '-[SearchTests.PinFolderColumnTests testAPinNeverLookedAtStaysSoInTheSession]' passed (0.284 seconds).
+Test Case '-[SearchTests.PinFolderColumnTests testDeleteFolderAndPinsRemovesSubtreeAndAllowsSingleReopen]' passed (0.349 seconds).
+Test Case '-[SearchTests.PinFolderColumnTests testFoldersKeepTheRowInTheOrderDrawn]' passed (1.152 seconds).
+Test Case '-[SearchTests.PinFolderColumnTests testTheColumnDrawsTheFolders]' passed (1.188 seconds).
+Test Case '-[SearchTests.PinFolderColumnTests testWithTheSwitchOffTheRowsAreFlat]' passed (0.975 seconds).
+Test Suite 'PinFolderColumnTests' passed at 2026-12-14 19:40:15.716.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 13.105 (13.106) seconds
+Test Case '-[SearchTests.SettingsIndexTests testALineFoundWithItsRowIsDrawnOnce]' passed (0.012 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testApplePasswordSavingIsAnOptInUnderPasswords]' passed (0.007 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testApplePasswordsDetailNamesTheFillInSignInsSetting]' passed (0.000 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testCenterFindMatchesSetting]' passed (0.007 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testClosingGroupedTabsIsFindableAndOptIn]' passed (0.003 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testCopySelectedTabAddressesIsFindableAndOptIn]' passed (0.005 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testDefaultsForUntouchedKeys]' passed (0.001 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testDownloadIconsAreOffByDefaultAndFindable]' passed (0.006 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testExplicitChoicesStand]' passed (0.003 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testExternalLinkDestinationIsFindableWithOrWithoutSpaces]' passed (0.005 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testFindByWords]' passed (0.004 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testFloatingColumnInEdgeToEdgeModeIsOffByDefaultFindableAndDrivesColumnFloats]' passed (0.008 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testFullScreenCardSearchNamesBothRequirements]' passed (0.005 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testFullURLSettingIsFindableByAddressAndProtocol]' passed (0.001 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testGlassLinesDimmedSayWhatTheyNeed]' passed (0.003 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testGroupColourBelowTheLastTabIsOptIn]' passed (0.008 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testHalfAsLong]' passed (0.004 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testIdsAreUniqueAndEveryGroupIsReal]' passed (0.004 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testLinesSitInARealRow]' passed (0.033 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testLoadingLineOffUnlessTurnedOn]' passed (0.009 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testMarkdownPreviewsDefaultOnAndRespectSavedChoices]' passed (0.007 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testMergedControlsWriteTheOldKeys]' passed (0.008 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testMessageCodesDefaultOffAndRememberAnExplicitChoice]' passed (0.006 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testOldSectionNames]' passed (0.000 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testPinColoursOffUnlessTurnedOn]' passed (0.003 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testPlainWordsAndTheOldOnesStillFind]' passed (0.004 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testProfilesAreFoundByDeleteRenameOrManage]' passed (0.001 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testPullRequestStatusIsOptInAndFindable]' passed (0.003 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testRetiredHomeThemesReadAsOff]' passed (0.005 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testRetiredSwitchesAreFoundAsAlwaysOn]' passed (0.002 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testSameTabAcrossSpacesIsOffByDefaultAndFindable]' passed (0.007 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testSetUpLikeArcAndUndo]' passed (0.002 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testShiftEngineOffUntilPicked]' passed (0.007 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testSpacesAreFoundByReorderOrArrange]' passed (0.001 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testStayConnectedAfterQuitIsOffUnlessChosen]' passed (0.006 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testSwipeTapsAreOnByDefaultFindableAndTurnOff]' passed (0.003 seconds).
+Test Case '-[SearchTests.SettingsIndexTests testTabMemoryOffUnlessTurnedOn]' passed (0.007 seconds).
+Test Suite 'SettingsIndexTests' passed at 2026-12-14 19:40:15.920.
+	 Executed 37 tests, with 0 failures (0 unexpected) in 0.202 (0.204) seconds
+Test Case '-[SearchTests.SettingsTransferTests testFutureOrOversizedFileIsRejected]' passed (0.011 seconds).
+Test Case '-[SearchTests.SettingsTransferTests testOtherDefaultsAreIgnored]' passed (0.001 seconds).
+Test Case '-[SearchTests.SettingsTransferTests testOtherJSONAndLinksAreNotSettingsFiles]' passed (0.002 seconds).
+Test Case '-[SearchTests.SettingsTransferTests testSettingsFileRoundTrip]' passed (0.001 seconds).
+Test Case '-[SearchTests.SettingsTransferTests testSubscriptionsAreValidatedAndDeduplicatedBeforeImport]' passed (0.000 seconds).
+Test Suite 'SettingsTransferTests' passed at 2026-12-14 19:40:15.935.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.015 (0.015) seconds
+Test Case '-[SearchTests.SpaceLookPreviewTests testThePreviewIsTheColumnsColour]' passed (0.544 seconds).
+Test Suite 'SpaceLookPreviewTests' passed at 2026-12-14 19:40:16.479.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.544 (0.544) seconds
+Test Case '-[SearchTests.SpaceWashTests testEveryColourWashesFaintlyAndDarkTakesMore]' passed (0.000 seconds).
+Test Case '-[SearchTests.SpaceWashTests testNoColourNoWash]' passed (0.000 seconds).
+Test Case '-[SearchTests.SpaceWashTests testWashFollowsTheSpaceShown]' passed (0.017 seconds).
+Test Suite 'SpaceWashTests' passed at 2026-12-14 19:40:16.497.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.017 (0.017) seconds
+Test Case '-[SearchTests.TabGroupDragOutTests testCarriedOutOfItsGroupAlongTheTop]' passed (7.292 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testCarriedOutOfItsGroupDownTheColumn]' passed (4.874 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testGroupColourInsetKeepsTheNextRowClear]' passed (0.822 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testNothingWithGroupsOff]' passed (0.365 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testTheMoveOutOfAGroup]' passed (0.373 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testWhatGoesWithItGoesOutToo]' passed (0.339 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testWhereATabLetGoOutsideItsGroupLands]' passed (0.253 seconds).
+Test Suite 'TabGroupDragOutTests' passed at 2026-12-14 19:40:30.816.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 14.318 (14.319) seconds
+Test Case '-[SearchTests.TabGroupDropTests testPositionalMovesAndSourceCleanup]' passed (0.080 seconds).
+Test Case '-[SearchTests.TabGroupDropTests testVisibleGeometryInBothLayouts]' passed (0.000 seconds).
+Test Suite 'TabGroupDropTests' passed at 2026-12-14 19:40:30.897.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.081 (0.081) seconds
+Test Suite 'SearchTests.xctest' passed at 2026-12-14 19:40:30.897.
+	 Executed 95 tests, with 0 failures (0 unexpected) in 58.215 (58.282) seconds
+Test Suite 'Selected tests' passed at 2026-12-14 19:40:30.897.
+	 Executed 95 tests, with 0 failures (0 unexpected) in 58.215 (58.282) seconds
+Test Suite 'DevToolsFullUnitTests.xctest' passed at 2026-12-14 19:40:31.695.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-14 19:40:31.695.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds

@@ -1,0 +1,81 @@
+--- a/Tests/SearchTests/TabGroupDragOutTests.swift
++++ b/Tests/SearchTests/TabGroupDragOutTests.swift
+@@ -240,6 +240,78 @@
+         XCTAssertEqual(browser.tabs.last?.id, t[0].id, "after the last tab in no group")
+     }
+ 
++    func testInsetCaptures() async throws {
++        Session.write(now: true, space: Space.firstID, Session.Shape(tabs: [], active: 0))
++        let browser = makeBrowser()
++        let prefs = browser.prefs
++        let previous = prefs.showsGroupColourBelowTabs
++        defer { prefs.showsGroupColourBelowTabs = previous }
++        let t = browser.tabs
++        for (tab, word) in zip(t, ["Tickets", "Timetable", "Museum", "Weather", "Notes"]) {
++            tab.restore(url: URL(string: "about:blank#\(word)")!, title: word)
++            tab.name = word
++        }
++        let first = browser.addTabGroup(containing: t[0])
++        browser.renameTabGroup(first, to: "Travel")
++        browser.move(t[1], toGroup: first)
++        browser.setTabGroupColour(first, to: 2)
++        let second = browser.addTabGroup(containing: t[2])
++        browser.renameTabGroup(second, to: "Weekend")
++        browser.editingGroupID = nil
++        browser.select(t[1])
++        let window = makeWindow(browser)
++        func snapshot(_ name: String) async throws {
++            try await settle()
++            let dir = try XCTUnwrap(ProcessInfo.processInfo.environment["SNAPSHOT_DIR"])
++            let view = try XCTUnwrap(window.contentView)
++            let rep = try XCTUnwrap(view.bitmapImageRepForCachingDisplay(in: view.bounds))
++            view.cacheDisplay(in: view.bounds, to: rep)
++            try XCTUnwrap(rep.representation(using: .png, properties: [:]))
++                .write(to: URL(fileURLWithPath: dir).appendingPathComponent("\(name).png"))
++        }
++        func both(_ name: String) async throws {
++            try await Task.sleep(for: .seconds(1))
++            for value in [false, true] {
++                prefs.showsGroupColourBelowTabs = value
++                try await snapshot(name + (value ? "-on" : "-off"))
++            }
++        }
++        XCTAssertFalse(prefs.showsGroupColourBelowTabs)
++        try await snapshot("default")
++        window.appearance = NSAppearance(named: .darkAqua)
++        try await both("dark")
++        browser.spaceSwipe = -8
++        try await snapshot("swipe")
++        browser.spaceSwipe = 0
++        window.appearance = NSAppearance(named: .aqua)
++        try await both("light")
++        prefs.roomyTabs = true
++        try await both("roomy")
++        prefs.roomyTabs = false
++        browser.setTabGroupColour(first, to: 0)
++        try await both("plain")
++        browser.setTabGroupColour(first, to: 2)
++        browser.select(t[3])
++        browser.toggleTabGroup(first)
++        try await both("folded")
++        browser.select(t[1])
++        if browser.tabGroups.first?.collapsed == false { browser.toggleTabGroup(first) }
++        try await both("folded-active")
++        browser.toggleTabGroup(first)
++        browser.select(t[1])
++        prefs.sideIcons = true
++        window.setContentSize(NSSize(width: prefs.columnWidth, height: 400))
++        try await both("icons")
++        prefs.sideIcons = false
++        window.setContentSize(NSSize(width: prefs.columnWidth, height: 400))
++        browser.pair(t[1], with: t[0], onLeft: false)
++        try await both("split")
++        window.contentView = NSHostingView(rootView: SettingsPanel(browser: browser, prefs: prefs, asked: "tabs", found: "group colour"))
++        window.setContentSize(NSSize(width: 920, height: 640))
++        try await both("settings")
++    }
++
++
+     // MARK: - helpers
+ 
+     private func makeBrowser() -> Browser {

@@ -1,0 +1,15 @@
+main vs default: 0
+plain changed pixels: 0
+icons changed pixels: 0
+folded changed pixels: 204
+light changed pixels: 12231
+  wash edge: 272 -> 280
+dark changed pixels: 12584
+  wash edge: 272 -> 280
+roomy changed pixels: 13326
+  wash edge: 304 -> 312
+split changed pixels: 12231
+  wash edge: 268 -> 276
+folded-active changed pixels: 12231
+  wash edge: 212 -> 220
+swipe vs live (16 px horizontal translation, group crop): 0
