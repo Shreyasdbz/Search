@@ -1,0 +1,3 @@
+Two groups before pickup: 0 of 371,200 RGBA pixels differ (464 x 800).
+ordinary: 4 blue scanlines, y=[218, 219, 220, 221] px
+private: 0 blue scanlines, y=[] px

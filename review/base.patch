@@ -1,0 +1,47 @@
+--- a/Tests/SearchTests/TabGroupDragOutTests.swift
++++ b/Tests/SearchTests/TabGroupDragOutTests.swift
+@@ -337,6 +337,32 @@
+         XCTAssertEqual(browser.tabs.last?.id, t[0].id, "after the last tab in no group")
+     }
+ 
++    func testEvidenceAtRest() async throws {
++        let browser = makeBrowser()
++        let t = browser.tabs
++        let first = browser.addTabGroup(containing: t[0])
++        browser.renameTabGroup(first, to: "Travel")
++        browser.move(t[1], toGroup: first)
++        browser.setTabGroupColour(first, to: 2)
++        let second = browser.addTabGroup(containing: t[2])
++        browser.renameTabGroup(second, to: "Weekend")
++        browser.editingGroupID = nil
++        browser.select(t[1])
++        let window = makeWindow(browser)
++        try await settle()
++        try snapshot("group-at-rest", window)
++
++    }
++
++    private func snapshot(_ name: String, _ window: NSWindow) throws {
++        guard let dir = ProcessInfo.processInfo.environment["SNAPSHOT_DIR"] else { return }
++        let view = try XCTUnwrap(window.contentView)
++        let rep = try XCTUnwrap(view.bitmapImageRepForCachingDisplay(in: view.bounds))
++        view.cacheDisplay(in: view.bounds, to: rep)
++        try XCTUnwrap(rep.representation(using: .png, properties: [:]))
++            .write(to: URL(fileURLWithPath: dir).appendingPathComponent("\(name).png"))
++    }
++
+     // MARK: - helpers
+ 
+     private func makeBrowser() -> Browser {
+@@ -357,9 +383,10 @@
+         browser.prefs.listsPins = false
+         browser.prefs.roomyTabs = false
+         browser.prefs.sideIcons = false
+-        for word in ["one", "two", "three", "four", "five"] {
++        for word in ["Tickets", "Timetable", "Museum", "Weather", "Notes"] {
+             if browser.tabs.last?.isBlank == false { browser.newTab() }
+             browser.tabs.last?.restore(url: URL(string: "about:blank#\(word)")!, title: word)
++            browser.tabs.last?.name = word
+         }
+         return browser
+     }
