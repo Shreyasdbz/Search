@@ -1,0 +1,3 @@
+Suite	Test	Result
+TabGroupDragOutTests	testEvidenceAtRest	passed
+TabGroupDragOutTests	testEvidenceLeavingInTheGutter	passed
