@@ -1,5 +1,7 @@
 # Move a tab group or copy it with Option
 
+**Heading tests updated:** [Results and rerun commands for `f9718f78`](heading-checks/). The pictures, capture patches and measurements on this page describe `572cc29f` against `f1ac87d3`.
+
 Review materials for [Search #2487](https://github.com/driceroland/Search/pull/2487). The PR contains one feature commit. The fixtures, screenshots and composites live on this branch.
 
 | Build | Raw frames | Test-only patch | Capture results |

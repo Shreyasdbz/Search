@@ -1,0 +1,130 @@
+diff --git a/Sources/Search/KeyLayout.swift b/Sources/Search/KeyLayout.swift
+index 745d35ff..2bf3f7d2 100644
+--- a/Sources/Search/KeyLayout.swift
++++ b/Sources/Search/KeyLayout.swift
+@@ -112,14 +112,22 @@ enum KeyLayout {
+     /// The layout in use: the keyboard layout's keys, and whether the
+     /// input source in use types Latin — under an input method (Japanese,
+     /// Chinese) the keyboard layout is Latin while the source isn't.
+-    private static var inUse: Layout? {
++    static let frenchForTest: Layout? = {
++        guard ProcessInfo.processInfo.environment["USE_AZERTY"] != nil else { return nil }
++        let filter = [kTISPropertyInputSourceID as String: "com.apple.keylayout.French"] as CFDictionary
++        let sources = TISCreateInputSourceList(filter, true)?.takeRetainedValue() as? [TISInputSource] ?? []
++        return sources.first.flatMap { Layout($0) }
++    }()
++    static var inUse: Layout? {
++        if let frenchForTest { return frenchForTest }
+         guard let current = TISCopyCurrentKeyboardInputSource()?.takeRetainedValue() else { return nil }
+         let keys = TISCopyCurrentKeyboardLayoutInputSource().flatMap { Layout($0.takeRetainedValue()) }
+         return Layout(data: keys?.data ?? Data(), isLatin: isLatin(current))
+     }
+
+     private static func pairedLatin() -> Layout? {
+-        TISCopyCurrentASCIICapableKeyboardLayoutInputSource().flatMap { Layout($0.takeRetainedValue()) }
++        if let frenchForTest { return frenchForTest }
++        return TISCopyCurrentASCIICapableKeyboardLayoutInputSource().flatMap { Layout($0.takeRetainedValue()) }
+     }
+
+     private static func isLatin(_ source: TISInputSource) -> Bool {
+diff --git a/Tests/NoWindows/NoWindows.m b/Tests/NoWindows/NoWindows.m
+index cc2d38e2..7334374c 100644
+--- a/Tests/NoWindows/NoWindows.m
++++ b/Tests/NoWindows/NoWindows.m
+@@ -31,6 +31,27 @@ static void NoWindowsReplace(SEL selector, id (^make)(IMP original)) {
+     method_setImplementation(method, imp_implementationWithBlock(make(original)));
+ }
+
++// Only in this disposable XCTest process, after AppKit has initialized.
++void ConfigureTestDisplays(void) {
++    static dispatch_once_t once;
++    dispatch_once(&once, ^{
++        if (getenv("ZERO_DISPLAYS")) {
++            method_setImplementation(class_getClassMethod(NSScreen.class, @selector(screens)),
++                imp_implementationWithBlock(^NSArray *(id cls) { return @[]; }));
++            method_setImplementation(class_getClassMethod(NSScreen.class, @selector(mainScreen)),
++                imp_implementationWithBlock(^NSScreen *(id cls) { return nil; }));
++            NoWindowsReplace(@selector(screen), ^id(IMP original) {
++                return ^NSScreen *(NSWindow *window) { return nil; };
++            });
++        }
++        if (getenv("ONE_X")) {
++            NoWindowsReplace(@selector(backingScaleFactor), ^id(IMP original) {
++                return ^CGFloat(NSWindow *window) { return 1; };
++            });
++        }
++    });
++}
++
+ // XCTest is looked up at run time, so plain `swift build` (which builds this
+ // target too) needs no XCTest to compile it.
+ @interface NoWindowsObserver : NSObject
+diff --git a/Tests/NoWindows/include/NoWindows.h b/Tests/NoWindows/include/NoWindows.h
+index 6f0c4265..b906761d 100644
+--- a/Tests/NoWindows/include/NoWindows.h
++++ b/Tests/NoWindows/include/NoWindows.h
+@@ -3,3 +3,4 @@
+ /// Keeps every window of the test process off the person's screen. Installed
+ /// on its own when the test bundle loads (+load); calling it again is free.
+ void NoWindowsInstall(void);
++void ConfigureTestDisplays(void);
+diff --git a/Tests/SearchTests/TabGroupDragOutTests.swift b/Tests/SearchTests/TabGroupDragOutTests.swift
+index 1d488432..4fe6ffcb 100644
+--- a/Tests/SearchTests/TabGroupDragOutTests.swift
++++ b/Tests/SearchTests/TabGroupDragOutTests.swift
+@@ -1,4 +1,6 @@
+ import AppKit
++import NoWindows
++import Carbon.HIToolbox
+ import SwiftUI
+ import XCTest
+ @testable import Search
+@@ -20,6 +22,7 @@ final class TabGroupDragOutTests: XCTestCase {
+
+     override class func setUp() {
+         TestWorld.enter()
++        ConfigureTestDisplays()
+         super.setUp()
+     }
+
+@@ -757,9 +760,16 @@ final class TabGroupDragOutTests: XCTestCase {
+     }
+
+     private func escape(in window: NSWindow, flags: NSEvent.ModifierFlags) throws {
++        let plain = KeyLayout.frenchForTest?.type(53, modifiers: 0) ?? "\u{1B}"
++        let typed = KeyLayout.frenchForTest?.type(53, modifiers: flags.contains(.option) ? optionKey : 0) ?? plain
++        if ProcessInfo.processInfo.environment["USE_AZERTY"] != nil {
++            XCTAssertEqual(try XCTUnwrap(KeyLayout.frenchForTest).type(53, modifiers: optionKey), "\u{1B}")
++            XCTAssertEqual(plain, "\u{1B}")
++            print("CONFIG Escape code=53 typed=\(typed.utf8.first ?? 0) held=\(CarryGuard.count)")
++        }
+         let event = try XCTUnwrap(NSEvent.keyEvent(with: .keyDown, location: .zero, modifierFlags: flags,
+             timestamp: ProcessInfo.processInfo.systemUptime, windowNumber: window.windowNumber, context: nil,
+-            characters: "\u{1B}", charactersIgnoringModifiers: "\u{1B}", isARepeat: false, keyCode: 53))
++            characters: typed, charactersIgnoringModifiers: plain, isARepeat: false, keyCode: 53))
+         NSApp.sendEvent(event)
+     }
+
+@@ -783,6 +793,22 @@ final class TabGroupDragOutTests: XCTestCase {
+     private func send(_ type: NSEvent.EventType, at point: NSPoint, in window: NSWindow,
+                       keys: NSEvent.ModifierFlags = []) async throws {
+         TabDrag.testPointer = window.convertPoint(toScreen: point)
++        if type == .leftMouseDown {
++            let environment = ProcessInfo.processInfo.environment
++            if environment["ZERO_DISPLAYS"] != nil {
++                XCTAssertTrue(NSScreen.screens.isEmpty)
++                XCTAssertNil(NSScreen.main)
++                XCTAssertNil(window.screen)
++            }
++            if environment["ONE_X"] != nil { XCTAssertEqual(window.backingScaleFactor, 1) }
++            let layout = try XCTUnwrap(KeyLayout.inUse)
++            let keys = [6, 13].compactMap { layout.type(UInt16($0), modifiers: 0) }.joined()
++            if environment["USE_AZERTY"] != nil {
++                XCTAssertNotNil(KeyLayout.frenchForTest)
++                XCTAssertEqual(keys, "wz")
++            }
++            print("CONFIG down keys6,13=\(keys) screens=\(NSScreen.screens.count) mainNil=\(NSScreen.main == nil) windowNil=\(window.screen == nil) scale=\(window.backingScaleFactor) active=\(NSApp.isActive)")
++        }
+         let event = try XCTUnwrap(NSEvent.mouseEvent(
+             with: type, location: point, modifierFlags: keys, timestamp: ProcessInfo.processInfo.systemUptime,
+             windowNumber: window.windowNumber, context: nil, eventNumber: 0, clickCount: 1,

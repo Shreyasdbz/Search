@@ -1,0 +1,34 @@
+mode	test	observed	expected	evidence
+normal	testHeadingEscapeThenOptionReleasedBeforeMouseUp	passed	passed	all checks passed
+normal	testMovingAGroupFromItsHeading	passed	passed	all checks passed
+normal	testOptionCopyingAFoldedGroupFromItsHeading	passed	passed	all checks passed
+space	testHeadingEscapeThenOptionReleasedBeforeMouseUp	passed	passed	all checks passed
+space	testMovingAGroupFromItsHeading	passed	passed	all checks passed
+space	testOptionCopyingAFoldedGroupFromItsHeading	passed	passed	all checks passed
+short	testHeadingEscapeThenOptionReleasedBeforeMouseUp	passed	passed	all checks passed
+short	testMovingAGroupFromItsHeading	passed	passed	all checks passed
+short	testOptionCopyingAFoldedGroupFromItsHeading	passed	passed	all checks passed
+fast	testHeadingEscapeThenOptionReleasedBeforeMouseUp	passed	passed	all checks passed
+fast	testMovingAGroupFromItsHeading	passed	passed	all checks passed
+fast	testOptionCopyingAFoldedGroupFromItsHeading	passed	passed	all checks passed
+narrow	testHeadingEscapeThenOptionReleasedBeforeMouseUp	passed	passed	all checks passed
+narrow	testMovingAGroupFromItsHeading	passed	passed	all checks passed
+narrow	testOptionCopyingAFoldedGroupFromItsHeading	passed	passed	all checks passed
+right	testHeadingEscapeThenOptionReleasedBeforeMouseUp	passed	passed	all checks passed
+right	testMovingAGroupFromItsHeading	passed	passed	all checks passed
+right	testOptionCopyingAFoldedGroupFromItsHeading	passed	passed	all checks passed
+reduced	testHeadingEscapeThenOptionReleasedBeforeMouseUp	passed	passed	all checks passed
+reduced	testMovingAGroupFromItsHeading	passed	passed	all checks passed
+reduced	testOptionCopyingAFoldedGroupFromItsHeading	passed	passed	all checks passed
+miss	testHeadingEscapeThenOptionReleasedBeforeMouseUp	failed	failed	failed: caught error: "pickup of <id>: carries=0, lifted=nil, guide=nil
+miss	testMovingAGroupFromItsHeading	failed	failed	failed: caught error: "pickup of <id>: carries=0, lifted=nil, guide=nil
+miss	testOptionCopyingAFoldedGroupFromItsHeading	failed	failed	failed: caught error: "pickup of <id>: carries=0, lifted=nil, guide=nil
+cancel	testHeadingEscapeThenOptionReleasedBeforeMouseUp	failed	failed	failed: caught error: "guide before nil: carries=0, lifted=nil, guide=nil
+cancel	testMovingAGroupFromItsHeading	failed	failed	failed: caught error: "guide before nil: carries=0, lifted=nil, guide=nil
+cancel	testOptionCopyingAFoldedGroupFromItsHeading	failed	failed	failed: caught error: "guide before Optional(<id>): carries=0, lifted=nil, guide=nil
+no-guide	testHeadingEscapeThenOptionReleasedBeforeMouseUp	failed	failed	failed: caught error: "guide before nil: carries=1, lifted=Optional(<id>), guide=nil
+no-guide	testMovingAGroupFromItsHeading	failed	failed	failed: caught error: "guide before nil: carries=1, lifted=Optional(<id>), guide=nil
+no-guide	testOptionCopyingAFoldedGroupFromItsHeading	failed	failed	failed: caught error: "guide before Optional(<id>): carries=1, lifted=Optional(<id>), guide=nil
+rejected	testHeadingEscapeThenOptionReleasedBeforeMouseUp	failed	failed	XCTUnwrap failed: expected non-nil value of type "TabGroup" - no new group after release
+rejected	testMovingAGroupFromItsHeading	failed	failed	XCTAssertEqual failed: ("[<id>, <id>]") is not equal to ("[<id>, <id>]")
+rejected	testOptionCopyingAFoldedGroupFromItsHeading	failed	failed	XCTUnwrap failed: expected non-nil value of type "TabGroup" - no new group after release

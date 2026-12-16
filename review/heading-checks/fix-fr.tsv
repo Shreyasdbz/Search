@@ -1,0 +1,8 @@
+class	method	status	seconds	kind
+TabGroupDragOutTests	testFoldedHeadingInTheIconColumnWithReducedMotion	passed	0.982	test
+TabGroupDragOutTests	testHeadingBelowTheNavigationButtonsInANarrowColumn	passed	0.863	test
+TabGroupDragOutTests	testHeadingEscapeThenOptionReleasedBeforeMouseUp	passed	1.454	test
+TabGroupDragOutTests	testHeadingInAScrollingColumn	passed	0.883	test
+TabGroupDragOutTests	testHeadingReleasedOutsideTheWindow	passed	0.845	test
+TabGroupDragOutTests	testMovingAGroupFromItsHeading	passed	0.837	test
+TabGroupDragOutTests	testOptionCopyingAFoldedGroupFromItsHeading	passed	0.868	test

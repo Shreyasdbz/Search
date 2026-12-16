@@ -1,0 +1,162 @@
+control
+Test Case '-[SearchTests.TabGroupDragOutTests testFoldedHeadingInTheIconColumnWithReducedMotion]' passed (0.945 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingBelowTheNavigationButtonsInANarrowColumn]' passed (0.842 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingEscapeThenOptionReleasedBeforeMouseUp]' passed (1.383 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingInAScrollingColumn]' passed (0.824 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingReleasedOutsideTheWindow]' passed (0.817 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testMovingAGroupFromItsHeading]' passed (0.831 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testOptionCopyingAFoldedGroupFromItsHeading]' passed (0.820 seconds).
+CONFIG down keys6,13=zw screens=1 mainNil=false windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=zw screens=1 mainNil=false windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=zw screens=1 mainNil=false windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=zw screens=1 mainNil=false windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=zw screens=1 mainNil=false windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=zw screens=1 mainNil=false windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=zw screens=1 mainNil=false windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=zw screens=1 mainNil=false windowNil=true scale=2.0 active=false
+
+french
+Test Case '-[SearchTests.TabGroupDragOutTests testFoldedHeadingInTheIconColumnWithReducedMotion]' passed (1.002 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingBelowTheNavigationButtonsInANarrowColumn]' passed (0.847 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingEscapeThenOptionReleasedBeforeMouseUp]' passed (1.427 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingInAScrollingColumn]' passed (0.825 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingReleasedOutsideTheWindow]' passed (0.817 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testMovingAGroupFromItsHeading]' passed (0.812 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testOptionCopyingAFoldedGroupFromItsHeading]' passed (0.827 seconds).
+CONFIG down keys6,13=wz screens=1 mainNil=false windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=1 mainNil=false windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=1 mainNil=false windowNil=true scale=2.0 active=false
+CONFIG Escape code=53 typed=27 held=1
+CONFIG down keys6,13=wz screens=1 mainNil=false windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=1 mainNil=false windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=1 mainNil=false windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=1 mainNil=false windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=1 mainNil=false windowNil=true scale=2.0 active=false
+
+zero
+Test Case '-[SearchTests.TabGroupDragOutTests testFoldedHeadingInTheIconColumnWithReducedMotion]' passed (0.954 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingBelowTheNavigationButtonsInANarrowColumn]' passed (0.825 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingEscapeThenOptionReleasedBeforeMouseUp]' passed (1.378 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingInAScrollingColumn]' passed (0.820 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingReleasedOutsideTheWindow]' passed (0.813 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testMovingAGroupFromItsHeading]' passed (0.811 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testOptionCopyingAFoldedGroupFromItsHeading]' passed (0.831 seconds).
+CONFIG down keys6,13=zw screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=zw screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=zw screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=zw screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=zw screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=zw screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=zw screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=zw screens=0 mainNil=true windowNil=true scale=2.0 active=false
+
+combined
+Test Case '-[SearchTests.TabGroupDragOutTests testCarriedOutOfItsGroupAlongTheTop]' passed (7.033 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testCarriedOutOfItsGroupDownTheColumn]' passed (4.763 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testCopyAGroupInTheTopStripWithItsSplitIntact]' passed (1.271 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testCopyBesideASplitAndStaleDestinations]' passed (0.284 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testCopyCannotTurnAnInternalPageIntoABlankTab]' passed (0.266 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testCopyGroupRemapsPaneFocusAndKeepsSplitGeometry]' passed (0.274 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testCopyPickedTabsInRowOrderWithoutChangingTheSelection]' passed (0.264 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testFoldedHeadingInTheIconColumnWithReducedMotion]' passed (0.793 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testGroupColourInsetKeepsTheNextRowClear]' passed (0.599 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testGutterGuideIsDrawnBeforeTheFirstLooseRow]' passed (1.434 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingBelowTheNavigationButtonsInANarrowColumn]' passed (0.845 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingEscapeThenOptionReleasedBeforeMouseUp]' passed (1.350 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingInAScrollingColumn]' passed (0.826 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingReleasedOutsideTheWindow]' passed (0.803 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testLoosePrivateCopyStaysPrivateAndOutOfTheSession]' passed (0.270 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testMovingAGroupFromItsHeading]' passed (0.825 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testNothingWithGroupsOff]' passed (0.261 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testOptionCopyingAFoldedGroupFromItsHeading]' passed (0.805 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testOptionDraggingAMemberCopiesOnlyOnAValidRelease]' passed (2.766 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testOptionDragWithGroupsAndSplitViewOff]' passed (1.294 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testReversingOverAnotherGroupUsesTheLastGuide]' passed (1.097 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testSidebarDragReordersWithGroupsOff]' passed (2.995 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testTheMoveOutOfAGroup]' passed (0.278 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testTopStripDragReordersWithGroupsOff]' passed (1.951 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testWhatGoesWithItGoesOutToo]' passed (0.275 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testWhereATabLetGoOutsideItsGroupLands]' passed (0.253 seconds).
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG Escape code=53 typed=27 held=1
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG Escape code=53 typed=27 held=1
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+
+combined-1x
+Test Case '-[SearchTests.TabGroupDragOutTests testFoldedHeadingInTheIconColumnWithReducedMotion]' passed (0.980 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingBelowTheNavigationButtonsInANarrowColumn]' passed (0.846 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingEscapeThenOptionReleasedBeforeMouseUp]' passed (1.419 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingInAScrollingColumn]' passed (0.848 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingReleasedOutsideTheWindow]' passed (0.807 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testMovingAGroupFromItsHeading]' passed (0.807 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testOptionCopyingAFoldedGroupFromItsHeading]' passed (0.822 seconds).
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=1.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=1.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=1.0 active=false
+CONFIG Escape code=53 typed=27 held=1
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=1.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=1.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=1.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=1.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=1.0 active=false
+
+combined on 572cc29f
+Test Case '-[SearchTests.TabGroupDragOutTests testCarriedOutOfItsGroupAlongTheTop]' passed (7.419 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testCarriedOutOfItsGroupDownTheColumn]' passed (5.037 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testCopyAGroupInTheTopStripWithItsSplitIntact]' passed (1.264 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testCopyBesideASplitAndStaleDestinations]' passed (0.279 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testCopyCannotTurnAnInternalPageIntoABlankTab]' passed (0.265 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testCopyGroupRemapsPaneFocusAndKeepsSplitGeometry]' passed (0.268 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testCopyPickedTabsInRowOrderWithoutChangingTheSelection]' passed (0.276 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testFoldedHeadingInTheIconColumnWithReducedMotion]' passed (0.938 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testGroupColourInsetKeepsTheNextRowClear]' passed (0.533 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testGutterGuideIsDrawnBeforeTheFirstLooseRow]' passed (1.444 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testHeadingEscapeThenOptionReleasedBeforeMouseUp]' passed (2.086 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testLoosePrivateCopyStaysPrivateAndOutOfTheSession]' passed (0.275 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testMovingAndOptionCopyingAGroupFromItsHeading]' passed (2.290 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testNothingWithGroupsOff]' passed (0.277 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testOptionDraggingAMemberCopiesOnlyOnAValidRelease]' passed (2.769 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testOptionDragWithGroupsAndSplitViewOff]' passed (1.297 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testReversingOverAnotherGroupUsesTheLastGuide]' passed (1.090 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testSidebarDragReordersWithGroupsOff]' passed (3.020 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testTheMoveOutOfAGroup]' passed (0.280 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testTopStripDragReordersWithGroupsOff]' passed (1.968 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testWhatGoesWithItGoesOutToo]' passed (0.283 seconds).
+Test Case '-[SearchTests.TabGroupDragOutTests testWhereATabLetGoOutsideItsGroupLands]' passed (0.264 seconds).
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG Escape code=53 typed=27 held=1
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG Escape code=53 typed=27 held=1
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
+CONFIG down keys6,13=wz screens=0 mainNil=true windowNil=true scale=2.0 active=false
